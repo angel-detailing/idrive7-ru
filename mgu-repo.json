@@ -71,6 +71,39 @@
         "ID7"
       ],
       "uninstallable": true
+    },
+    {
+      "id": "aurelm_speed_camera_warning",
+      "kind": "app",
+      "path": "components/speedcam",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "bmwcaminfo-voice": "0.1.51",
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "build": {
+        "python": "components/speedcam/fetch.py",
+        "network": true
+      }
+    },
+    {
+      "id": "cluster-yandex-safearea-fix",
+      "kind": "tool",
+      "path": "components/cluster-yandex-safearea-fix",
+      "title": "Яндекс Карты — положение подсказок",
+      "description": "Опциональное исправление положения подсказок на приборке через CarPlay. Смещает общую область подсказок CarPlay.",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "mgu-deploy": "0.7.14",
+        "waze-on-cluster": "0.7.11"
+      }
     }
   ]
 }
