@@ -1,8 +1,8 @@
 {
   "id": "ambient_config",
-  "title": "Настройка подсветки",
+  "title": "Подсветка салона",
   "description": "Настройка цвета, анимации и подсветки салона для разных режимов движения.",
-  "version": "2.7.27",
+  "version": "2.7.28",
   "vendor": "custom",
   "loggingId": "OAA4",
   "iconGlyph": "ambient",
