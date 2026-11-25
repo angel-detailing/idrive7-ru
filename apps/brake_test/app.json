@@ -2,7 +2,7 @@
   "id": "brake_test",
   "title": "Тест тормозов",
   "description": "Тормозной путь со 100 и 200 км/ч, пиковое замедление и контроль снижения эффективности торможения.",
-  "version": "1.5.23",
+  "version": "1.5.24",
   "vendor": "custom",
   "loggingId": "OA99",
   "iconGlyph": "brake",

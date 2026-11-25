@@ -56,5 +56,21 @@
         "ID8"
       ]
     }
+  ],
+  "components": [
+    {
+      "id": "robertn_waze_cluster",
+      "kind": "app",
+      "path": "components/robertn_waze_cluster",
+      "build": "unit",
+      "title": "Карты на приборной панели",
+      "requires": {
+        "waze-on-cluster": "0.14.16"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    }
   ]
 }

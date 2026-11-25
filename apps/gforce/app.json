@@ -2,7 +2,7 @@
   "id": "gforce",
   "title": "Перегрузка",
   "description": "Круг перегрузок с границей сцепления, пиками по направлениям и записью заездов.",
-  "version": "1.6.24",
+  "version": "1.6.25",
   "vendor": "custom",
   "loggingId": "OA9B",
   "iconGlyph": "gforce",

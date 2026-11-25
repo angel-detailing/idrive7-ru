@@ -2,7 +2,7 @@
   "id": "dtc_scanner",
   "title": "Сканер ошибок",
   "description": "Чтение и очистка памяти ошибок блоков управления, просмотр активных сообщений Check Control.",
-  "version": "2.9.10",
+  "version": "2.9.11",
   "vendor": "custom",
   "loggingId": "OA95",
   "iconGlyph": "engine",

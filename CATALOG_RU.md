@@ -1,11 +1,9 @@
 # Angel Detailing · BMW iDrive 7
 
-Подготовка русскоязычного каталога на основе [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps/tree/454e47f8b6aec5b2e0d7335257d7cc3644d9d858). Оригинальные авторство, лицензии и иконки сохранены. В каталоге 14 приложений. Doom и приложения IterioDev исключены.
+Каталог исходников с 16 приложениями для iDrive 7. Подключение в MGU Store: `angel-detailing/idrive7-ru`, ветка `main`.
 
-Версии приложений совпадают с версиями в манифестах и именах сборок. Используются оригинальные ID и ограничения зависимостей. MGU Store собирает приложения на головном устройстве с доступным там BMW SDK. На компьютере можно проверить русскую сборку интерфейса командой:
+- Основные приложения: [idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps/tree/ece7399), с правками русских подписей и терминологии. Приложения IterioDev и Doom исключены.
+- Карты на приборной панели: [idrive-apps](https://github.com/robertnisipeanu/idrive-apps), версия 0.6.17 с оригинальной русской локализацией, которую приложение выбирает по языку iDrive. Для установки в Store также подключите `robertnisipeanu/idrive-apps` с каналом «Релизы». Оттуда загружаются `waze-on-cluster` 0.14.16 или новее и его зависимость `cluster-render`.
+- Системный монитор: [hexlay/idrive7-system-monitor](https://github.com/hexlay/idrive7-system-monitor), версия 1.0.9. Русские название и описание. Лицензии в `licenses/sys_monitor/`.
 
-```sh
-python3 kit/tools/build.py --language ru --preview-only
-```
-
-Предпросмотр не создаёт установочные пакеты. Для допуска к публикации остаётся проверить сборку и установку через MGU Store на iDrive 7. В отдельной проверке остаются Карты на приборной панели и Системный монитор из других upstream-репозиториев.
+MGU Store собирает приложения на головном устройстве. Локальный предпросмотр Python-приложений: `python3 kit/tools/build.py --language ru --preview-only`. Предпросмотр не создаёт установочные пакеты.
