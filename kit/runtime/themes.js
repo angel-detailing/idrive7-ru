@@ -18,8 +18,8 @@ const THEMES = {
     },
     m_tricolour: {
         name: 'M Tricolour',
-        bg: '#04060a', panelTop: '#141a24', panelBottom: '#0a0d13', panelEdge: '#242c39',
-        tab: '#e6e6e6', track: '#1b212b', tick: '#4c5666', text: '#f4f7fb', dim: '#8a95a6',
+        bg: '#080a0d', panelTop: '#191d23', panelBottom: '#101318', panelEdge: '#343a42',
+        tab: '#e6e6e6', track: '#242a31', tick: '#58626e', text: '#f4f7fb', dim: '#a5afba',
         accent: '#f4f7fb', accent2: '#81c4ff', ok: '#f4f7fb', warn: '#ffb020', crit: '#ef2b2d', cold: '#7fd1ff',
         glow: '#ffffff40', stripes: ['#81c4ff', '#16588e', '#e7222e'], oil: '#ef2b2d', ramp: ['#7d8694', '#c9d0da', '#ffffff'],
         bar: '#a8101c', hang: '#ef2b2d', sel: '#ef2b2d', selText: '#ffffff', marker: '#ef2b2d',

@@ -342,6 +342,19 @@ function uiIn(lang) {
 }
 
 async function languageTests() {
+    await t('Russian flap display: a request is not shown as a confirmed position', async () => {
+        const { ui } = uiIn('ru');
+        const recorder = new Recorder(UI.W, UI.H);
+        const labels = [];
+        recorder.text = (label) => labels.push(label);
+        const state = { requested: 'OPEN', confirmed: 'UNKNOWN' };
+        ui.draw(recorder, G, theme(), state, {});
+        assert.ok(labels.includes('Положение заслонки не подтверждено'));
+        assert.ok(!labels.includes('Открыто'));
+        labels.length = 0;
+        ui.draw(recorder, G, theme(), Object.assign({}, state, { confirmed: 'OPEN' }), {});
+        assert.ok(labels.includes('Открыто'));
+    });
     // every line auto.js can put under the state word, and its pieces
     const lines = ['RPM signal lost · OEM requested · select CLOSE again', 'RPM signal lost · Close paused · the car has the flap',
         'Waiting for the driving mode', 'holding', 'Sport', 'Sport+', 'Sport Individual', 'Comfort', 'Comfort+',

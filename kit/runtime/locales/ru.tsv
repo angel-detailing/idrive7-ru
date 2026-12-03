@@ -1,4 +1,171 @@
 # English<TAB>Русский. Только отображаемый текст; поля протокола и значения настроек не изменяются.
+Advanced	Дополнительно
+Learning (experimental)	Обучение по переключениям (экспериментально)
+HUD: look	HUD: оформление
+HUD: gauge	HUD: шкала оборотов
+HUD: readouts	HUD: показания
+HUD: alerts	HUD: предупреждения
+HUD: tyres	HUD: шины
+HUD: place	HUD: положение
+Screen	Экран
+Left	Слева
+Right	Справа
+Cold engine: rpm bar faded yellow from the cold limit to the redline	На холодном двигателе выделять жёлтым участок шкалы от ограничения оборотов до красной зоны
+Reset learned	Сбросить данные о переключениях
+Bottom right corner	Правый нижний угол
+None	Нет
+No minimum	Без ограничения
+Auto (learns from your shifts)	Авто (по вашим переключениям)
+Rev bar	Шкала оборотов
+From	С
+Rev bar start	Начало шкалы оборотов
+Dim	Приглушить
+Hidden	Скрыть
+Water	Температура охлаждающей жидкости
+Outside (blue at 3 °C / 37 °F and below)	Температура снаружи (синим при 3 °C / 37 °F и ниже)
+Simple	Обычная подсказка
+Size	Размер
+Centre	По центру
+Not measured	Не измерено
+Group processes by app	Объединять процессы одного приложения
+Update every	Интервал обновления
+Overview	Обзор
+Processor	Процессор
+Processes	Процессы
+a program of the MGU Store	служебная программа MGU Store
+the app manager, which runs the iDrive apps	диспетчер, который запускает приложения iDrive
+an iDrive app installed by the MGU Store	приложение iDrive из MGU Store
+an iDrive app (BMW's own, or installed without the MGU Store): its name can't be read from another app	штатное или установленное вне MGU Store приложение iDrive. Его название недоступно
+an iDrive app	приложение iDrive
+no Linux /proc here: showing sample data	Нет доступа к системным данным. Показаны примеры
+This head unit lets an app see only its own processes.	Эта версия iDrive показывает приложению только его собственные процессы.
+The memory and processor figures on Overview are the whole head unit's.	На вкладке «Обзор» показаны память и нагрузка процессора всего iDrive.
+The figures above are the whole head unit's.	Выше приведены показатели всего iDrive.
+Memory in use	Занято памяти
+iDrive apps	Приложения iDrive
+and MainApp	и диспетчер приложений
+Other programs	Другие программы
+Available	Доступно
+Memory	Память
+Using the most memory	Больше всего памяти используют
+Collecting...	Сбор данных…
+Load	Нагрузка
+CPU clock	Частота процессора
+Threads	Потоки
+Cores	Ядра
+This head unit doesn't say how busy each core is.	iDrive не передаёт нагрузку на отдельные ядра.
+Measuring...	Измерение…
+Core	Ядро
+Programs	Программы
+System	Система
+Waiting on storage	Ожидание накопителя
+Using the most processor	Больше всего нагружают процессор
+Nothing is busy right now.	Высокой нагрузки сейчас нет.
+Apps and programs	Приложения и программы
+Memory: each one's own, without shared files	Память каждого процесса без учёта общих файлов
+Name	Название
+Last 3 min	За 3 мин
+No processes could be read.	Не удалось получить список процессов.
+Own memory	Собственная память
+Share of RAM	Доля ОЗУ
+Last 3 minutes	За 3 минуты
+What it is	Назначение
+With shared files	С учётом общих файлов
+Process	Процесс
+Files, shared	Общие файлы
+Command	Команда запуска
+Reading memory...	Чтение данных о памяти…
+Footwell lights white with a door open (the car's own entry light)	Белый свет в ногах при открытой двери (штатная подсветка посадки)
+Footwell lights always the car's (keeps the white reading light)	Оставить подсветку ног под управлением автомобиля (с сохранением белого света для чтения)
+Stealth: headlights dark while parked (only for use on private property)	Выключать фары на стоянке (только на частной территории)
+Stealth minutes	Длительность скрытого режима
+1 min	1 мин
+5 min	5 мин
+10 min	10 мин
+Stops corrected to a flat road	Учитывать уклон при расчёте тормозного пути и времени
+Fuel mix page: E85 blend calculator	Показывать калькулятор смеси E85 и бензина
+Fuel tank size	Ёмкость топливного бака
+Ethanol in the station's E85	Содержание этанола в E85 на АЗС
+Ethanol in the pump fuel	Содержание этанола в бензине на АЗС
+None (E0)	Без этанола (E0)
+Ethanol in the tank now	Текущая доля этанола в баке
+Target ethanol	Желаемая доля этанола в баке
+Times corrected to a flat road	Учитывать уклон при расчёте времени разгона
+Plausibility checks	Проверка согласованности показаний
+Fault details	Подробности ошибки
+Save the last minute	Хранить в памяти последнюю минуту поездки
+Save on a hard stop	Сохранять запись при резком торможении
+Hard stop from	Порог замедления для сохранения записи
+Save at full power	Сохранять запись при мощности от 85 % замеренного максимума
+Record every Sport stretch	Сохранять каждый отрезок поездки в режиме Sport
+Recordings kept	Сколько записей хранить
+Most power seen	Замеренный максимум мощности
+Play / Pause	Воспроизвести / пауза
+Replay speed	Скорость воспроизведения
+Back to start	К началу
+Signal Hunter tab (developer)	Вкладка поиска сигналов (для разработчиков)
+Signal Hunter: label	Поиск сигналов: метка записи
+Door	Дверь
+Window	Стеклоподъёмник
+Climate	Климат
+Wiper	Стеклоочиститель
+Light	Освещение
+Button	Кнопка
+Mode	Режим
+Other	Другое
+Signal Hunter: window length	Поиск сигналов: длительность записи
+Signal Hunter: play speed	Поиск сигналов: скорость воспроизведения
+Signal Hunter: show noisy values	Поиск сигналов: показывать нестабильные показания
+Shift times: under load from	Замер переключений под нагрузкой: порог крутящего момента
+Engine oil every	Интервал замены моторного масла
+Spark plugs every	Интервал замены свечей
+Gearbox oil every	Интервал замены масла в коробке
+Brake pads front every	Интервал замены передних колодок
+Brake pads rear every	Интервал замены задних колодок
+Air filter every	Интервал замены воздушного фильтра
+Cabin filter every	Интервал замены салонного фильтра
+Brake fluid every	Интервал замены тормозной жидкости
+Wheel sets	Комплекты колёс
+Summer and winter	Летние и зимние
+Summer, winter and all-season	Летние, зимние и всесезонные
+Summer tyres tread	Глубина протектора летних шин
+Winter tyres tread	Глубина протектора зимних шин
+All-season tyres tread	Глубина протектора всесезонных шин
+Fuel station (next refuel)	АЗС (следующая заправка)
+Not noted	Не указано
+My usual station	Обычная АЗС
+Another station	Другая АЗС
+Octane (next refuel)	Октановое число (следующая заправка)
+Noted in Garage (a part or care)	Что отметить в журнале обслуживания
+Oil and filter	Масло и фильтр
+Spark plugs	Свечи зажигания
+Brake pads	Тормозные колодки
+Brake discs	Тормозные диски
+Air filter	Воздушный фильтр
+Cabin filter	Салонный фильтр
+Intake	Впуск
+Exhaust	Выхлоп
+Suspension	Подвеска
+Tune / map	Прошивка / карта
+Wheels	Колёса
+Care (wash, wax, ...)	Уход (мойка, воск и т. п.)
+Battery: read the 12 V voltage	Считывать напряжение 12-вольтовой АКБ
+Record a CSV of each drive	Сохранять каждую поездку в CSV
+Compare a drive with	Сравнить поездку с
+The drive before	Предыдущей поездкой
+The average of the 10 before it	Средними показателями 10 предыдущих поездок
+Change to mark	Что изменилось в автомобиле
+New part	Новая деталь
+Setting change	Изменение настроек
+Fuel brand	Марка топлива
+Before / After compares	Сравнение до и после
+All drives	Все поездки
+Drives of a similar length	Поездки на близкое расстояние
+Drives of a similar average speed	Поездки с похожей средней скоростью
+Previous	Предыдущее
+Next	Далее
+Drives view	Просмотр поездок
+Mark a change	Отметить изменение
 M Vitals	M Vitals
 Redline	Обороты
 Virtual Dyno	Диностенд
@@ -842,14 +1009,15 @@ Engine Config	Настройка двигателя
 Transmission Config	Настройка АКПП
 Open	Открыть
 Close	Закрыть
-OEM	Штатно
-Exhaust Flap	Заслонка
+OEM	Штатное управление
+Exhaust Flap	Заслонка выхлопа
+Flap position not confirmed	Положение заслонки не подтверждено
 Disarmed — simulated (safe)	Отключено — симуляция (безопасно)
 Armed — actuates the real valve	Активировано — управление реальной заслонкой
 Tuning software	Программа тюнинга
 Off — nothing is sent to the car (safe)	Выкл. — автомобилю ничего не отправляется (безопасно)
-BM3 — engine map, burbles, ASD	BM3 — прошивка, хлопки, ASD
-MHD — engine map, Max Cooling	MHD — прошивка, максимальное охлаждение
+BM3 — engine map, burbles, ASD	BM3 — карта двигателя, хлопки выхлопа, ASD
+MHD — engine map, Max Cooling	MHD — карта двигателя и усиленное охлаждение
 View / refresh	Просмотр
 EGS variant	Вариант EGS
 Verified only (0F25D0)	Только проверенный (0F25D0)
@@ -931,7 +1099,7 @@ temperature	температура
 Accepted	Принято
 Active Sound	Активный звук
 Active Sound Design — the last setting the DME accepted	Active Sound Design — последняя настройка, принятая DME
-Active map — read from the DME	Активная прошивка — считана из DME
+Active map — read from the DME	Текущая карта двигателя — считана из блока двигателя
 Aggression	Интенсивность
 Aggression 0.0 – 12.0	Интенсивность 0.0–12.0
 Apply	Применить
@@ -942,17 +1110,17 @@ Bosch MG1 — electric flap	Bosch MG1 — электрическая засло�
 Burbles	Хлопки
 CLOSED	Закрыто
 DME (unvalidated)	DME (не проверен)
-DME accepted	DME принял
+DME accepted	Блок двигателя принял команду
 DME detected but not supported	DME обнаружен, но не поддерживается
 DME took it	DME принял
 DME took it (read back)	DME принял (подтверждено чтением)
 ERROR	ОШИБКА
-Engine Map	Прошивка
+Engine Map	Карта двигателя
 Engine off — needs over	Двигатель выключен — требуется более
 Engine running —	Двигатель работает —
 Engine speed unknown	Обороты двигателя неизвестны
-MAP	ПРОШИВКА
-MAP –	ПРОШИВКА –
+MAP	КАРТА
+MAP –	КАРТА —
 MG1 flap control is confirmed but not armed (needs bench validation + authorisation)	Управление заслонкой MG1 подтверждено, но не активировано (нужны стендовая проверка и разрешение)
 MHD flap control is not armed	Управление заслонкой MHD не активировано
 MHD — exhaust flap	MHD — заслонка выпуска
@@ -965,13 +1133,13 @@ Not available on this car	Недоступно на этом автомобил�
 Now on the DME:	Сейчас в DME:
 OFF	Выкл.
 OPEN	Открыто
-Pick a map	Выберите прошивку
+Pick a map	Выберите карту двигателя
 SIM	СИМУЛЯЦИЯ
-Selected map — accepted by the DME	Выбранная прошивка — принята DME
+Selected map — accepted by the DME	Блок двигателя принял запрос на смену карты
 Sending	Отправка
 Simulated	Симуляция
 Start the engine first — Max Cooling needs over	Сначала запустите двигатель — максимальному охлаждению требуется более
-The engine light may flash while the map changes — that is normal	При смене прошивки индикатор двигателя может мигать — это нормально
+The engine light may flash while the map changes — that is normal	При переключении карты двигателя индикатор Check Engine может мигать
 UNKNOWN	НЕИЗВЕСТНО
 Unavailable	Недоступно
 Waiting for the diagnostic link	Ожидание диагностической связи
@@ -1145,14 +1313,14 @@ Off · nothing is sent to the car (safe)	Выкл. · ничего не отпр
 BM3 · engine map, burbles, ASD	BM3 · прошивка, хлопки, ASD
 MHD · engine map, Max Cooling	MHD · прошивка, максимальное охлаждение
 Active Sound Design · the last setting the DME accepted	Active Sound Design · последняя настройка, принятая DME
-Active map · read from the DME	Активная прошивка · считана из DME
+Active map · read from the DME	Текущая карта двигателя · считана из блока двигателя
 BM3 · exhaust flap	BM3 · заслонка выпуска
 Bosch MG1 · electric flap	Bosch MG1 · электрическая заслонка
 Engine off · needs over	Двигатель выключен · требуется более
 MHD · exhaust flap	MHD · заслонка выпуска
-Selected map · accepted by the DME	Выбранная прошивка · принята DME
+Selected map · accepted by the DME	Блок двигателя принял запрос на смену карты
 Start the engine first · Max Cooling needs over	Сначала запустите двигатель · максимальному охлаждению требуется более
-The engine light may flash while the map changes · that is normal	При смене прошивки индикатор двигателя может мигать · это нормально
+The engine light may flash while the map changes · that is normal	При переключении карты двигателя индикатор Check Engine может мигать
 selected · press Apply to send	выбрано · нажмите «Применить» для отправки
 LIVE · UNVERIFIED	ОНЛАЙН · БЕЗ ПРОВЕРКИ
 60-0 / 100-0 mph	60–0 / 100–0 mph
@@ -1691,7 +1859,7 @@ battery held at	заряд удерживается на
 speed	скорость
 off	выкл.
 # Live Adjustments 0.7.2: xDrive
-Engine off, not READY	Двигатель и готовность выкл.
+Engine off, not READY	Двигатель выключен, автомобиль не готов к движению
 Needs: engine off, not READY	Нужно: выключить двигатель и готовность к движению
 Needs: stationary	Нужно: автомобиль на месте
 Needs: selector in p	Нужно: селектор в P
@@ -1801,15 +1969,15 @@ Recorded by the car	Записано автомобилем
 CURRENT  (A, + = INTO THE BATTERY)	ТОК  (A, + = В АККУМУЛЯТОР)
 HEALTH (SOH)	СОСТОЯНИЕ (SOH)
 # Engine Config: Exhaust Flap - Drive mode, hold, the Close rpm guard (auto.js)
-Drive mode	Режим движения
-Hold Open / Close	Удержание Открыть / Закрыть
+Drive mode	По режиму движения
+Hold Open / Close	Удерживать заслонку открытой или закрытой
 On · sent again every 15 s	Вкл · повтор каждые 15 с
 Off · the car takes over after ~20 s	Выкл · через ~20 с управляет автомобиль
-Close: hand back above	Закрыто: вернуть автомобилю выше
+Close: hand back above	Обороты, выше которых автомобиль снова управляет закрытой заслонкой
 Never (not recommended)	Никогда (не рекомендуется)
-RPM signal lost · OEM requested · select CLOSE again	Нет сигнала оборотов · включён штатный режим · выберите Закрыть снова
-RPM signal lost · Close paused · the car has the flap	Нет сигнала оборотов · закрытие на паузе · заслонкой управляет автомобиль
-Close paused above {rpm} rpm · the car has the flap	Закрытие на паузе выше {rpm} об/мин · заслонкой управляет автомобиль
+RPM signal lost · OEM requested · select CLOSE again	Нет сигнала оборотов · запрошено штатное управление · для закрытия нажмите «Закрыть» снова
+RPM signal lost · Close paused · the car has the flap	Нет сигнала оборотов · удержание закрытой заслонки приостановлено · управление передано автомобилю
+Close paused above {rpm} rpm · the car has the flap	Выше {rpm} об/мин удержание закрытой заслонки приостановлено · управление передано автомобилю
 Waiting for the driving mode	Ожидание режима движения
 holding	удержание
 Sport	Спорт

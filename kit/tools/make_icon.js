@@ -1,17 +1,18 @@
 'use strict';
 /**
- * make_icon.js <glyph> <out.png> - 140x140 app tile icon in the HMI's style
- * (white line art on transparent, one accent element). Glyphs: gauge, flag,
- * engine, battery, service, doom, ..., or any 1-3 characters (drawn as text).
+ * make_icon.js <glyph> <out.png> - 140x140 app tile with a graphite face
+ * and a high-contrast, warm-red symbol.
  */
 const fs = require('fs');
 const path = require('path');
 const { Canvas } = require(path.join(__dirname, '..', 'runtime', 'canvas'));
 
-const W = '#ffffff', A = '#e1001a', B = '#2a8cff';
+const W = '#ff6573', A = '#ffc0ba';
 const glyph = process.argv[2] || 'gauge';
 const out = process.argv[3] || 'icon.png';
 const c = new Canvas(140, 140);
+c.card(4, 4, 132, 132, 21, [[0, '#252831'], [1, '#101216']]);
+c.strokeRoundRect(4, 4, 132, 132, 21, 2, '#4b4d58');
 const rad = (d) => d * Math.PI / 180;
 const pt = (cx, cy, r, a) => [cx + Math.sin(rad(a)) * r, cy - Math.cos(rad(a)) * r];
 
@@ -66,7 +67,6 @@ if (glyph === 'gauge') {
     c.circle(64, 72, 16, W);
     for (let a = 0; a < 360; a += 45) { const [x, y] = pt(64, 72, 30, a); c.circle(x, y, 3, W); }
     c.arc(64, 72, 52, 66, 20, 80, A, { round: true });
-    c.text('100-0', 70, 134, 20, W, { font: 'bold', align: 'center' });
 } else if (glyph === 'temp') {
     // thermometer + oil drop
     c.strokeRoundRect(42, 14, 22, 78, 11, 5, W);
@@ -106,14 +106,56 @@ if (glyph === 'gauge') {
     c.convex([[96, 56], [74, 64], [78, 78], [94, 74]], A);
     c.convex([[70, 82], [64, 94], [76, 94]], '#000000');     // nose
     for (let i = 0; i < 4; i++) c.fillRect(52 + i * 11, 104, 3, 16, '#000000');   // teeth
+} else if (glyph === 'sliders') {
+    for (const [y, position] of [[43, 61], [70, 94], [97, 49]]) {
+        c.line(29, y, 111, y, 4, W);
+        c.circle(position, y, 10, A);
+        c.circle(position, y, 4, '#191b22');
+    }
+} else if (glyph === 'signal') {
+    c.strokeRoundRect(24, 31, 92, 75, 9, 5, W);
+    c.polyline([[34, 73], [53, 73], [62, 52], [75, 88], [87, 67], [106, 67]], 5, A);
+} else if (glyph === 'cluster' || glyph === 'cluster-centre') {
+    c.strokeRoundRect(16, 36, 108, 68, 13, 5, W);
+    if (glyph === 'cluster') {
+        for (const x of [44, 96]) {
+            c.arc(x, 75, 13, 17, -135, 135, A, { round: true });
+            c.line(x, 75, x + 7, 67, 3, W);
+        }
+    } else {
+        c.roundRect(51, 52, 38, 37, 4, '#46313a');
+        c.line(58, 64, 82, 64, 3, A);
+        c.line(58, 75, 76, 75, 3, W);
+    }
+} else if (glyph === 'hud') {
+    c.polyline([[19, 89], [31, 44], [109, 44], [121, 89], [19, 89]], 5, W);
+    c.text('HUD', 70, 76, 22, A, { font: 'bold', align: 'center' });
+    c.line(44, 102, 96, 102, 4, W);
+} else if (glyph === 'route') {
+    c.polyline([[19, 110], [47, 77], [79, 91], [110, 53]], 6, W);
+    c.line(24, 55, 53, 25, 4, '#616573');
+    c.line(82, 112, 115, 99, 4, '#616573');
+    c.circle(47, 77, 7, A);
+    c.convex([[113, 24], [123, 58], [109, 50], [94, 55]], A);
+} else if (glyph === 'camera') {
+    c.strokeRoundRect(23, 45, 94, 61, 8, 5, W);
+    c.fillRect(48, 34, 30, 11, W);
+    c.arc(69, 75, 16, 21, 0, 360, A);
+    c.circle(101, 57, 4, A);
+} else if (glyph === 'memory') {
+    c.strokeRoundRect(27, 38, 86, 64, 8, 5, W);
+    c.roundRect(51, 53, 38, 34, 3, A);
+    for (const x of [42, 56, 70, 84, 98]) {
+        c.line(x, 27, x, 38, 4, W);
+        c.line(x, 102, x, 113, 4, W);
+    }
 } else if (glyph === 'ambient') {
     // a door panel's light line in three colours, and the glow under it
     c.strokeRoundRect(14, 30, 112, 80, 16, 6, W);
     [[26, '#2a8cff'], [56, '#2fd27a'], [86, A]].forEach(([x, col]) => c.roundRect(x, 58, 28, 10, 5, col));
     c.fillRect(40, 84, 60, 5, W);
 } else {
-    c.strokeRoundRect(14, 14, 112, 112, 22, 6, W);
-    c.text(glyph, 70, 88, 56, W, { font: 'bold', align: 'center' });
+    c.text(glyph, 70, 87, 45, W, { font: 'bold', align: 'center' });
     c.fillRect(40, 104, 60, 6, A);
 }
 fs.writeFileSync(out, c.png(9));

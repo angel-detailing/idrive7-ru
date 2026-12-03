@@ -2,7 +2,7 @@
   "id": "sys_monitor",
   "title": "Системный монитор",
   "description": "Загрузка процессора, свободная память, история показаний и расход памяти по приложениям iDrive.",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "vendor": "custom",
   "loggingId": "OASM",
   "iconGlyph": "memory",

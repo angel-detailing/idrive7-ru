@@ -2,7 +2,7 @@
   "id": "edrive",
   "title": "eDrive",
   "description": "Запас хода на электротяге, мощность и состояние тяговой батареи, история зарядки и параметры аккумуляторов 12 В и 48 В при наличии.",
-  "version": "2.11.5",
+  "version": "2.11.19",
   "autostart": true,
   "vendor": "custom",
   "loggingId": "OA9C",

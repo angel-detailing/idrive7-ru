@@ -59,13 +59,113 @@
   ],
   "components": [
     {
+      "id": "cluster_themes",
+      "kind": "app",
+      "path": "third_party/bimmer-lab/apps/cluster_themes",
+      "manifest": "app.json",
+      "icon": "icon.png",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.5.1",
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "build": {
+        "python": "tools/build_source_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "tools/build_source_ru.py",
+          "tools/auto-language",
+          "tools/source-apps",
+          "third_party/bimmer-lab/kit",
+          "third_party/bimmer-lab/shared",
+          "oap-sdk"
+        ]
+      }
+    },
+    {
+      "id": "cluster_centre",
+      "kind": "app",
+      "path": "third_party/eroobeeroo-cluster/apps/cluster_centre",
+      "manifest": "app.json",
+      "icon": "icon.png",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.8.0",
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "build": {
+        "python": "tools/build_source_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "tools/build_source_ru.py",
+          "tools/auto-language",
+          "tools/source-apps",
+          "third_party/eroobeeroo-cluster/kit",
+          "third_party/eroobeeroo-cluster/shared",
+          "oap-sdk"
+        ]
+      }
+    },
+    {
+      "id": "idrive_hud_widgets",
+      "kind": "app",
+      "path": "third_party/bimmer-lab/apps/idrive_hud_widgets",
+      "manifest": "app.json",
+      "icon": "icon.png",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.5.1",
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "build": {
+        "python": "tools/build_source_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "tools/build_source_ru.py",
+          "tools/auto-language",
+          "tools/source-apps",
+          "third_party/bimmer-lab/kit",
+          "third_party/bimmer-lab/shared",
+          "oap-sdk"
+        ]
+      }
+    },
+    {
       "id": "robertn_waze_cluster",
       "kind": "app",
       "path": "components/robertn_waze_cluster",
       "build": "unit",
       "title": "Карты на приборной панели",
+      "icon": "package/rhmiData/variantGroups/Common/images/robertn_waze_cluster_icon.png",
       "requires": {
-        "waze-on-cluster": "0.14.16"
+        "waze-on-cluster": "0.14.19"
       },
       "mguHmi": [
         "ID7"
@@ -81,7 +181,7 @@
       ],
       "uninstallable": true,
       "requires": {
-        "bmwcaminfo-voice": "0.1.51",
+        "bmwcaminfo-voice": "0.1.52",
         "idrive7-renderd": "2.1.18",
         "mgu-inputgate": "1.1.0"
       },
@@ -91,18 +191,23 @@
       }
     },
     {
-      "id": "cluster-yandex-safearea-fix",
+      "id": "cebep-map-zone",
       "kind": "tool",
-      "path": "components/cluster-yandex-safearea-fix",
-      "title": "Яндекс Карты — положение подсказок",
-      "description": "Опциональное исправление положения подсказок на приборке через CarPlay. Смещает общую область подсказок CarPlay.",
+      "path": "components/cebep-map-zone",
+      "title": "Yandex map fix (CEBEP)",
       "mguHmi": [
         "ID7"
       ],
       "uninstallable": true,
       "requires": {
-        "mgu-deploy": "0.7.14",
-        "waze-on-cluster": "0.7.11"
+        "mgu-deploy": "0.8.0",
+        "waze-on-cluster": "0.11.0"
+      },
+      "texts": {
+        "ru": {
+          "title": "Яндекс Навигатор на приборной панели (CEBEP)",
+          "description": "ПОСЛЕ УСТАНОВКИ - ОДНА ПЕРЕЗАГРУЗКА. ПОСЛЕ КНОПКИ \"ПРИМЕНИТЬ ПАТЧ\" В КАРТАХ - ДВЕ ПЕРЕЗАГРУЗКИ С ПАУЗОЙ В ПАРУ МИНУТ: ЗОНА ВЕРНЁТСЯ САМА, ПЕРЕУСТАНАВЛИВАТЬ НЕ НУЖНО. В \"Картах на приборах\" у CarPlay будет написано \"Нужно обновление\" - ЭТО НОРМАЛЬНО, кнопку нажимать не надо. Ставит Яндекс Навигатор по центру приборной панели: сдвигает зону карты CarPlay. На некоторых айфонах Навигатор сам ставит курсор правее центра - это зависит от телефона, не от фикса. Нужны \"Карты на приборах\" (Maps on cluster) версии 0.11.0 или новее. Файл CarPlay в системном разделе не изменяется. Зона одна на все навигаторы CarPlay: в Apple Maps и Waze подсказки могут сместиться. Удаление возвращает штатную зону. Если установлен старый cluster-yandex-safearea-fix - удалите его: с новыми картами он не работает. Если после его удаления карта с телефона пропала со щитка - в \"Картах на приборах\" нажмите \"Применить патч\" и перезагрузите голову дважды."
+        }
       }
     }
   ]

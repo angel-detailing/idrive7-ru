@@ -5,13 +5,8 @@
  * the one shown: 'Exhaust Flap' always; 'Engine Map', 'Max Cooling', 'Burbles', 'Active Sound'
  * for the tune picked in Settings (tune.js); 'xDrive' with the experimental setting (xdrive.js).
  *
- * House style of the other apps: an "Exhaust Flap" title with the M→white underline up
- * top, the rear silencer in the middle (one silencer, two tailpipes; the flap is in the RIGHT
- * one, as on the car, its butterfly turning in the bore; smoke out of the left tailpipe always
- * and out of the right one as far as the flap is open), the big state word, the status line
- * (auto.js: the driving mode, the Close rpm guard, hold) and the four buttons (Open / Close /
- * OEM / Drive mode) across the bottom — the selected one filled red, like the other apps (drawn
- * with G.button; the HMI bar is hidden in main.js). A fifth arg `act` carries the press callbacks.
+ * The exhaust page pairs the four mode controls with a live view of the silencer,
+ * the state and the status line. A fifth arg `act` carries the press callbacks.
  *
  * GPU-safe: the silencer is a cached layer (muffler_img.js), the rest circle / roundRect /
  * strokeRoundRect / line / convex quad / text.
@@ -49,27 +44,33 @@ function draw(cv, G, t, v, act) {
     if (page === 'xDrive') return drawXDrive(cv, G, t, v.xdrive || {}, act || {}, bottom);
     if (page === 'xDrive live') return drawXDriveLive(cv, G, t, v.xlive || {}, v.xdrive || {}, bottom);
 
-    // --- the rear silencer, the flap's butterfly in the right tailpipe ---
-    drawMuffler(cv, G, t, 100, G.TOP + 12, W - 200, bottom - 142 - G.TOP, v);
-
-    // --- state word (big), centered below the figure (no DME/version clutter) ---
-    const word = v.confirmed !== 'UNKNOWN' ? v.confirmed : v.requested;
+    const side = cv.own ? 484 : 32;
+    const visualWidth = W - side - 32;
+    const middle = side + visualWidth / 2;
+    if (cv.own) {
+        cv.fillRect(side - 12, G.TOP + 22, 1, bottom - G.TOP - 34, t.panelEdge);
+        cv.text('Exhaust Flap', 56, G.TOP + 53, 32, t.text, { font: 'bold' });
+        drawButtons(cv, G, t, v, act, G.TOP + 82, side - 92);
+    }
+    drawMuffler(cv, G, t, side, G.TOP + 18, visualWidth, bottom - 128 - G.TOP, v);
+    const word = v.confirmed;
     const col = word === 'OPEN' ? (t.accent2 || '#81c4ff') : word === 'CLOSED' ? (t.crit || '#ef2b2d') : t.text;
-    cv.text(word, W / 2, bottom - 96, 48, col, { align: 'center', font: 'bold', spacing: 2 });
+    const known = word && word !== 'UNKNOWN';
+    const translated = translate(known ? word : 'Flap position not confirmed');
+    const stateLabel = known && translated === word ? G.nameCase(word) : translated;
+    cv.text(stateLabel, middle, bottom - 57, known ? 42 : 30, known ? col : t.dim,
+        { align: 'center', font: 'bold', spacing: 0.3, literal: true });
 
     // only a genuine safety block speaks up; a timeout / no-answer (car asleep) shows
     // NOTHING, and no "sending…" clutter either.
     if (v.error) {
-        cv.text('! ' + v.error, W / 2, bottom - 64, 14, t.crit, { align: 'center', font: 'label' });
+        cv.text('! ' + v.error, middle, bottom - 22, 19, t.crit, { align: 'center', font: 'label' });
     } else if (v.note) {
         // Drive mode's driving mode, the Close rpm pause or the no-rpm fail-safe, hold: one line under the word
-        cv.text(noteText(v.note.text), W / 2, bottom - 64, 17, v.note.warn ? (t.warn || '#d29922') : t.dim,
+        cv.text(noteText(v.note.text), middle, bottom - 22, 20, v.note.warn ? (t.warn || '#d29922') : t.dim,
             { align: 'center', font: 'label', literal: true });
     }
 
-    // --- the four mode buttons on the canvas, the selected one red — like the other
-    // apps (G.button draws when the app owns the screen; the HMI bar is hidden). ---
-    drawButtons(cv, G, t, v, act, bottom);
     return cv;
 }
 
@@ -85,8 +86,7 @@ function noteText(s) {
     return whole !== s ? whole : s.split(' · ').map((p) => translate(p)).join(' · ');
 }
 
-/** OPEN · CLOSE · OEM · DRIVE MODE across the bottom; the selected one (v.selected, else v.requested) filled red. */
-function drawButtons(cv, G, t, v, act, bottom) {
+function drawButtons(cv, G, t, v, act, top, width) {
     act = act || {};
     const modes = [
         { k: 'OPEN', label: 'Open', run: act.open },
@@ -94,17 +94,13 @@ function drawButtons(cv, G, t, v, act, bottom) {
         { k: 'OEM', label: 'OEM', run: act.oem },
         { k: 'DRIVE', label: 'Drive mode', run: act.drive },      // follow the driving mode (auto.js)
     ];
-    const bw = 236, bh = 56, gap = 30, by = bottom - 56;
-    let bx = (W - (modes.length * bw + (modes.length - 1) * gap)) / 2;
-    for (const m of modes) {
-        const on = m.k === (v.selected || v.requested);
-        const busy = !!v.busy && m.k !== 'OEM';     // OEM stays pressable: it is queued, never dropped
-        const opts = on
-            ? { color: t.crit || '#ef2b2d', primary: true, key: 'la_' + m.k, busy }   // selected = red
-            : { key: 'la_' + m.k, busy };                                             // others = outline
-        G.button(cv, t, bx, by, bw, bh, m.label, m.run || (() => {}), opts);
-        bx += bw + gap;
-    }
+    modes.forEach((mode, index) => {
+        const primary = mode.k === (v.selected || v.requested);
+        const busy = !!v.busy && mode.k !== 'OEM';
+        G.button(cv, t, 56, top + index * 73, width, 61, mode.label, mode.run || (() => {}), {
+            align: 'left', primary, key: 'la_' + mode.k, busy,
+        });
+    });
 }
 
 /* ------------------------------------------------------- tune pages (tune.js) -- */
@@ -133,10 +129,10 @@ function buttonRow(cv, G, t, specs, bottom, bw, busy, keyPrefix) {
 /** Engine Map: the active map big, four slot bars, MAP 1-4 (one press switches). */
 function drawMap(cv, G, t, m, act, bottom) {
     const cy = G.TOP + (bottom - G.TOP - 96) / 2 - 20;
-    cv.text(m.map ? 'MAP ' + m.map : 'MAP –', W / 2, cy + 30, 112, m.map ? t.text : t.dim,
-        { align: 'center', font: 'bold', spacing: 4 });
+    cv.text(m.map ? 'Map ' + m.map : 'Map –', W / 2, cy + 30, 112, m.map ? t.text : t.dim,
+        { align: 'center', font: 'bold', spacing: 0.3 });
     cv.text(m.map ? (m.mapConfirmed ? 'Active map · read from the DME' : 'Selected map · accepted by the DME')
-        : 'Pick a map', W / 2, cy + 74, 18, t.dim, { align: 'center', font: 'label', spacing: 1 });
+        : 'Pick a map', W / 2, cy + 74, 18, t.dim, { align: 'center', font: 'label', spacing: 0.3 });
     const pw = 120, pg = 18, px0 = (W - (4 * pw + 3 * pg)) / 2;
     for (let i = 0; i < 4; i++) {
         cv.roundRect(px0 + i * (pw + pg), cy + 96, pw, 8, 4, m.map === i + 1 ? RED(t) : G.withAlpha('#ffffff', 0.12));
@@ -160,7 +156,7 @@ function drawMap(cv, G, t, m, act, bottom) {
 function drawPin(cv, G, t, p, act, bottom) {
     const rowH = 56, rowGap = 18, padTop = bottom - 2 * rowH - rowGap;
     const cy = G.TOP + (padTop - G.TOP) / 2 - 40;
-    cv.text(p.title, W / 2, cy, 30, t.text, { align: 'center', font: 'bold', spacing: 1 });
+    cv.text(p.title, W / 2, cy, 30, t.text, { align: 'center', font: 'bold', spacing: 0.3 });
     const r = 11, gap = 40, x0 = W / 2 - ((p.len - 1) * gap) / 2;
     for (let i = 0; i < p.len; i++) {
         if (i < p.digits) cv.circle(x0 + i * gap, cy + 46, r, t.text);
@@ -192,7 +188,7 @@ function drawCooling(cv, G, t, m, act, bottom) {
     const ice = t.accent2 || '#81c4ff';
     const r = Math.min(104, (bottom - G.TOP - 200) / 2);
     drawFan(cv, G, t, W / 2, G.TOP + 24 + r + 10, r, on ? ice : G.withAlpha('#ffffff', 0.35));
-    cv.text(m.cooling || 'OFF', W / 2, bottom - 112, 48, on ? ice : t.text, { align: 'center', font: 'bold', spacing: 2 });
+    cv.text(G.nameCase(m.cooling || 'OFF'), W / 2, bottom - 112, 48, on ? ice : t.text, { align: 'center', font: 'bold', spacing: 0.3 });
     // ON needs the engine running (tune.js MIN_COOLING_RPM); shown under the fan
     const rpmText = m.rpm == null ? 'Engine speed unknown' : m.rpm > (m.minCoolingRpm || 500)
         ? 'Engine running · ' + Math.round(m.rpm) + ' rpm' : 'Engine off · needs over ' + (m.minCoolingRpm || 500) + ' rpm';
@@ -207,8 +203,8 @@ function drawCooling(cv, G, t, m, act, bottom) {
 function drawBurbles(cv, G, t, m, act, bottom) {
     const cy = G.TOP + (bottom - G.TOP - 96) / 2 - 20;
     const agg = typeof m.targetAgg === 'number' ? m.targetAgg : 0;
-    cv.text(agg.toFixed(1), W / 2, cy + 30, 112, t.text, { align: 'center', font: 'bold', spacing: 4 });
-    cv.text('Aggression 0.0 – 12.0', W / 2, cy + 74, 18, t.dim, { align: 'center', font: 'label', spacing: 1 });
+    cv.text(agg.toFixed(1), W / 2, cy + 30, 112, t.text, { align: 'center', font: 'bold', spacing: 0.3 });
+    cv.text('Aggression 0.0 – 12.0', W / 2, cy + 74, 18, t.dim, { align: 'center', font: 'label', spacing: 0.3 });
     const state = m.burbles === null || m.burbles === undefined ? 'unknown'
         : m.burbles === 'off' ? 'off' : m.burbles === 'custom' ? 'custom value' : m.burbles;
     cv.text('Now on the DME: ' + state, W / 2, cy + 104, 18, t.dim, { align: 'center', font: 'label' });
@@ -223,9 +219,9 @@ function drawBurbles(cv, G, t, m, act, bottom) {
 function drawAsd(cv, G, t, m, act, bottom) {
     const cy = G.TOP + (bottom - G.TOP - 96) / 2 - 20;
     const word = m.asd === true ? 'ON' : m.asd === false ? 'OFF' : '–';
-    cv.text(word, W / 2, cy + 30, 112, m.asd == null ? t.dim : t.text, { align: 'center', font: 'bold', spacing: 4 });
+    cv.text(G.nameCase(word), W / 2, cy + 30, 112, m.asd == null ? t.dim : t.text, { align: 'center', font: 'bold', spacing: 0.3 });
     cv.text('Active Sound Design · the last setting the DME accepted', W / 2, cy + 74, 18, t.dim,
-        { align: 'center', font: 'label', spacing: 1 });
+        { align: 'center', font: 'label', spacing: 0.3 });
     noteLine(cv, G, t, m, bottom);
     buttonRow(cv, G, t, [['On', act.asd && act.asd(true), m.asd === true],
         ['Off', act.asd && act.asd(false), m.asd === false]], bottom, 236, m.busy, 'la_asd');
@@ -237,7 +233,7 @@ function drawXDrive(cv, G, t, x, act, bottom) {
     const cy = G.TOP + 30;
     const word = x.mode === 'AWD' ? 'AWD' : x.mode === 'RWD' ? 'RWD' : x.mode === 'REQUESTED' ? 'RWD REQUESTED' : '–';
     const col = x.mode === 'RWD' ? RED(t) : x.mode === 'AWD' ? t.text : x.mode === 'REQUESTED' ? (t.warn || '#d29922') : t.dim;
-    cv.text(word, W / 2, cy + 64, x.mode === 'REQUESTED' ? 64 : 96, col, { align: 'center', font: 'bold', spacing: 4 });
+    cv.text(G.nameCase(word), W / 2, cy + 64, x.mode === 'REQUESTED' ? 64 : 96, col, { align: 'center', font: 'bold', spacing: 0.3 });
     const from = x.modeFrom === 'lmv' ? 'read from the transfer case' : 'read from the DSC';
     const back = x.onAvailable ? 'xDrive on brings it back' : 'back after an ignition cycle';
     const sub = x.mode === 'AWD' ? 'xDrive active · ' + from
@@ -247,7 +243,7 @@ function drawXDrive(cv, G, t, x, act, bottom) {
         : x.supported === false ? 'This DSC does not offer LMV_FUNKTION'
         : x.path === 'vip' ? 'Sent through the VIP · the front-axle torque shows the effect'
         : 'The transfer case reports the mode once read';
-    cv.text(sub, W / 2, cy + 100, 18, t.dim, { align: 'center', font: 'label', spacing: 1 });
+    cv.text(sub, W / 2, cy + 100, 18, t.dim, { align: 'center', font: 'label', spacing: 0.3 });
 
     // the conditions the DSC wants: green = seen, red = not met, grey = the head unit cannot tell
     const checks = x.checks || [];
@@ -311,18 +307,18 @@ function drawXDriveLive(cv, G, t, x, xd, bottom) {
     // the readings
     const nm = xd && xd.torque ? xd.torque.actual.toFixed(0) + ' Nm' : '--';
     const rows = [
-        ['FRONT / REAR', front === null ? '--' : Math.round(front) + ' / ' + Math.round(rear) + ' %'],
-        ['FRONT AXLE TORQUE', nm],
-        ['FRONT AXLE AGAINST REAR', pct(x.axle, 1)],
-        ['STEERING WHEEL', G.isNum(x.steer) ? Math.round(x.steer) + '°' : '--'],
-        ['YAW RATE', G.isNum(x.yaw) ? x.yaw.toFixed(1) + ' °/s' : '--'],
-        ['LATERAL', G.isNum(x.gLat) ? x.gLat.toFixed(2) + ' g' : '--'],
-        ['LONGITUDINAL', G.isNum(x.gLong) ? x.gLong.toFixed(2) + ' g' : '--'],
+        ['Front / rear', front === null ? '--' : Math.round(front) + ' / ' + Math.round(rear) + ' %'],
+        ['Front axle torque', nm],
+        ['Front axle against rear', pct(x.axle, 1)],
+        ['Steering wheel', G.isNum(x.steer) ? Math.round(x.steer) + '°' : '--'],
+        ['Yaw rate', G.isNum(x.yaw) ? x.yaw.toFixed(1) + ' °/s' : '--'],
+        ['Lateral', G.isNum(x.gLat) ? x.gLat.toFixed(2) + ' g' : '--'],
+        ['Longitudinal', G.isNum(x.gLong) ? x.gLong.toFixed(2) + ' g' : '--'],
     ];
     const step = Math.max(44, Math.min(60, (bottom - G.TOP - 80) / rows.length));
     rows.forEach(([label, value], i) => {
         const y = G.TOP + 56 + i * step;
-        cv.text(label, 820, y, 20, t.dim, { font: 'bold', spacing: 1.2 });
+        cv.text(label, 820, y, 20, t.dim, { font: 'bold', spacing: 0.3 });
         cv.text(value, 1520, y, 28, value === '--' ? t.dim : t.text, { font: 'bold', align: 'right' });
     });
     cv.text('Read only · wheel slip compared between the wheels, above 5 km/h' + (xd && xd.torque ? '' : ' · front axle torque with the xDrive tab\'s setting'),
@@ -367,6 +363,7 @@ function drawMuffler(cv, G, t, x, y, w, h, v) {
         pic.mufflerSoft = true;
     }
     cv.blit(pic, ix, iy);
+    if (v.confirmed !== 'OPEN' && v.confirmed !== 'CLOSED') return;
     const L = IMG.BORES.left, R = IMG.BORES.right;
     const rx = ix + R.c[0], ry = iy + R.c[1], lx = ix + L.c[0], ly = iy + L.c[1];
     flapPlate(cv, G, rx, ry, R.a, R.b, R.rot, open);
@@ -403,11 +400,12 @@ function flapPlate(cv, G, cx, cy, a, b, rot, open) {
 function smoke(cv, G, ox, oy, dir, amt, ts, seed) {
     if (amt < 0.04) return;
     const N = 10, period = 2.4;
+    const spread = cv.own ? 0.28 : 1;
     for (let i = 0; i < N; i++) {
         const p = ((ts / period + i / N + seed) % 1 + 1) % 1;
-        const x = ox + dir * (24 + p * 150) + Math.sin(ts * 1.7 + i * 1.3) * 7 * p;
+        const x = ox + dir * (24 + p * 150) * spread + Math.sin(ts * 1.7 + i * 1.3) * 7 * p;
         const y = oy + (p * 18 - p * p * 95);
-        const r = 7 + p * 40;
+        const r = 7 + p * 40 * spread;
         const al = amt * 0.42 * (1 - p) * Math.min(1, p * 5);
         if (al < 0.004) continue;
         cv.circle(x, y, r, G.withAlpha('#d8dce2', al * 0.45));

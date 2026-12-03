@@ -359,7 +359,8 @@ ok(Math.round(S.hueOf([0, 0, 255])) === 240 && S.hsv(120, 1, 1).join() === '0,25
     const shows = [];
     const fake = { scene: null, overs: {}, show(s) { this.scene = s; shows.push(s); }, carColour() { this.scene = null; shows.push(null); }, dim(f) { this.f = f; }, flash(rgb, ms) { this.flashed = [rgb, ms]; },
         overlay(k, test, at) { if (test) this.overs[k] = { test, at }; else delete this.overs[k]; },
-        carOwn(k, test) { if (test) this.owns = test; else delete this.owns; } };
+        // (owns: the doors' carOwn as before; ownsBy: every key's, the footwell's among them)
+        carOwn(k, test) { this.ownsBy = this.ownsBy || {}; if (test) this.ownsBy[k] = test; else delete this.ownsBy[k]; if (k === 'carDoor') { if (test) this.owns = test; else delete this.owns; } } };
     const amb = new EventEmitter(); amb._m = 'comfort'; amb.mode = () => amb._m;
     const c = new Control({ settings, lights: fake, ambient: amb, log });
     c.start();
@@ -506,6 +507,20 @@ ok(Math.round(S.hueOf([0, 0, 255])) === 240 && S.hsv(120, 1, 1).join() === '0,25
     ok(cmds.length === 1 && cmds[0][2] === 0x25 && fake.overs.doors && fake.overs.doors.test(pl(0x0c)), 'doorCar refused: our red blink instead');
     ok(!fake.owns, 'doorCar refused: the door\'s lights ours again');
     c.doors([]); values.doorCar = undefined; c.carDoorSetting(); delete fake.command;
+    // the footwell lights' white (#275): the car's with a door open (footwellDoor, on by default), or always (footwellCar)
+    const fwOwn = () => fake.ownsBy && fake.ownsBy.footwell;
+    c.doors(['driver front']);
+    ok(fwOwn() && fwOwn()({ name: 'Footwell driver front' }) && fwOwn()({ name: 'Footwell passenger rear' }) && !fwOwn()({ name: 'Driver front door line' }),
+        'a door open: the footwell lights are the car\'s (its white entry light), the rest ours');
+    c.doors([]);
+    ok(!fwOwn(), 'the doors shut: the footwell lights ours again');
+    values.footwellDoor = false; c.doors(['driver front']);
+    ok(!fwOwn(), 'footwellDoor off: the footwell lights stay ours with a door open');
+    c.doors([]); values.footwellDoor = undefined;
+    values.footwellCar = true; c.signals();
+    ok(fwOwn() && fwOwn()({ name: 'Footwell driver rear' }), 'footwellCar: the footwell lights the car\'s all the time (the reading light too)');
+    values.footwellCar = undefined; c.signals();
+    ok(!fwOwn(), 'footwellCar off: ours again');
     delete fake.lights;
     values.turnGlow = undefined; values.doorRed = undefined; c.doors([]); c.turn(null);
     // a restart with Welcome on: the sweep, then the look
@@ -562,6 +577,53 @@ ok(Math.round(S.hueOf([0, 0, 255])) === 240 && S.hsv(120, 1, 1).join() === '0,25
         ok(hw.some((w) => w.on === 1 && w.at - end < 5000), 'after a blink: the still colour renewed before the blink\'s 5 s hold runs out');
         lc.stop();
         await sleep(50);
+    }
+
+    // #264: upper and lower in two colours. Once they're on, a renewal (every 40 s) and the once-more after it never
+    // put one zone's colour on the other's lights (the bus-wide NAD 0 write did: the upper lights flashed the lower
+    // colour until their own writes came); a colour change still goes out with NAD 0 first
+    {
+        let clock = 2e6;
+        const BUS2 = [[0x0f, 0x0c], [0x15, 0x01, 0x05, 0x13]], shown = BUS2.map((b) => b.map(() => null)), log2 = [];
+        let lc = null, wrong = 0, nad0 = 0, after = false;
+        const want = (l) => { const w = lc.at(l); return w ? L.writeFrame(l.bus, l.nad, w.rgb, w.bright, 60).slice(5, 8).join() : null; };
+        const zdiag = { physical: async (t, sid, data) => {
+            await sleep(1);
+            if (t !== L.BDC) return null;
+            const bus = data[0] === 0xda ? 0 : 1;
+            if (sid === 0x22) {
+                const b = [0x62].concat(data);
+                for (let i = 0; i < 26; i++) b.push.apply(b, BUS2[bus][i] ? [BUS2[bus][i], 0, 0, 0, 100, 0, 0, 0, 0, 0] : [0xff, 0xff, 0xff, 0xff, 0x7f, 3, 7, 7, 7, 7]);
+                return b.concat([2]);
+            }
+            const nad = data[2], rgb = data.slice(5, 8).join();
+            if (nad === 0) shown[bus] = shown[bus].map(() => rgb); else shown[bus][nad - 1] = rgb;
+            if (after) {
+                if (nad === 0) nad0++;
+                lc.lights.forEach((l) => { if (shown[l.bus][l.nad - 1] !== null && shown[l.bus][l.nad - 1] !== want(l)) { wrong++; log2.push(l.name); } });
+            }
+            return [0x6e, data[0], data[1]];
+        } };
+        lc = new Lights({ diag: zdiag, log, now: () => clock, checkMs: 40 });
+        await lc.find();
+        const blueGreen = { kind: 'solid', upper: { rgb: [0, 0, 255], bright: 80 }, lower: { rgb: [0, 255, 0], bright: 80 } };
+        const w0 = lc.writes;
+        lc.show(blueGreen);
+        for (let i = 0; i < 20; i++) { await sleep(10); clock += 100; lc._kick(); }
+        ok(lc.writes > w0 && lc.lights.every((l) => shown[l.bus][l.nad - 1] === want(l)), 'two colours: every light shows its own');
+        after = true;
+        const w1 = lc.writes;
+        for (let i = 0; i < 40; i++) { clock += 5000; lc._kick(); await sleep(15); }      // 200 s: five renewals
+        ok(lc.writes > w1 + 4, 'renewed meanwhile (' + (lc.writes - w1) + ' writes)');
+        ok(wrong === 0 && nad0 === 0, 'renewals and once-mores: no light shows the other zone\'s colour, no bus-wide write (' + wrong + ' wrong: ' + log2.slice(0, 3).join(', ') + ')');
+        after = false; nad0 = 0;
+        const n0 = [];
+        const orig = zdiag.physical; zdiag.physical = async (t, sid, data) => { if (sid === 0x2e) n0.push(data[2]); return orig(t, sid, data); };
+        lc.show({ kind: 'solid', upper: { rgb: [255, 0, 0], bright: 80 }, lower: { rgb: [255, 255, 0], bright: 80 } });
+        for (let i = 0; i < 20; i++) { await sleep(10); clock += 100; lc._kick(); }
+        ok(n0.indexOf(0) >= 0 && lc.lights.every((l) => shown[l.bus][l.nad - 1] === want(l)), 'a new colour: still a bus-wide write (NAD 0) where most lights take it, then every light its own');
+        lc.stop();
+        await sleep(30);
     }
 
     // decorWith (#140): the decor lights with the upper colour (default) or the lower one, as BMW groups them
