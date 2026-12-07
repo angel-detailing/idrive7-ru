@@ -2253,3 +2253,24 @@ Animation for	Анимация для режима
 Preview for	Предпросмотр режима
 Editing mode	Настройка режима
 The look is applied when the mode is active.	Настройка применяется при выборе этого режима.
+Quick flasher pulls that start the strobe	Сколько коротких миганий дальним светом запускают стробоскоп
+Battery Control at every start (plug-in hybrid)	Включать Battery Control при каждом запуске (подключаемый гибрид)
+xDrive: Cancel hold 4 s	xDrive: удержание кнопки Cancel 4 с
+Off · the steering wheel is not read	Выкл. · кнопки руля не отслеживаются
+Learn · hold Cancel 3 s, release	Обучение · удерживайте Cancel 3 с, затем отпустите
+On · hold Cancel 4 s: xDrive off / on	Вкл. · удерживайте Cancel 4 с для переключения xDrive
+Pressure unit (boost, oil, fuel, tyres)	Единицы давления (наддув, масло, топливо, шины)
+Distance and speed	Расстояние и скорость
+km, km/h	км, км/ч
+miles, mph	мили, миль/ч
+Fuel volume (with miles: consumption in mpg)	Объём топлива (при выборе миль расход показывается в милях на галлон)
+litres	литры
+US gallons	галлоны США
+UK gallons	британские галлоны
+Lambda shown as	Формат показаний лямбда
+AFR (air-fuel ratio)	AFR (соотношение воздуха и топлива)
+Yellow shift band on the rev bar (warm engine)	Жёлтая зона переключения на шкале оборотов (прогретый двигатель)
+From the shift point to the redline	От точки переключения до красной зоны
+500 rpm before the shift point	За 500 об/мин до точки переключения
+1000 rpm before the shift point	За 1000 об/мин до точки переключения
+1500 rpm before the shift point	За 1500 об/мин до точки переключения

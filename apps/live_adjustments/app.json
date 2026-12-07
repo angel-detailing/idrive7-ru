@@ -2,7 +2,7 @@
   "id": "live_adjustments",
   "title": "Настройка двигателя",
   "description": "Настройки двигателя и заслонки выхлопа. В режимах BM3 и MHD доступны переключение карт, настройка хлопков на сбросе газа, ASD и максимальное охлаждение. Экспериментальное отключение xDrive до следующего цикла зажигания включается отдельно.",
-  "version": "0.9.23",
+  "version": "0.9.25",
   "vendor": "custom",
   "loggingId": "OAA0",
   "iconGlyph": "sliders",
@@ -29,7 +29,8 @@
       "DataPowerTrain2": "s"
     },
     "de.bmw.infrastructure.VehicleCondition": {
-      "VehicleCondition": "s"
+      "VehicleCondition": "s",
+      "vehicleConditionNoCrc": "s"
     },
     "de.bmw.infotainment.drivingexcitement.FES": {
       "statusFESVehicleDynamicSwitchHMI": "rs"
@@ -212,6 +213,26 @@
         [
           "on",
           "On · xDrive tab, xDrive off until ignition off"
+        ]
+      ]
+    },
+    {
+      "key": "xdriveWheel",
+      "label": "xDrive: Cancel hold 4 s",
+      "type": "choice",
+      "default": "off",
+      "options": [
+        [
+          "off",
+          "Off · the steering wheel is not read"
+        ],
+        [
+          "learn",
+          "Learn · hold Cancel 3 s, release"
+        ],
+        [
+          "on",
+          "On · hold Cancel 4 s: xDrive off / on"
         ]
       ]
     },

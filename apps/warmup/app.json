@@ -2,7 +2,7 @@
   "id": "warmup",
   "title": "Прогрев",
   "description": "Оценка времени прогрева масла и охлаждающей жидкости, предел оборотов при прогреве, охлаждение турбины и счётчик холодных пусков.",
-  "version": "1.12.11",
+  "version": "1.12.12",
   "vendor": "custom",
   "loggingId": "OA9A",
   "iconGlyph": "temp",
@@ -10,6 +10,11 @@
   "mguHmi": ["ID7", "ID8"],
   "requires": { "idrive7-renderd": "2.1.15" },
   "signals": {
+    "de.bmw.infrastructure.VehicleCondition": {
+      "_optional": "the car locked and left: the diagnostic link sends nothing, so it can sleep (kit/runtime/condition.js)",
+      "VehicleCondition": "s",
+      "vehicleConditionNoCrc": "s"
+    },
     "de.bmw.infotainment.vehicle.CDS": {
       "statusEngineSpeed2": "rs",
       "statusEngineTemperature": "rs",
