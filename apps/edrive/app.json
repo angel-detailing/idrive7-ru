@@ -2,7 +2,7 @@
   "id": "edrive",
   "title": "eDrive",
   "description": "Запас хода на электротяге, мощность и состояние тяговой батареи, история зарядки и параметры аккумуляторов 12 В и 48 В при наличии.",
-  "version": "2.11.21",
+  "version": "2.11.23",
   "autostart": true,
   "vendor": "custom",
   "loggingId": "OA9C",
@@ -389,6 +389,9 @@
       "type": "bool",
       "default": false
     },
+    {"key": "lowSocMode", "label": "Sport at a low charge (plug-in hybrid)", "type": "choice", "default": "off", "options": [["off", "Off"], ["sport", "Sport"], ["sportInd", "Sport Individual"], ["sportPlus", "Sport Plus"]]},
+    {"key": "lowSocAt", "label": "Low charge: switch at", "type": "number", "unit": "%", "default": 20, "steps": [10, 15, 20, 25, 30, 40, 50]},
+    {"key": "lowSocFrom", "label": "Low charge: switch from", "type": "choice", "default": "both", "options": [["both", "Electric and Hybrid"], ["electric", "Electric only"], ["hybrid", "Hybrid only"]]},
     {
       "key": "poll",
       "label": "Read charge every",

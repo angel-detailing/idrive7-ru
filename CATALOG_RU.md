@@ -2,7 +2,7 @@
 
 Каталог исходников с 20 приложениями и дополнением для Яндекс Карт для iDrive 7. Подключение в MGU Store: `angel-detailing/idrive7-ru`, ветка `main`.
 
-- Основные приложения: [idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps/tree/0a06fd85908dbe6139d96ba1b423d171d119ce77), с русскими подписями, графитовыми панелями и единым набором иконок. Приложения IterioDev и Doom исключены.
+- Основные приложения: [idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps/tree/3910df70711834c2ee03a06f5d9c92f1f176cad1), с русскими подписями, графитовыми панелями и единым набором иконок. Приложения IterioDev и Doom исключены.
 - Карты на приборной панели: [idrive-apps](https://github.com/robertnisipeanu/idrive-apps), версия 0.7.0 с русской локализацией, которую приложение выбирает по языку iDrive. Для установки в Store также подключите `robertnisipeanu/idrive-apps` с каналом «Релизы». Оттуда загружаются `waze-on-cluster` 0.15.0 или новее и его зависимость `cluster-render`.
 - Системный монитор: [hexlay/idrive7-system-monitor](https://github.com/hexlay/idrive7-system-monitor), локальная версия 1.0.10 на базе 1.0.9 с обновлённым оформлением. Лицензии в `licenses/sys_monitor/`.
 
