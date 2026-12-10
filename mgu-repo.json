@@ -173,6 +173,21 @@
       "uninstallable": true
     },
     {
+      "id": "bmwcaminfo-voice",
+      "kind": "tool",
+      "path": "components/speedcam-voice",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "SpeedCAM — звуковой сервис",
+          "description": "Русская и английская озвучка предупреждений о дорожных камерах."
+        }
+      }
+    },
+    {
       "id": "aurelm_speed_camera_warning",
       "kind": "app",
       "path": "components/speedcam",

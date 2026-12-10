@@ -1,0 +1,3 @@
+# Preserve the original release payload byte for byte.
+files/** -text -whitespace
+units/** -text -whitespace

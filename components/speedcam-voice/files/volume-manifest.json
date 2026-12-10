@@ -1,0 +1,2270 @@
+{
+  "audio/volume-10/camera-500.m4a": {
+    "volume": 10,
+    "source": "camera-500.m4a",
+    "sha256": "f13bbe116997acaf1f6be90c0c0aaf68491721448031b061fc0ac33e6fcdbc3f",
+    "rmsRatio": 0.09981
+  },
+  "audio/volume-20/camera-500.m4a": {
+    "volume": 20,
+    "source": "camera-500.m4a",
+    "sha256": "5f9d585aa05e20f1fd84a1ea5e60c72d1a88f43f3791c56474f162672c452743",
+    "rmsRatio": 0.19973
+  },
+  "audio/volume-30/camera-500.m4a": {
+    "volume": 30,
+    "source": "camera-500.m4a",
+    "sha256": "9bc9ad1e0c070fe70416928b0ad151feee39e6b4b0a460e2f34197e902dbcfd4",
+    "rmsRatio": 0.30001
+  },
+  "audio/volume-40/camera-500.m4a": {
+    "volume": 40,
+    "source": "camera-500.m4a",
+    "sha256": "875a330416dc4dc7022ffd6208ac437f41453deed40bff8fca561d67d444591c",
+    "rmsRatio": 0.39983
+  },
+  "audio/volume-50/camera-500.m4a": {
+    "volume": 50,
+    "source": "camera-500.m4a",
+    "sha256": "754b1200011dded823e0bb9fc618ce58192a75bd37c92582834dcf281223d9b2",
+    "rmsRatio": 0.49979
+  },
+  "audio/volume-60/camera-500.m4a": {
+    "volume": 60,
+    "source": "camera-500.m4a",
+    "sha256": "811741f3f0a2e980d19742ce7c897426d25d4a1bc57686eb82ebe40192a8b313",
+    "rmsRatio": 0.59995
+  },
+  "audio/volume-70/camera-500.m4a": {
+    "volume": 70,
+    "source": "camera-500.m4a",
+    "sha256": "448d0ecbb50c997518fd34f4f67eecb658153d6fbb82c3b11db24374d403d428",
+    "rmsRatio": 0.69985
+  },
+  "audio/volume-80/camera-500.m4a": {
+    "volume": 80,
+    "source": "camera-500.m4a",
+    "sha256": "3be5d8e8e672082b72fcf806a1fded836fbf31b130a93523e44ea6068a2a1155",
+    "rmsRatio": 0.79972
+  },
+  "audio/volume-90/camera-500.m4a": {
+    "volume": 90,
+    "source": "camera-500.m4a",
+    "sha256": "e75eb5c12739dedba458755216027c641d8585d7c85e3b44b2a11cc68eeb2201",
+    "rmsRatio": 0.89962
+  },
+  "audio/volume-10/camera-200.m4a": {
+    "volume": 10,
+    "source": "camera-200.m4a",
+    "sha256": "2c6f432201781cca8bcf3ac1e20831d2ebff1bceb1a30c934a4d4c4d54f78476",
+    "rmsRatio": 0.0999
+  },
+  "audio/volume-20/camera-200.m4a": {
+    "volume": 20,
+    "source": "camera-200.m4a",
+    "sha256": "cb731d8e6f212d046746e4dbc7c3e9ba5efed537b04afd5595845b59d7a2c543",
+    "rmsRatio": 0.20007
+  },
+  "audio/volume-30/camera-200.m4a": {
+    "volume": 30,
+    "source": "camera-200.m4a",
+    "sha256": "dc2c143265620822ddbba2422371b53ad42ff80ea9e9772f7644bb87e92ce693",
+    "rmsRatio": 0.30019
+  },
+  "audio/volume-40/camera-200.m4a": {
+    "volume": 40,
+    "source": "camera-200.m4a",
+    "sha256": "50fa36e6bf3be21b0710ade25f81e54faed1fca9cc5c2b0539e78291a952148b",
+    "rmsRatio": 0.4001
+  },
+  "audio/volume-50/camera-200.m4a": {
+    "volume": 50,
+    "source": "camera-200.m4a",
+    "sha256": "beede2aabbc3adfae984e1dfe612b2de5bbdee5d10eb1ed6e842c7bf2088c49d",
+    "rmsRatio": 0.5004
+  },
+  "audio/volume-60/camera-200.m4a": {
+    "volume": 60,
+    "source": "camera-200.m4a",
+    "sha256": "7eb11298fe3a9b43e1ef8a8f61f6f8d0618057ccc997b679d59301cb30d107e8",
+    "rmsRatio": 0.60031
+  },
+  "audio/volume-70/camera-200.m4a": {
+    "volume": 70,
+    "source": "camera-200.m4a",
+    "sha256": "0af1eeaf1a6e088c5e3e2a00690cdb147f575dae80dbee1a764cf374bf7f6a09",
+    "rmsRatio": 0.70023
+  },
+  "audio/volume-80/camera-200.m4a": {
+    "volume": 80,
+    "source": "camera-200.m4a",
+    "sha256": "8a20b56f76ec3ea7def009fa1c337b02fbdf7f585642eea6f07f56f8dd79adfd",
+    "rmsRatio": 0.79996
+  },
+  "audio/volume-90/camera-200.m4a": {
+    "volume": 90,
+    "source": "camera-200.m4a",
+    "sha256": "b302704337b1b0c869f9731e45bd8f248a5a40640661c143f21a8431ac8d10fc",
+    "rmsRatio": 0.89973
+  },
+  "audio/volume-10/strelka.m4a": {
+    "volume": 10,
+    "source": "strelka.m4a",
+    "sha256": "b257a55cfc45a311233585ed56f3a68bbf557643a026bd86a1169a138b408e66",
+    "rmsRatio": 0.09987
+  },
+  "audio/volume-20/strelka.m4a": {
+    "volume": 20,
+    "source": "strelka.m4a",
+    "sha256": "4c45ab971974ef8ce6402b385f592254031b019072ccb565ac3305274df04783",
+    "rmsRatio": 0.2
+  },
+  "audio/volume-30/strelka.m4a": {
+    "volume": 30,
+    "source": "strelka.m4a",
+    "sha256": "04d1b78567f843be239f5c11848287e1da2dba780651c6849254e611dc1396f0",
+    "rmsRatio": 0.30007
+  },
+  "audio/volume-40/strelka.m4a": {
+    "volume": 40,
+    "source": "strelka.m4a",
+    "sha256": "cdce3cd51d2639134b720790a4da87cc38edfc2c10b37abd7b20ac73141f91b8",
+    "rmsRatio": 0.40028
+  },
+  "audio/volume-50/strelka.m4a": {
+    "volume": 50,
+    "source": "strelka.m4a",
+    "sha256": "dc7297bdb3cba22d4b87f908b5ed7edd83b32654620f550719347e49b2998079",
+    "rmsRatio": 0.50025
+  },
+  "audio/volume-60/strelka.m4a": {
+    "volume": 60,
+    "source": "strelka.m4a",
+    "sha256": "3e4d9a8caeffa76a6db1b1687abf026bba64fd189f877dd5cf80370ba93083ff",
+    "rmsRatio": 0.60045
+  },
+  "audio/volume-70/strelka.m4a": {
+    "volume": 70,
+    "source": "strelka.m4a",
+    "sha256": "a6c665801d38dd2cbae57e2117a57c91b9e8f65502691e153d7cb1895dbdd3d1",
+    "rmsRatio": 0.70041
+  },
+  "audio/volume-80/strelka.m4a": {
+    "volume": 80,
+    "source": "strelka.m4a",
+    "sha256": "5e364ccd6b430058534f4314580c9680748d1c66fddc3998b52bb7552f022ff1",
+    "rmsRatio": 0.80066
+  },
+  "audio/volume-90/strelka.m4a": {
+    "volume": 90,
+    "source": "strelka.m4a",
+    "sha256": "7036f53df71d5a4e7bedbbfa940603970f0fbd770d4e23906b0ed67ca84e6bb1",
+    "rmsRatio": 0.90051
+  },
+  "audio/volume-10/strelka-200.m4a": {
+    "volume": 10,
+    "source": "strelka-200.m4a",
+    "sha256": "c3f8999acb81dc1363d44864858accd0324fa4dcd37529642b17b3d014b63ea6",
+    "rmsRatio": 0.09992
+  },
+  "audio/volume-20/strelka-200.m4a": {
+    "volume": 20,
+    "source": "strelka-200.m4a",
+    "sha256": "9f5180fc061a95c048dbaaac589fb481278027386d72b3fd1d8a06069cd5c5e8",
+    "rmsRatio": 0.19997
+  },
+  "audio/volume-30/strelka-200.m4a": {
+    "volume": 30,
+    "source": "strelka-200.m4a",
+    "sha256": "1effcaa6e18d088417b8b826ff841bca143d866aac147efc8b0db61541271574",
+    "rmsRatio": 0.30002
+  },
+  "audio/volume-40/strelka-200.m4a": {
+    "volume": 40,
+    "source": "strelka-200.m4a",
+    "sha256": "997833b5909bbb8eea1f84366b02480298f6e85d02a1b93d5f258fee04fa70d6",
+    "rmsRatio": 0.40003
+  },
+  "audio/volume-50/strelka-200.m4a": {
+    "volume": 50,
+    "source": "strelka-200.m4a",
+    "sha256": "ad2b8d46f85feb90acc31465df1690dfb57d1852ae7ac695b6a805ef91e382b4",
+    "rmsRatio": 0.50025
+  },
+  "audio/volume-60/strelka-200.m4a": {
+    "volume": 60,
+    "source": "strelka-200.m4a",
+    "sha256": "eebe1c9af46e33a9b7a5c06526d0367595c23e2adee916ca88a8b505c415310c",
+    "rmsRatio": 0.60007
+  },
+  "audio/volume-70/strelka-200.m4a": {
+    "volume": 70,
+    "source": "strelka-200.m4a",
+    "sha256": "62699d9373cbb7df8049c3e002bb6657bdeca845524da4884089af45ad81e6a9",
+    "rmsRatio": 0.69986
+  },
+  "audio/volume-80/strelka-200.m4a": {
+    "volume": 80,
+    "source": "strelka-200.m4a",
+    "sha256": "06db63f97d09be0ea372780e1f685407e6220dc0e4544c7417ada5046567ec72",
+    "rmsRatio": 0.79955
+  },
+  "audio/volume-90/strelka-200.m4a": {
+    "volume": 90,
+    "source": "strelka-200.m4a",
+    "sha256": "efc08c0b1a4622e1962ab2876d807dc566c77529c0849c0d8edca7722ebed536",
+    "rmsRatio": 0.89994
+  },
+  "audio/volume-10/avtodoria.m4a": {
+    "volume": 10,
+    "source": "avtodoria.m4a",
+    "sha256": "6997e304bfc6cf7260336c62079260f2028e34e5ba2ea68559d4bedf60ee83bd",
+    "rmsRatio": 0.09988
+  },
+  "audio/volume-20/avtodoria.m4a": {
+    "volume": 20,
+    "source": "avtodoria.m4a",
+    "sha256": "8100fe79266635745898c18fff4c8084a0871dfdf88c7a9f7fb7fd014230c813",
+    "rmsRatio": 0.19998
+  },
+  "audio/volume-30/avtodoria.m4a": {
+    "volume": 30,
+    "source": "avtodoria.m4a",
+    "sha256": "4a86afb96e0546084d375e8aca6c937146905a0c50d15a40b5bacb5eacab9fda",
+    "rmsRatio": 0.29992
+  },
+  "audio/volume-40/avtodoria.m4a": {
+    "volume": 40,
+    "source": "avtodoria.m4a",
+    "sha256": "06dc8f060304ecf9cc11583df3206b1e380f2b0f850f4188fad0de51f82333e8",
+    "rmsRatio": 0.40021
+  },
+  "audio/volume-50/avtodoria.m4a": {
+    "volume": 50,
+    "source": "avtodoria.m4a",
+    "sha256": "f6fbd464769acebe05d334a670c41960cabb54d5dfb07d9e7885515d6a9093e7",
+    "rmsRatio": 0.50005
+  },
+  "audio/volume-60/avtodoria.m4a": {
+    "volume": 60,
+    "source": "avtodoria.m4a",
+    "sha256": "286b4eb8345f40a063c9a34078bf6aabf23188d082ed8a663782da3c460b7256",
+    "rmsRatio": 0.60025
+  },
+  "audio/volume-70/avtodoria.m4a": {
+    "volume": 70,
+    "source": "avtodoria.m4a",
+    "sha256": "2f90d52ce640b2deef47e39c8de24a8d28ebcf26e815ba427e37cf9296a9c7b5",
+    "rmsRatio": 0.70019
+  },
+  "audio/volume-80/avtodoria.m4a": {
+    "volume": 80,
+    "source": "avtodoria.m4a",
+    "sha256": "ba7430bd7df43ca74ef68bf17a888bc03e0af9e4563d15447aadfed2f77ec059",
+    "rmsRatio": 0.80044
+  },
+  "audio/volume-90/avtodoria.m4a": {
+    "volume": 90,
+    "source": "avtodoria.m4a",
+    "sha256": "bbbd556d7a5f4833339f762c12b7b3f32f14f0e5f7077a5399f0b201efdf48bb",
+    "rmsRatio": 0.90012
+  },
+  "audio/volume-10/avtodoria-200.m4a": {
+    "volume": 10,
+    "source": "avtodoria-200.m4a",
+    "sha256": "bcbdeb42e0d49214ef0c172d1cfef1692bdf45029bbb89eda1c23d73922820d7",
+    "rmsRatio": 0.09976
+  },
+  "audio/volume-20/avtodoria-200.m4a": {
+    "volume": 20,
+    "source": "avtodoria-200.m4a",
+    "sha256": "71893a1b1b8fad1638ac5caa3535cfb2ecb487316d8ac77a42dfce8f944075c8",
+    "rmsRatio": 0.19991
+  },
+  "audio/volume-30/avtodoria-200.m4a": {
+    "volume": 30,
+    "source": "avtodoria-200.m4a",
+    "sha256": "a3878d2eee1cb47ae64b78a338192de0a7d9e624938faf76b860298dc0f29450",
+    "rmsRatio": 0.29997
+  },
+  "audio/volume-40/avtodoria-200.m4a": {
+    "volume": 40,
+    "source": "avtodoria-200.m4a",
+    "sha256": "657651ca3fa5f3079859822639d9c7457a552c05aff81b4b5d7a3501d5257213",
+    "rmsRatio": 0.3999
+  },
+  "audio/volume-50/avtodoria-200.m4a": {
+    "volume": 50,
+    "source": "avtodoria-200.m4a",
+    "sha256": "c65918a248c5da38fbf192c26e19926d354f5946d8d13531c2b5664476228d7e",
+    "rmsRatio": 0.50015
+  },
+  "audio/volume-60/avtodoria-200.m4a": {
+    "volume": 60,
+    "source": "avtodoria-200.m4a",
+    "sha256": "5e5db44869bf774d10b2e1a0bdeef1f07be464d08047cc55b61282fa3dd98924",
+    "rmsRatio": 0.59955
+  },
+  "audio/volume-70/avtodoria-200.m4a": {
+    "volume": 70,
+    "source": "avtodoria-200.m4a",
+    "sha256": "e5a6502e6771fc0ac82a8920220ce73cfcb35c961bf98a7aca05059dce2567c6",
+    "rmsRatio": 0.69967
+  },
+  "audio/volume-80/avtodoria-200.m4a": {
+    "volume": 80,
+    "source": "avtodoria-200.m4a",
+    "sha256": "774db45c5a88e4835d9bf255a55596dd0dfde7a7150d70a5cf0a3024c3ca7c1a",
+    "rmsRatio": 0.79974
+  },
+  "audio/volume-90/avtodoria-200.m4a": {
+    "volume": 90,
+    "source": "avtodoria-200.m4a",
+    "sha256": "5ec559d9421a0dc2117138624c0fc052a6aef4949af59370736d5a3d6d2864fc",
+    "rmsRatio": 0.89948
+  },
+  "audio/volume-10/avtodoria-average.m4a": {
+    "volume": 10,
+    "source": "avtodoria-average.m4a",
+    "sha256": "048d26ea7d3a3da008446bfb79737a265200ac08f84e32e9c8dbf7bbacdb3d59",
+    "rmsRatio": 0.09988
+  },
+  "audio/volume-20/avtodoria-average.m4a": {
+    "volume": 20,
+    "source": "avtodoria-average.m4a",
+    "sha256": "07dd31e3b9b1870feea1097abcf8f08060b6f96d7582d7919cc5c673e699499d",
+    "rmsRatio": 0.19985
+  },
+  "audio/volume-30/avtodoria-average.m4a": {
+    "volume": 30,
+    "source": "avtodoria-average.m4a",
+    "sha256": "c163d7649d5178dfa2566e6afbd1d1064609670e00b7839dade34ef453e23bad",
+    "rmsRatio": 0.30002
+  },
+  "audio/volume-40/avtodoria-average.m4a": {
+    "volume": 40,
+    "source": "avtodoria-average.m4a",
+    "sha256": "b122e68585aff9018062ce3f8fe0f71ab2f46763566847a26b849cf0b7b8503d",
+    "rmsRatio": 0.4
+  },
+  "audio/volume-50/avtodoria-average.m4a": {
+    "volume": 50,
+    "source": "avtodoria-average.m4a",
+    "sha256": "cb4b58ec845e500fb5858a5aded8352d7d9b95621a4315e708795d1a9176cab1",
+    "rmsRatio": 0.50001
+  },
+  "audio/volume-60/avtodoria-average.m4a": {
+    "volume": 60,
+    "source": "avtodoria-average.m4a",
+    "sha256": "696fc2d955e68bb4acb062c49e9d9239105b16163a3af9e92905241266678581",
+    "rmsRatio": 0.6001
+  },
+  "audio/volume-70/avtodoria-average.m4a": {
+    "volume": 70,
+    "source": "avtodoria-average.m4a",
+    "sha256": "81c64308cbd3a7f7f4b1b83f35e136c1acd43b887864f9e13846404ae22edf24",
+    "rmsRatio": 0.70012
+  },
+  "audio/volume-80/avtodoria-average.m4a": {
+    "volume": 80,
+    "source": "avtodoria-average.m4a",
+    "sha256": "5b2ad3f9d447d61ab127335c57b3ea9fd17fd26b9d78d332aa97ac2789aa4eb1",
+    "rmsRatio": 0.80006
+  },
+  "audio/volume-90/avtodoria-average.m4a": {
+    "volume": 90,
+    "source": "avtodoria-average.m4a",
+    "sha256": "1639a8373141c85668fd80cd7c651779c3a282700bcbdc47d62d3895585f5386",
+    "rmsRatio": 0.90021
+  },
+  "audio/volume-10/avtodoria-average-200.m4a": {
+    "volume": 10,
+    "source": "avtodoria-average-200.m4a",
+    "sha256": "05d8b75311c3c4c5200d0471c3c0fc5465fddb06cd5393264e9c01158f6abe6d",
+    "rmsRatio": 0.0998
+  },
+  "audio/volume-20/avtodoria-average-200.m4a": {
+    "volume": 20,
+    "source": "avtodoria-average-200.m4a",
+    "sha256": "612f36b5465ad4ff182ced5c1084d185cb80475a3599ec3c9f3835f4d9f04eca",
+    "rmsRatio": 0.19978
+  },
+  "audio/volume-30/avtodoria-average-200.m4a": {
+    "volume": 30,
+    "source": "avtodoria-average-200.m4a",
+    "sha256": "9d1a9b2e9a9561f65010a4722fba7cb85f019fd1039fd9099f67550e07a6e606",
+    "rmsRatio": 0.29978
+  },
+  "audio/volume-40/avtodoria-average-200.m4a": {
+    "volume": 40,
+    "source": "avtodoria-average-200.m4a",
+    "sha256": "2d19665921e426b8e8768ef2e11247542a9100af097802c5279e5ba75c9bb080",
+    "rmsRatio": 0.39981
+  },
+  "audio/volume-50/avtodoria-average-200.m4a": {
+    "volume": 50,
+    "source": "avtodoria-average-200.m4a",
+    "sha256": "e30430b62e9b80cee43fd81d7b196a30f4d74af092f5e17e387e6074495fd565",
+    "rmsRatio": 0.49986
+  },
+  "audio/volume-60/avtodoria-average-200.m4a": {
+    "volume": 60,
+    "source": "avtodoria-average-200.m4a",
+    "sha256": "02ec9e7ac29230507b48669b0c688a27ae0facadb161dfc5f1dddf39e182d032",
+    "rmsRatio": 0.59994
+  },
+  "audio/volume-70/avtodoria-average-200.m4a": {
+    "volume": 70,
+    "source": "avtodoria-average-200.m4a",
+    "sha256": "842f95838b2281c6137a431af9336ce0ba3ce3779612d15fddd6e31fcccc0858",
+    "rmsRatio": 0.69976
+  },
+  "audio/volume-80/avtodoria-average-200.m4a": {
+    "volume": 80,
+    "source": "avtodoria-average-200.m4a",
+    "sha256": "6b62be2d5fde818abb0e27a800142e3221480d55399cdb50bac56721e3da54cc",
+    "rmsRatio": 0.79964
+  },
+  "audio/volume-90/avtodoria-average-200.m4a": {
+    "volume": 90,
+    "source": "avtodoria-average-200.m4a",
+    "sha256": "372669f6057d5e947ed919ab31a51f5cf457eace4f416d512537920b5e618bd2",
+    "rmsRatio": 0.89974
+  },
+  "audio/volume-10/dps-post.m4a": {
+    "volume": 10,
+    "source": "dps-post.m4a",
+    "sha256": "900816bd90818e6156976bac58a2d5500d47576215a3ae1505ec8022b7987bd8",
+    "rmsRatio": 0.09984
+  },
+  "audio/volume-20/dps-post.m4a": {
+    "volume": 20,
+    "source": "dps-post.m4a",
+    "sha256": "c2750848b395b49b15eefd45ecb93076382cb0d250f636b5870130b099e04e71",
+    "rmsRatio": 0.2
+  },
+  "audio/volume-30/dps-post.m4a": {
+    "volume": 30,
+    "source": "dps-post.m4a",
+    "sha256": "740c19f3773814813cad4d4765c709e2967b2f45cdc796a8d6a75bd797f88553",
+    "rmsRatio": 0.30003
+  },
+  "audio/volume-40/dps-post.m4a": {
+    "volume": 40,
+    "source": "dps-post.m4a",
+    "sha256": "e1730b68e7db1d69a77dc411ff3738e6816f9c6750dd85f74f5ded27d048b417",
+    "rmsRatio": 0.40011
+  },
+  "audio/volume-50/dps-post.m4a": {
+    "volume": 50,
+    "source": "dps-post.m4a",
+    "sha256": "a3cc7859ac4aff6a508125ed9c0fca4fe38ea08362f0bfbc4589d20ee0a6ccc3",
+    "rmsRatio": 0.5
+  },
+  "audio/volume-60/dps-post.m4a": {
+    "volume": 60,
+    "source": "dps-post.m4a",
+    "sha256": "e64f74b9325f3b8b6e26d229cd0936fb0e24712ed53954c6c62a06878eea3343",
+    "rmsRatio": 0.60029
+  },
+  "audio/volume-70/dps-post.m4a": {
+    "volume": 70,
+    "source": "dps-post.m4a",
+    "sha256": "ada43508ad123b045efbecf0a6e51e662a2a11c74b7bb96650b05a9ea3a13cc5",
+    "rmsRatio": 0.70051
+  },
+  "audio/volume-80/dps-post.m4a": {
+    "volume": 80,
+    "source": "dps-post.m4a",
+    "sha256": "e015921cc36f97d44ed1cd92ad8fb2b9b47bfbc7afb7f4183b6ab42ddc63309f",
+    "rmsRatio": 0.80014
+  },
+  "audio/volume-90/dps-post.m4a": {
+    "volume": 90,
+    "source": "dps-post.m4a",
+    "sha256": "b2816003f3fe4a2c3a4e3f19350158a1d69d78deee841b378c0e540f85397b5a",
+    "rmsRatio": 0.89998
+  },
+  "audio/volume-10/dps-post-200.m4a": {
+    "volume": 10,
+    "source": "dps-post-200.m4a",
+    "sha256": "3175a4a2c48fe8597e02a54c33de980310d877cb9ef300ba2a54d3e7bfc2326a",
+    "rmsRatio": 0.09977
+  },
+  "audio/volume-20/dps-post-200.m4a": {
+    "volume": 20,
+    "source": "dps-post-200.m4a",
+    "sha256": "5d9c9970a28d8c0385eb53fc399972ab30d6ed7b5da03f7dc7ce7839aef4fc97",
+    "rmsRatio": 0.19989
+  },
+  "audio/volume-30/dps-post-200.m4a": {
+    "volume": 30,
+    "source": "dps-post-200.m4a",
+    "sha256": "c9af8709282fc49e48bc5321cc4777cb8b2cef59dbf05198d4496a5f7117210d",
+    "rmsRatio": 0.30006
+  },
+  "audio/volume-40/dps-post-200.m4a": {
+    "volume": 40,
+    "source": "dps-post-200.m4a",
+    "sha256": "b5b2fd780ec4305c60ef7e9c0371cc4147e895f7e8c0ed3c16912c470036adf8",
+    "rmsRatio": 0.40013
+  },
+  "audio/volume-50/dps-post-200.m4a": {
+    "volume": 50,
+    "source": "dps-post-200.m4a",
+    "sha256": "41f3732092d333f435a8f93f409f215592d1c935eebd6be7ee0b1819eee61a25",
+    "rmsRatio": 0.50014
+  },
+  "audio/volume-60/dps-post-200.m4a": {
+    "volume": 60,
+    "source": "dps-post-200.m4a",
+    "sha256": "a461dcbf10c686f64903f612f48182a64046f9410501babc50bdd6a347a4dfd0",
+    "rmsRatio": 0.60027
+  },
+  "audio/volume-70/dps-post-200.m4a": {
+    "volume": 70,
+    "source": "dps-post-200.m4a",
+    "sha256": "f4ae649ef5a0ac4913e136c07827da093b20152826206beb31f1e299feefcd33",
+    "rmsRatio": 0.70026
+  },
+  "audio/volume-80/dps-post-200.m4a": {
+    "volume": 80,
+    "source": "dps-post-200.m4a",
+    "sha256": "c0dcb4920cbf498b599be2326da4eefc1b5e2c43add8e7f7ef0f8525c18d4e72",
+    "rmsRatio": 0.80006
+  },
+  "audio/volume-90/dps-post-200.m4a": {
+    "volume": 90,
+    "source": "dps-post-200.m4a",
+    "sha256": "00cae7b0b73f103df1261ca3af2ffc96ff5f02bda9739f43ee7d757f0c46b5e9",
+    "rmsRatio": 0.9
+  },
+  "audio/volume-10/dps-stationary.m4a": {
+    "volume": 10,
+    "source": "dps-stationary.m4a",
+    "sha256": "fcb9a087371f211649c6c5e5d57b682fb9310589ac589655e606e43a57fdbe9c",
+    "rmsRatio": 0.09987
+  },
+  "audio/volume-20/dps-stationary.m4a": {
+    "volume": 20,
+    "source": "dps-stationary.m4a",
+    "sha256": "e3386e902cca7d3c22a2c82e1de1daed5dba3ce8045f5a754b8cb64cf2a5e1d4",
+    "rmsRatio": 0.19992
+  },
+  "audio/volume-30/dps-stationary.m4a": {
+    "volume": 30,
+    "source": "dps-stationary.m4a",
+    "sha256": "e0c1b1570e35309d9d9061b6c17298a5656c32e03f617682a3f2687ec826ab95",
+    "rmsRatio": 0.29993
+  },
+  "audio/volume-40/dps-stationary.m4a": {
+    "volume": 40,
+    "source": "dps-stationary.m4a",
+    "sha256": "6d7ae9d02e3e630816723a1f8e1e3ba8edcfb16c3796606498a8282927e9db47",
+    "rmsRatio": 0.40007
+  },
+  "audio/volume-50/dps-stationary.m4a": {
+    "volume": 50,
+    "source": "dps-stationary.m4a",
+    "sha256": "b4f78da90bc00b4df9bf6a3951a60adde4dada6857b0185bd427f7da2eed3a36",
+    "rmsRatio": 0.50019
+  },
+  "audio/volume-60/dps-stationary.m4a": {
+    "volume": 60,
+    "source": "dps-stationary.m4a",
+    "sha256": "7fadb79d57c4996ee35b1220b27b4aa440d77871f3a8c115a2d49a1ca317d2b4",
+    "rmsRatio": 0.60011
+  },
+  "audio/volume-70/dps-stationary.m4a": {
+    "volume": 70,
+    "source": "dps-stationary.m4a",
+    "sha256": "5c9fe91614824d1e4b8bb2c3fc0a94ffbc729c9c840fa4aadc0dd2f7fd4a1258",
+    "rmsRatio": 0.70025
+  },
+  "audio/volume-80/dps-stationary.m4a": {
+    "volume": 80,
+    "source": "dps-stationary.m4a",
+    "sha256": "321aa6038cb9c727a3f3e42a24c6e27fa0b24d58e1086d6c661ba34ed9fe0273",
+    "rmsRatio": 0.80013
+  },
+  "audio/volume-90/dps-stationary.m4a": {
+    "volume": 90,
+    "source": "dps-stationary.m4a",
+    "sha256": "15055365ff12aec2aeffddffe8f807e3172a9916f1c30f1a66a9356e911d25d9",
+    "rmsRatio": 0.89982
+  },
+  "audio/volume-10/dps-stationary-200.m4a": {
+    "volume": 10,
+    "source": "dps-stationary-200.m4a",
+    "sha256": "1abe37413438be48488c2520114b27f5fff9942bc1b0b9ab5216440fa626e45e",
+    "rmsRatio": 0.09982
+  },
+  "audio/volume-20/dps-stationary-200.m4a": {
+    "volume": 20,
+    "source": "dps-stationary-200.m4a",
+    "sha256": "4556ce23825adb19106a1d66ef9ed934e7cc6f7dca39a6ee4a545b42ed3bf409",
+    "rmsRatio": 0.19978
+  },
+  "audio/volume-30/dps-stationary-200.m4a": {
+    "volume": 30,
+    "source": "dps-stationary-200.m4a",
+    "sha256": "068b51e2f89f293f9d1a3efb64c615e8fbfebc923dca2254a6ee1959084c51a7",
+    "rmsRatio": 0.29982
+  },
+  "audio/volume-40/dps-stationary-200.m4a": {
+    "volume": 40,
+    "source": "dps-stationary-200.m4a",
+    "sha256": "1bf2e347180b30099f14635099961ca76b19ee4ebfd66ef83a4fc95800051094",
+    "rmsRatio": 0.39987
+  },
+  "audio/volume-50/dps-stationary-200.m4a": {
+    "volume": 50,
+    "source": "dps-stationary-200.m4a",
+    "sha256": "660fef443b0b4ef795568520a473c4c0257b733f3b941b59a9424325ef1ae28f",
+    "rmsRatio": 0.49999
+  },
+  "audio/volume-60/dps-stationary-200.m4a": {
+    "volume": 60,
+    "source": "dps-stationary-200.m4a",
+    "sha256": "3e855e6a99390f8eb8641e1798ed89edd14bd43c4df35fd42efb41a896b08d62",
+    "rmsRatio": 0.59981
+  },
+  "audio/volume-70/dps-stationary-200.m4a": {
+    "volume": 70,
+    "source": "dps-stationary-200.m4a",
+    "sha256": "9bc904c7defb7acf395fb975c1cdd84e82e1a3a6d5010de1b4970a841e36e9dc",
+    "rmsRatio": 0.69976
+  },
+  "audio/volume-80/dps-stationary-200.m4a": {
+    "volume": 80,
+    "source": "dps-stationary-200.m4a",
+    "sha256": "76ae00fb5b43c4699f185b6680fb73d557d6142b8506daffbfafe0576130d39c",
+    "rmsRatio": 0.79993
+  },
+  "audio/volume-90/dps-stationary-200.m4a": {
+    "volume": 90,
+    "source": "dps-stationary-200.m4a",
+    "sha256": "f3e4a132b01ae1d027c59f8948adda9343a687e3d2935d5dcff75dc70a98683f",
+    "rmsRatio": 0.8999
+  },
+  "audio/volume-10/average-end.m4a": {
+    "volume": 10,
+    "source": "average-end.m4a",
+    "sha256": "86283f7b8d174f5af087cd2e6a1590a653b34f48a0b0dc98dddee8ff6bd8b39d",
+    "rmsRatio": 0.09989
+  },
+  "audio/volume-20/average-end.m4a": {
+    "volume": 20,
+    "source": "average-end.m4a",
+    "sha256": "45e321cdd4bf5e194477be4933dac79427da27eaf1130e2bc0d93b88c9da5dfe",
+    "rmsRatio": 0.19996
+  },
+  "audio/volume-30/average-end.m4a": {
+    "volume": 30,
+    "source": "average-end.m4a",
+    "sha256": "7e3f42bd30e255fca5fcdde0e7ea3e0cb0870b94e809e27ef549e79467192d56",
+    "rmsRatio": 0.3
+  },
+  "audio/volume-40/average-end.m4a": {
+    "volume": 40,
+    "source": "average-end.m4a",
+    "sha256": "ef007b3174efe5cccc4590808944001e95b68010a6be47d667866d1d7c33d057",
+    "rmsRatio": 0.4002
+  },
+  "audio/volume-50/average-end.m4a": {
+    "volume": 50,
+    "source": "average-end.m4a",
+    "sha256": "3d3b76544708ba6bff152a1e6bfb0d3dee55286cb27582cf8403a657684e12a2",
+    "rmsRatio": 0.50011
+  },
+  "audio/volume-60/average-end.m4a": {
+    "volume": 60,
+    "source": "average-end.m4a",
+    "sha256": "3b44f13b6d5817b1b03946c6e2f21fb13ac5ff9649f29a9d9a59d91c8e25b88c",
+    "rmsRatio": 0.59998
+  },
+  "audio/volume-70/average-end.m4a": {
+    "volume": 70,
+    "source": "average-end.m4a",
+    "sha256": "9de1199448ee3d8d2b729a02e87c042f9279a6deeadc9122fe282f3c50135737",
+    "rmsRatio": 0.70009
+  },
+  "audio/volume-80/average-end.m4a": {
+    "volume": 80,
+    "source": "average-end.m4a",
+    "sha256": "6ada36ec026e84505ffbc58cd95e3881131c5f864f0fe6600ed96c7f11e27c33",
+    "rmsRatio": 0.8005
+  },
+  "audio/volume-90/average-end.m4a": {
+    "volume": 90,
+    "source": "average-end.m4a",
+    "sha256": "eae2d6e7da6cedb5797748eb9748f254e4dcc7b603baacafa18c30e5aaa0dd33",
+    "rmsRatio": 0.90021
+  },
+  "audio/volume-10/beeper-choice-1.m4a": {
+    "volume": 10,
+    "source": "beeper-choice-1.m4a",
+    "sha256": "d5d077ead4385b998aec2e92a148e53e13843cf05ec3294dc958f35541685b26",
+    "rmsRatio": 0.09998
+  },
+  "audio/volume-20/beeper-choice-1.m4a": {
+    "volume": 20,
+    "source": "beeper-choice-1.m4a",
+    "sha256": "85465efcc0b74d41c0c253e2dfae0ae8cb0fa8cceedc23f2069e883333571407",
+    "rmsRatio": 0.20004
+  },
+  "audio/volume-30/beeper-choice-1.m4a": {
+    "volume": 30,
+    "source": "beeper-choice-1.m4a",
+    "sha256": "bafbd3fbd97e3d678f0cbb5395282075c50390a2753addbd526c73cff97db38b",
+    "rmsRatio": 0.2999
+  },
+  "audio/volume-40/beeper-choice-1.m4a": {
+    "volume": 40,
+    "source": "beeper-choice-1.m4a",
+    "sha256": "7b42eceba80f6ea0bcd484380e90651b76cccaa144e5b66b41b309f5d0916e56",
+    "rmsRatio": 0.39952
+  },
+  "audio/volume-50/beeper-choice-1.m4a": {
+    "volume": 50,
+    "source": "beeper-choice-1.m4a",
+    "sha256": "cab2c8c258e6b198ecd5bdd2a61e31c25fe18ae403cacbbc52d2dc75e010bb63",
+    "rmsRatio": 0.49953
+  },
+  "audio/volume-60/beeper-choice-1.m4a": {
+    "volume": 60,
+    "source": "beeper-choice-1.m4a",
+    "sha256": "f8bbbc967a609e9f7ee07843af393173766858919dc9c5a3092ab4e6d47e0515",
+    "rmsRatio": 0.59968
+  },
+  "audio/volume-70/beeper-choice-1.m4a": {
+    "volume": 70,
+    "source": "beeper-choice-1.m4a",
+    "sha256": "662f22e29add46adf59a7b30c4de50ed57c77318d617e52e2b4ff52903bdd2ee",
+    "rmsRatio": 0.69936
+  },
+  "audio/volume-80/beeper-choice-1.m4a": {
+    "volume": 80,
+    "source": "beeper-choice-1.m4a",
+    "sha256": "55f76d3540696594648bdd09857149b86d905c6bdfd6acffd9f91623fd099eb2",
+    "rmsRatio": 0.79946
+  },
+  "audio/volume-90/beeper-choice-1.m4a": {
+    "volume": 90,
+    "source": "beeper-choice-1.m4a",
+    "sha256": "94e18501300568a49cdf269978d4e20cab7c1f6c2e15f324eea77fb05564f082",
+    "rmsRatio": 0.89903
+  },
+  "audio/volume-10/beeper-choice-2.m4a": {
+    "volume": 10,
+    "source": "beeper-choice-2.m4a",
+    "sha256": "129a7efaff6e614091aa5dc0b7a58bf35c0c7caf51d3f581c651e292806797e9",
+    "rmsRatio": 0.09982
+  },
+  "audio/volume-20/beeper-choice-2.m4a": {
+    "volume": 20,
+    "source": "beeper-choice-2.m4a",
+    "sha256": "995fde7d40aa12f3de04a9e8cf2aaae7a0e14f041763870d4cf336890fae9be7",
+    "rmsRatio": 0.19993
+  },
+  "audio/volume-30/beeper-choice-2.m4a": {
+    "volume": 30,
+    "source": "beeper-choice-2.m4a",
+    "sha256": "43f57c840c02f27f1ca295f10cb1b524008df689be3aff7c5d4438d8ad7adfd3",
+    "rmsRatio": 0.29945
+  },
+  "audio/volume-40/beeper-choice-2.m4a": {
+    "volume": 40,
+    "source": "beeper-choice-2.m4a",
+    "sha256": "cd0c6989a575101893551b734a6d53ec15df0e76cfb80edea0a62aa4eff4727d",
+    "rmsRatio": 0.39949
+  },
+  "audio/volume-50/beeper-choice-2.m4a": {
+    "volume": 50,
+    "source": "beeper-choice-2.m4a",
+    "sha256": "05b7b5d2f92477284c278064eda13b38e1d0810fa521f752432563d29afbe234",
+    "rmsRatio": 0.4992
+  },
+  "audio/volume-60/beeper-choice-2.m4a": {
+    "volume": 60,
+    "source": "beeper-choice-2.m4a",
+    "sha256": "7d485ef0c0f179b279b869ed4f383958a7ca74dbdc1bb334c2cbcc6c80e59a54",
+    "rmsRatio": 0.5995
+  },
+  "audio/volume-70/beeper-choice-2.m4a": {
+    "volume": 70,
+    "source": "beeper-choice-2.m4a",
+    "sha256": "000dacb4adc96c07e091767307b63400da135c1d4f11816827bd9c797a45bee1",
+    "rmsRatio": 0.69911
+  },
+  "audio/volume-80/beeper-choice-2.m4a": {
+    "volume": 80,
+    "source": "beeper-choice-2.m4a",
+    "sha256": "07d9e3f7290cfa396d984315c780b2a77b12f27592b8bd5306a7e27b36bffba5",
+    "rmsRatio": 0.79962
+  },
+  "audio/volume-90/beeper-choice-2.m4a": {
+    "volume": 90,
+    "source": "beeper-choice-2.m4a",
+    "sha256": "2be5653b3c51e9203e556e7912386db4059a3050cb2b6c0b5ecf514791a09f15",
+    "rmsRatio": 0.89945
+  },
+  "audio/volume-10/beeper-choice-3.m4a": {
+    "volume": 10,
+    "source": "beeper-choice-3.m4a",
+    "sha256": "961131fbef3ab78b41699ce01a9585cfe6f0d09c6162d3cec4ce1a8f8820f378",
+    "rmsRatio": 0.09994
+  },
+  "audio/volume-20/beeper-choice-3.m4a": {
+    "volume": 20,
+    "source": "beeper-choice-3.m4a",
+    "sha256": "5a9068fbc48c41a7f597fccf7eae9c1153ae12ce40f8df60be6fee346c2134b6",
+    "rmsRatio": 0.19966
+  },
+  "audio/volume-30/beeper-choice-3.m4a": {
+    "volume": 30,
+    "source": "beeper-choice-3.m4a",
+    "sha256": "fc57c3645c02aa887ba38b4270527205165da7deb6b116b62aa1b4d42bf9320e",
+    "rmsRatio": 0.29962
+  },
+  "audio/volume-40/beeper-choice-3.m4a": {
+    "volume": 40,
+    "source": "beeper-choice-3.m4a",
+    "sha256": "50b626a38e6adb7605f2d308f605f984b1792ee18da28991cd7ee80936d6f2cc",
+    "rmsRatio": 0.39947
+  },
+  "audio/volume-50/beeper-choice-3.m4a": {
+    "volume": 50,
+    "source": "beeper-choice-3.m4a",
+    "sha256": "d91879f4da8c55eeae7b967b48ce798957805a97a253e1ca6471b20273cb187b",
+    "rmsRatio": 0.49916
+  },
+  "audio/volume-60/beeper-choice-3.m4a": {
+    "volume": 60,
+    "source": "beeper-choice-3.m4a",
+    "sha256": "b8f7caaf15ed6d445832db56ff7b4fc6809a1fe929606a04dc7b33d74f1afa5a",
+    "rmsRatio": 0.59864
+  },
+  "audio/volume-70/beeper-choice-3.m4a": {
+    "volume": 70,
+    "source": "beeper-choice-3.m4a",
+    "sha256": "cfca2a069bb34dad938c3da9402d18956a838c41d4017e03734b15da1c59c1b6",
+    "rmsRatio": 0.69896
+  },
+  "audio/volume-80/beeper-choice-3.m4a": {
+    "volume": 80,
+    "source": "beeper-choice-3.m4a",
+    "sha256": "7fc07138e490dff06976b31f90c1e3552483705469b2dd68158ca39bd6cef93a",
+    "rmsRatio": 0.79754
+  },
+  "audio/volume-90/beeper-choice-3.m4a": {
+    "volume": 90,
+    "source": "beeper-choice-3.m4a",
+    "sha256": "daf55ee2cbabf7158b492de24d58ce4be68e82d01b9c1362642cf9dccb70eb92",
+    "rmsRatio": 0.89899
+  },
+  "audio/volume-10/beeper-choice-4.m4a": {
+    "volume": 10,
+    "source": "beeper-choice-4.m4a",
+    "sha256": "d3763140033152fac24308bd77eb3b6b75c9a36a718d8673a92cd09563c3572e",
+    "rmsRatio": 0.10019
+  },
+  "audio/volume-20/beeper-choice-4.m4a": {
+    "volume": 20,
+    "source": "beeper-choice-4.m4a",
+    "sha256": "37d7c4aeddcbf0e8546c4221dee549a28b32e12a8ed45c38df0a812f97ce92e3",
+    "rmsRatio": 0.19822
+  },
+  "audio/volume-30/beeper-choice-4.m4a": {
+    "volume": 30,
+    "source": "beeper-choice-4.m4a",
+    "sha256": "f2801b1c6a363d042a4b875dda2bac580dbaec5bc6d09df61d0b07d086445cfc",
+    "rmsRatio": 0.29329
+  },
+  "audio/volume-40/beeper-choice-4.m4a": {
+    "volume": 40,
+    "source": "beeper-choice-4.m4a",
+    "sha256": "6409d6eeabd984e7577a7cb210039871e43311b023a7fad5934fe382978046a0",
+    "rmsRatio": 0.39261
+  },
+  "audio/volume-50/beeper-choice-4.m4a": {
+    "volume": 50,
+    "source": "beeper-choice-4.m4a",
+    "sha256": "25db079e55b43485a6f559b8f0e9f84068d4bace9dc49106a02f0b9025075320",
+    "rmsRatio": 0.50043
+  },
+  "audio/volume-60/beeper-choice-4.m4a": {
+    "volume": 60,
+    "source": "beeper-choice-4.m4a",
+    "sha256": "d0ea251740cdcabc65b6a80dee43a8ca28f7ad3139079172797ab16f7e500d80",
+    "rmsRatio": 0.59698
+  },
+  "audio/volume-70/beeper-choice-4.m4a": {
+    "volume": 70,
+    "source": "beeper-choice-4.m4a",
+    "sha256": "d638117f5b25be2b4fad1a50894eedb447e11760321febd7ecd4c3c07938ce57",
+    "rmsRatio": 0.69533
+  },
+  "audio/volume-80/beeper-choice-4.m4a": {
+    "volume": 80,
+    "source": "beeper-choice-4.m4a",
+    "sha256": "83f8f7bed8de40f9c5bdd7137a1e8509dfc3118231ca2ac9fc65bc055532f1d1",
+    "rmsRatio": 0.80222
+  },
+  "audio/volume-90/beeper-choice-4.m4a": {
+    "volume": 90,
+    "source": "beeper-choice-4.m4a",
+    "sha256": "ba773de37076e79dcc4f99b6f59be6ae29089913348cfb516677f399223bac19",
+    "rmsRatio": 0.89951
+  },
+  "audio/volume-10/beeper-choice-5.m4a": {
+    "volume": 10,
+    "source": "beeper-choice-5.m4a",
+    "sha256": "db795f2601b3d1327d30835d0a7ec14e9de55b5e174798d425cae1d2eaf82814",
+    "rmsRatio": 0.09998
+  },
+  "audio/volume-20/beeper-choice-5.m4a": {
+    "volume": 20,
+    "source": "beeper-choice-5.m4a",
+    "sha256": "768b59d1248578d3fd5b834cbdd4f582e41a9d295bc77225f54ea8f740c103c8",
+    "rmsRatio": 0.19979
+  },
+  "audio/volume-30/beeper-choice-5.m4a": {
+    "volume": 30,
+    "source": "beeper-choice-5.m4a",
+    "sha256": "d28d22ffc5a3dcc3a07784ea874eab2597f6bf292a80741241a5b05bc5a191f9",
+    "rmsRatio": 0.29964
+  },
+  "audio/volume-40/beeper-choice-5.m4a": {
+    "volume": 40,
+    "source": "beeper-choice-5.m4a",
+    "sha256": "8da79da76098e231dd11da9d3121693f7e409106d5f1ab9ea7472b0387f43689",
+    "rmsRatio": 0.39996
+  },
+  "audio/volume-50/beeper-choice-5.m4a": {
+    "volume": 50,
+    "source": "beeper-choice-5.m4a",
+    "sha256": "6d6855a918027eacddcae5c0ff92b1aed29b01c6a3dfc48195750d86cacff8f5",
+    "rmsRatio": 0.50017
+  },
+  "audio/volume-60/beeper-choice-5.m4a": {
+    "volume": 60,
+    "source": "beeper-choice-5.m4a",
+    "sha256": "282f02e0b1e043a2b2e8e395d91d68f636ab9129d71e5c6dd1e3b07f6a7d15b6",
+    "rmsRatio": 0.59942
+  },
+  "audio/volume-70/beeper-choice-5.m4a": {
+    "volume": 70,
+    "source": "beeper-choice-5.m4a",
+    "sha256": "c2db88000a357034b01e8f798cd5685a117587c2643acf5a9aad03bee0b1210c",
+    "rmsRatio": 0.69956
+  },
+  "audio/volume-80/beeper-choice-5.m4a": {
+    "volume": 80,
+    "source": "beeper-choice-5.m4a",
+    "sha256": "a6032e2bc41de1c1824e6a3bd64507c819582772fc1adfae3ac3dbd324d91986",
+    "rmsRatio": 0.79938
+  },
+  "audio/volume-90/beeper-choice-5.m4a": {
+    "volume": 90,
+    "source": "beeper-choice-5.m4a",
+    "sha256": "bb6e62930df52b7b0bbf4330d14762b34510da254af978cb002aa5d4826c228c",
+    "rmsRatio": 0.89917
+  },
+  "audio/volume-10/beeper-choice-6.m4a": {
+    "volume": 10,
+    "source": "beeper-choice-6.m4a",
+    "sha256": "27bf426e954f6d757490bf55bc02ed4ca31f429184be4e382c1b03f035fb49ce",
+    "rmsRatio": 0.10069
+  },
+  "audio/volume-20/beeper-choice-6.m4a": {
+    "volume": 20,
+    "source": "beeper-choice-6.m4a",
+    "sha256": "23146d2fe2ecd8c2263b01fb3b8a07f94babdf2a4841fe7301c228b213c55055",
+    "rmsRatio": 0.20168
+  },
+  "audio/volume-30/beeper-choice-6.m4a": {
+    "volume": 30,
+    "source": "beeper-choice-6.m4a",
+    "sha256": "8d43d8512e6872ac69eda3298151acdc4eb3752b1e09e78e21815963f7eb25e6",
+    "rmsRatio": 0.29525
+  },
+  "audio/volume-40/beeper-choice-6.m4a": {
+    "volume": 40,
+    "source": "beeper-choice-6.m4a",
+    "sha256": "51e84218c33ebd05685057996865944f8d3818ae8aff2d94a35b84aa47160643",
+    "rmsRatio": 0.40748
+  },
+  "audio/volume-50/beeper-choice-6.m4a": {
+    "volume": 50,
+    "source": "beeper-choice-6.m4a",
+    "sha256": "3599fc5d38192627de325100c3ee8fabe6f8db5d322f72f92491970a3a271f30",
+    "rmsRatio": 0.50835
+  },
+  "audio/volume-60/beeper-choice-6.m4a": {
+    "volume": 60,
+    "source": "beeper-choice-6.m4a",
+    "sha256": "6f4b501e9c62601b2d87f150d39fd96ae7b329d0d5309c743994059816eb7677",
+    "rmsRatio": 0.5913
+  },
+  "audio/volume-70/beeper-choice-6.m4a": {
+    "volume": 70,
+    "source": "beeper-choice-6.m4a",
+    "sha256": "bcf420102975fb4ca36f252fe167687bca0157bba89ccf590cc2ee7b191aaa09",
+    "rmsRatio": 0.6906
+  },
+  "audio/volume-80/beeper-choice-6.m4a": {
+    "volume": 80,
+    "source": "beeper-choice-6.m4a",
+    "sha256": "51d1ed3320b1592836cb4639041897eaca30762851bc2ac40bb8d0e3a0116f66",
+    "rmsRatio": 0.80898
+  },
+  "audio/volume-90/beeper-choice-6.m4a": {
+    "volume": 90,
+    "source": "beeper-choice-6.m4a",
+    "sha256": "2d0b031cf2e77903c2f915bb3995ebb67e16f44c91f9ea864c3658ac941efbeb",
+    "rmsRatio": 0.89557
+  },
+  "audio/volume-10/beeper-choice-7.m4a": {
+    "volume": 10,
+    "source": "beeper-choice-7.m4a",
+    "sha256": "84bffd67b09af0ac5760245fa32dfa8236fbd2ef16e2e97dbedc85aa9ab9e2c2",
+    "rmsRatio": 0.0998
+  },
+  "audio/volume-20/beeper-choice-7.m4a": {
+    "volume": 20,
+    "source": "beeper-choice-7.m4a",
+    "sha256": "93bd40e04e672df9cf412b7a8f39729dee95fb5d1bba3cc49c768a498b239160",
+    "rmsRatio": 0.19976
+  },
+  "audio/volume-30/beeper-choice-7.m4a": {
+    "volume": 30,
+    "source": "beeper-choice-7.m4a",
+    "sha256": "b3c3483e38776007ebf348996f49c4dc7a686671985e055105b9a32e9ad16a04",
+    "rmsRatio": 0.29969
+  },
+  "audio/volume-40/beeper-choice-7.m4a": {
+    "volume": 40,
+    "source": "beeper-choice-7.m4a",
+    "sha256": "6d74234043936e4b14a78d7466061deff34bd6861ee78dd76af486decb52c68a",
+    "rmsRatio": 0.39994
+  },
+  "audio/volume-50/beeper-choice-7.m4a": {
+    "volume": 50,
+    "source": "beeper-choice-7.m4a",
+    "sha256": "adbf0650fbc11a3cef7e44bd83a16314e1d86415fe88f6953bf428c361e882ba",
+    "rmsRatio": 0.49928
+  },
+  "audio/volume-60/beeper-choice-7.m4a": {
+    "volume": 60,
+    "source": "beeper-choice-7.m4a",
+    "sha256": "264b5ed96819415680a3d919a921f9df984ca141b487df936ce9b60dde69de93",
+    "rmsRatio": 0.59962
+  },
+  "audio/volume-70/beeper-choice-7.m4a": {
+    "volume": 70,
+    "source": "beeper-choice-7.m4a",
+    "sha256": "807bba7bbb8ab5e91fb79b64d41f0d1f2e15670739df008fbf9aa0bb49473265",
+    "rmsRatio": 0.69952
+  },
+  "audio/volume-80/beeper-choice-7.m4a": {
+    "volume": 80,
+    "source": "beeper-choice-7.m4a",
+    "sha256": "39346a0fb8d1d089aeff15d745ff9a4b63eabedcb9223f8b58c5793326a12002",
+    "rmsRatio": 0.79962
+  },
+  "audio/volume-90/beeper-choice-7.m4a": {
+    "volume": 90,
+    "source": "beeper-choice-7.m4a",
+    "sha256": "0826b693bb3b117f1b273522e8d6aed02070861e1c1538b702fc0102fdb96b29",
+    "rmsRatio": 0.89935
+  },
+  "audio/volume-10/beeper-choice-8.m4a": {
+    "volume": 10,
+    "source": "beeper-choice-8.m4a",
+    "sha256": "2858fc08c04625aca56d2cc0aff12c1633ad34d1016e61a716c6d220489c373e",
+    "rmsRatio": 0.09981
+  },
+  "audio/volume-20/beeper-choice-8.m4a": {
+    "volume": 20,
+    "source": "beeper-choice-8.m4a",
+    "sha256": "dc15b8d8f5a8fc511e3c46d1b87b810c45206fcc3a6c446a9d4f9eab764cd280",
+    "rmsRatio": 0.19983
+  },
+  "audio/volume-30/beeper-choice-8.m4a": {
+    "volume": 30,
+    "source": "beeper-choice-8.m4a",
+    "sha256": "bb2b4971122a94591604cfa3ad33399b786e5ac23ab338ef7d6265ec17fed6d7",
+    "rmsRatio": 0.29988
+  },
+  "audio/volume-40/beeper-choice-8.m4a": {
+    "volume": 40,
+    "source": "beeper-choice-8.m4a",
+    "sha256": "11562297030073cdaf8effd226f08520f88c68a277c6b2d32bcc47006475fcb7",
+    "rmsRatio": 0.39975
+  },
+  "audio/volume-50/beeper-choice-8.m4a": {
+    "volume": 50,
+    "source": "beeper-choice-8.m4a",
+    "sha256": "0d1560396311bf7c3e48cb0d4a93b1fc161589571b032e98c63dc8da4b767847",
+    "rmsRatio": 0.49901
+  },
+  "audio/volume-60/beeper-choice-8.m4a": {
+    "volume": 60,
+    "source": "beeper-choice-8.m4a",
+    "sha256": "74435022784f0dcb7281b941db9b83fda349046a75a288e90a74739d2db84fdd",
+    "rmsRatio": 0.59913
+  },
+  "audio/volume-70/beeper-choice-8.m4a": {
+    "volume": 70,
+    "source": "beeper-choice-8.m4a",
+    "sha256": "0a438697f9b1858d7f1134a0fe9bce57cf906398e3f90be84e7ffe9d34ee7a2e",
+    "rmsRatio": 0.69843
+  },
+  "audio/volume-80/beeper-choice-8.m4a": {
+    "volume": 80,
+    "source": "beeper-choice-8.m4a",
+    "sha256": "5f3044311f54a7a2466632e7f812e799ee2dd03ddbbbf9903220b98add186c6f",
+    "rmsRatio": 0.80057
+  },
+  "audio/volume-90/beeper-choice-8.m4a": {
+    "volume": 90,
+    "source": "beeper-choice-8.m4a",
+    "sha256": "babefd78cc1ae6518eaad9c3aadac7e59715cf736cc26a47a36f57ecdc098bd3",
+    "rmsRatio": 0.89563
+  },
+  "audio/volume-10/school.m4a": {
+    "volume": 10,
+    "source": "school.m4a",
+    "rmsRatio": 0.0998,
+    "sha256": "c76ba29881754575b1f7a914e8673e9aead06242b3541308c50de476c54560fd"
+  },
+  "audio/volume-20/school.m4a": {
+    "volume": 20,
+    "source": "school.m4a",
+    "rmsRatio": 0.1997,
+    "sha256": "56679d427893cd8de03f0c1b2829dcf45312d1538be9ae99feef7d5c6b79cb37"
+  },
+  "audio/volume-30/school.m4a": {
+    "volume": 30,
+    "source": "school.m4a",
+    "rmsRatio": 0.29953,
+    "sha256": "157bb742224ddd036d2766efcf3c4247d05f106098c619764078ae7e312c79c8"
+  },
+  "audio/volume-40/school.m4a": {
+    "volume": 40,
+    "source": "school.m4a",
+    "rmsRatio": 0.39954,
+    "sha256": "337f64a1c5866bb5aab3a67efcee96663168342394f48c27cd6882d083939896"
+  },
+  "audio/volume-50/school.m4a": {
+    "volume": 50,
+    "source": "school.m4a",
+    "rmsRatio": 0.49953,
+    "sha256": "6701e75ecbb339310d47acab1e051b1e2e293f342b940841b74dc1345e340ba2"
+  },
+  "audio/volume-60/school.m4a": {
+    "volume": 60,
+    "source": "school.m4a",
+    "rmsRatio": 0.59922,
+    "sha256": "d166175268e3e35d2675ca15ce50bf638fccb6d41649a402d9e078d10e075790"
+  },
+  "audio/volume-70/school.m4a": {
+    "volume": 70,
+    "source": "school.m4a",
+    "rmsRatio": 0.69978,
+    "sha256": "6be92c0a1cf72b8b47b881c571b23f2b70648483cec4ce8138d3f686569fe646"
+  },
+  "audio/volume-80/school.m4a": {
+    "volume": 80,
+    "source": "school.m4a",
+    "rmsRatio": 0.79908,
+    "sha256": "15defe312fab6f38087118a8bdd97f78f725e30f8c106d44fdb3baab111ffde2"
+  },
+  "audio/volume-90/school.m4a": {
+    "volume": 90,
+    "source": "school.m4a",
+    "rmsRatio": 0.89891,
+    "sha256": "6167d2e13635cfb34fb028f4f481baf36ce443205f123c7e371a0cb867c89aa2"
+  },
+  "audio/volume-10/school-200.m4a": {
+    "volume": 10,
+    "source": "school-200.m4a",
+    "rmsRatio": 0.09979,
+    "sha256": "d7b38599e71e012814e74a5f92085911c42ced987f2ec14fae7dcb9c09e31e19"
+  },
+  "audio/volume-20/school-200.m4a": {
+    "volume": 20,
+    "source": "school-200.m4a",
+    "rmsRatio": 0.19968,
+    "sha256": "8fb373fc7a580ccc2ad9abdc2b6a57792122f509c01fc80b5fb30b9fbe7273f7"
+  },
+  "audio/volume-30/school-200.m4a": {
+    "volume": 30,
+    "source": "school-200.m4a",
+    "rmsRatio": 0.29947,
+    "sha256": "cf67b2d155457950d6217718037537a9d591ca9a06c433adea25abddcb8ed49e"
+  },
+  "audio/volume-40/school-200.m4a": {
+    "volume": 40,
+    "source": "school-200.m4a",
+    "rmsRatio": 0.39962,
+    "sha256": "d30ac289de0aa92262bc23d93f6f4135d4777db495302e7867f636d9f8307e1a"
+  },
+  "audio/volume-50/school-200.m4a": {
+    "volume": 50,
+    "source": "school-200.m4a",
+    "rmsRatio": 0.4995,
+    "sha256": "b99f35bc3cbe21450ac34101b53c85bc1d776d2581f2051247feb80327fb0dc9"
+  },
+  "audio/volume-60/school-200.m4a": {
+    "volume": 60,
+    "source": "school-200.m4a",
+    "rmsRatio": 0.59912,
+    "sha256": "5854b90efd8193b0b4406a58631ba061acd98d5ea3510f0c6323bdbd5267efc2"
+  },
+  "audio/volume-70/school-200.m4a": {
+    "volume": 70,
+    "source": "school-200.m4a",
+    "rmsRatio": 0.69958,
+    "sha256": "840b1aa413f3a41cc4dcd2389efdb571190ac8ac7212ae278d02a7d5e86f7205"
+  },
+  "audio/volume-80/school-200.m4a": {
+    "volume": 80,
+    "source": "school-200.m4a",
+    "rmsRatio": 0.79915,
+    "sha256": "39bd6126a51072ebde6b8d21ed15b0fb08f7eb1d8bed73b8df50c9af8a2431a1"
+  },
+  "audio/volume-90/school-200.m4a": {
+    "volume": 90,
+    "source": "school-200.m4a",
+    "rmsRatio": 0.89852,
+    "sha256": "c73d70e41dfbde7da8e1a55b1246c6538806b00f9f3d71672f0c1036ce0df741"
+  },
+  "audio/volume-10/speed-bump.m4a": {
+    "volume": 10,
+    "source": "speed-bump.m4a",
+    "rmsRatio": 0.09979,
+    "sha256": "f9d5d736a0611985e36bf7acb1b5d22219533efa929ec1d91440ae1c62c4e872"
+  },
+  "audio/volume-20/speed-bump.m4a": {
+    "volume": 20,
+    "source": "speed-bump.m4a",
+    "rmsRatio": 0.19963,
+    "sha256": "9dbdf121fc5c18f23f820adcd30ca99ff8edb4240f9b882470259a34a8ecf3d0"
+  },
+  "audio/volume-30/speed-bump.m4a": {
+    "volume": 30,
+    "source": "speed-bump.m4a",
+    "rmsRatio": 0.29942,
+    "sha256": "b573df85b3889689bcc78a7c8d23066af0617ffa094f47d87bb5962bcf9c0421"
+  },
+  "audio/volume-40/speed-bump.m4a": {
+    "volume": 40,
+    "source": "speed-bump.m4a",
+    "rmsRatio": 0.39943,
+    "sha256": "3b976ca843415bce64e56b8c75327f9499b7bc92f937d84209e0d717aa838e1d"
+  },
+  "audio/volume-50/speed-bump.m4a": {
+    "volume": 50,
+    "source": "speed-bump.m4a",
+    "rmsRatio": 0.4991,
+    "sha256": "93f6cc24d6ad2ba79b332b646f58c566a65c50228b863a870d86dd5c43bdb519"
+  },
+  "audio/volume-60/speed-bump.m4a": {
+    "volume": 60,
+    "source": "speed-bump.m4a",
+    "rmsRatio": 0.59882,
+    "sha256": "acf34e4f70d5d75bc92ac6b5ab15938a90077a88f591bbdfe40ef64e8084502d"
+  },
+  "audio/volume-70/speed-bump.m4a": {
+    "volume": 70,
+    "source": "speed-bump.m4a",
+    "rmsRatio": 0.69878,
+    "sha256": "d96ad376c619783ae93098c15787248e22f6270534f1ebdff1ab6535a83a89fc"
+  },
+  "audio/volume-80/speed-bump.m4a": {
+    "volume": 80,
+    "source": "speed-bump.m4a",
+    "rmsRatio": 0.79935,
+    "sha256": "c8a5c6e2a32e285d058c581c2bb95185a2787bf6870eef84d66427004281e78e"
+  },
+  "audio/volume-90/speed-bump.m4a": {
+    "volume": 90,
+    "source": "speed-bump.m4a",
+    "rmsRatio": 0.89702,
+    "sha256": "9829e3bc413322679afca06652ecaa05adb8ecff5d2ba4aa219d4d2a302b086a"
+  },
+  "audio/volume-10/speed-bump-200.m4a": {
+    "volume": 10,
+    "source": "speed-bump-200.m4a",
+    "rmsRatio": 0.09973,
+    "sha256": "102a16003a7bda9ef3eccc5a7a65d8f4f9259d4899c6ac23e62954429e8d0c6f"
+  },
+  "audio/volume-20/speed-bump-200.m4a": {
+    "volume": 20,
+    "source": "speed-bump-200.m4a",
+    "rmsRatio": 0.19959,
+    "sha256": "bd5b8b27dd583c078f9cf21cee0fa77fb19bafd8e03510b75d4dc89d6f2d6bff"
+  },
+  "audio/volume-30/speed-bump-200.m4a": {
+    "volume": 30,
+    "source": "speed-bump-200.m4a",
+    "rmsRatio": 0.29943,
+    "sha256": "4bca1a1c6381b60efff5e04d886fb0fca5c9b22ffd00503e28d910b03cd34c2e"
+  },
+  "audio/volume-40/speed-bump-200.m4a": {
+    "volume": 40,
+    "source": "speed-bump-200.m4a",
+    "rmsRatio": 0.39919,
+    "sha256": "31a926424a0fe93ede8ee9b8094c842f3d2a184f0ed75547bd78b8a27d6f6626"
+  },
+  "audio/volume-50/speed-bump-200.m4a": {
+    "volume": 50,
+    "source": "speed-bump-200.m4a",
+    "rmsRatio": 0.49909,
+    "sha256": "4810462e9854a04a79eb22e26f517b50cc7efad75ce090fa3afcc18ce5e29d2e"
+  },
+  "audio/volume-60/speed-bump-200.m4a": {
+    "volume": 60,
+    "source": "speed-bump-200.m4a",
+    "rmsRatio": 0.59888,
+    "sha256": "84824788ccf5acbc394cc2953873254256816076ff16f658a351b99e8a80fe9b"
+  },
+  "audio/volume-70/speed-bump-200.m4a": {
+    "volume": 70,
+    "source": "speed-bump-200.m4a",
+    "rmsRatio": 0.69898,
+    "sha256": "44f698245877fb06b1b7f0696affb6944c4d28a45ebfaf7d1c90ba879df86ad4"
+  },
+  "audio/volume-80/speed-bump-200.m4a": {
+    "volume": 80,
+    "source": "speed-bump-200.m4a",
+    "rmsRatio": 0.7978,
+    "sha256": "8a787526badf2d2d7b1c25e526098b510684f461d6edca0614e861fe8031c147"
+  },
+  "audio/volume-90/speed-bump-200.m4a": {
+    "volume": 90,
+    "source": "speed-bump-200.m4a",
+    "rmsRatio": 0.89718,
+    "sha256": "0bc9003f4d0e92bfe2bf74601f35c5f0714488ffe7e23a4031e930184ed79b81"
+  },
+  "audio/volume-10/en-camera-500.m4a": {
+    "volume": 10,
+    "source": "en-camera-500.m4a",
+    "rmsRatio": 0.09973,
+    "sha256": "716ff05927e21f53723f517734233b22f563088e44c57fced57296392654b1bf"
+  },
+  "audio/volume-20/en-camera-500.m4a": {
+    "volume": 20,
+    "source": "en-camera-500.m4a",
+    "rmsRatio": 0.19962,
+    "sha256": "5dad6406bccbc27869432b3b13f4317f476080df1f6326188e4acfb603078f58"
+  },
+  "audio/volume-30/en-camera-500.m4a": {
+    "volume": 30,
+    "source": "en-camera-500.m4a",
+    "rmsRatio": 0.29959,
+    "sha256": "ca93fa89293a9f4dcfa54e358a51e48f206132cd3a8d9c4864d91a223e806047"
+  },
+  "audio/volume-40/en-camera-500.m4a": {
+    "volume": 40,
+    "source": "en-camera-500.m4a",
+    "rmsRatio": 0.39963,
+    "sha256": "134ff61baddb99926ea7b33a592858249c047701fca0f057e42ee80423e1010f"
+  },
+  "audio/volume-50/en-camera-500.m4a": {
+    "volume": 50,
+    "source": "en-camera-500.m4a",
+    "rmsRatio": 0.49957,
+    "sha256": "cc66c5358d37efc6ca99715b0e6ed6a84a3845db9bdb9610ff342684616aa390"
+  },
+  "audio/volume-60/en-camera-500.m4a": {
+    "volume": 60,
+    "source": "en-camera-500.m4a",
+    "rmsRatio": 0.59909,
+    "sha256": "a1c2371c59f6b0cd9ac6798c3a40fccd6d3763d6322e2a7a1bd39f69290db480"
+  },
+  "audio/volume-70/en-camera-500.m4a": {
+    "volume": 70,
+    "source": "en-camera-500.m4a",
+    "rmsRatio": 0.69893,
+    "sha256": "881ff6ffe4a457e0d122158e95989d5328bab785724aeb345a7c23e55cc1d04b"
+  },
+  "audio/volume-80/en-camera-500.m4a": {
+    "volume": 80,
+    "source": "en-camera-500.m4a",
+    "rmsRatio": 0.79883,
+    "sha256": "c853f9d5832c889a5e5415e0ea49aa3d1b0ac73e0a7d23488691f7d81542406d"
+  },
+  "audio/volume-90/en-camera-500.m4a": {
+    "volume": 90,
+    "source": "en-camera-500.m4a",
+    "rmsRatio": 0.89791,
+    "sha256": "66e090ffeddeb7d3fb7bd157d964ba0249c83dafb1b7eca85cd45ca4ec153afd"
+  },
+  "audio/volume-10/en-camera-200.m4a": {
+    "volume": 10,
+    "source": "en-camera-200.m4a",
+    "rmsRatio": 0.09977,
+    "sha256": "894a99f53b79c0322152d1c5a8459ad867453777225778c0b7d462a36e3744c7"
+  },
+  "audio/volume-20/en-camera-200.m4a": {
+    "volume": 20,
+    "source": "en-camera-200.m4a",
+    "rmsRatio": 0.19971,
+    "sha256": "abff6432ccd652d86ddf8c1d83dbc79e84e3ba308061ff6261c9e6a43ef9cca7"
+  },
+  "audio/volume-30/en-camera-200.m4a": {
+    "volume": 30,
+    "source": "en-camera-200.m4a",
+    "rmsRatio": 0.29965,
+    "sha256": "f9c13d0b91983cc47e0adfe7a2c886880430b5ac611c64aaef5d708f1b3f3e81"
+  },
+  "audio/volume-40/en-camera-200.m4a": {
+    "volume": 40,
+    "source": "en-camera-200.m4a",
+    "rmsRatio": 0.39969,
+    "sha256": "cac4dbe5ac17fe5ffc2cdc5000d004adc83a978ce5b14dcd85df20fa2419ef06"
+  },
+  "audio/volume-50/en-camera-200.m4a": {
+    "volume": 50,
+    "source": "en-camera-200.m4a",
+    "rmsRatio": 0.49941,
+    "sha256": "49d664a13b725b83c5b6ea3bea93f4b374dc4982b5d0780504e73f2a9c91b501"
+  },
+  "audio/volume-60/en-camera-200.m4a": {
+    "volume": 60,
+    "source": "en-camera-200.m4a",
+    "rmsRatio": 0.59962,
+    "sha256": "16d11442084be40517e39caf5a88a756d7170128b3237b4c24c30fe48c2094f9"
+  },
+  "audio/volume-70/en-camera-200.m4a": {
+    "volume": 70,
+    "source": "en-camera-200.m4a",
+    "rmsRatio": 0.69974,
+    "sha256": "0e9f51d664114948790f99d4de951e4269b9461fe85596ad16b3ce7fd1d79219"
+  },
+  "audio/volume-80/en-camera-200.m4a": {
+    "volume": 80,
+    "source": "en-camera-200.m4a",
+    "rmsRatio": 0.79876,
+    "sha256": "13fa51556c4d01588587798a145df4c01ae58c6a289f652e3bd6785b48a0bc66"
+  },
+  "audio/volume-90/en-camera-200.m4a": {
+    "volume": 90,
+    "source": "en-camera-200.m4a",
+    "rmsRatio": 0.89834,
+    "sha256": "131890facf1ded1c31406f994f6e88687361a014d2a2450f4b48a2a3289ed414"
+  },
+  "audio/volume-10/en-strelka.m4a": {
+    "volume": 10,
+    "source": "en-strelka.m4a",
+    "rmsRatio": 0.09961,
+    "sha256": "a81c44e10ef4d2871e936695a613d1b27ca2adb74bb59c746ec60a1ca02ac489"
+  },
+  "audio/volume-20/en-strelka.m4a": {
+    "volume": 20,
+    "source": "en-strelka.m4a",
+    "rmsRatio": 0.19956,
+    "sha256": "0dd9c6c53ff36e516b362091a84617a5e0ab2fc87fe99f1cee0412fa569c1c59"
+  },
+  "audio/volume-30/en-strelka.m4a": {
+    "volume": 30,
+    "source": "en-strelka.m4a",
+    "rmsRatio": 0.29945,
+    "sha256": "be74cbdee090b704caefb5c197250a54c897f3e31ff7d0e849089abd08608060"
+  },
+  "audio/volume-40/en-strelka.m4a": {
+    "volume": 40,
+    "source": "en-strelka.m4a",
+    "rmsRatio": 0.39979,
+    "sha256": "901f06c5df6f3acc6c2585b20c835defd2154ac9b8c8ac193878a4f4a57a05ec"
+  },
+  "audio/volume-50/en-strelka.m4a": {
+    "volume": 50,
+    "source": "en-strelka.m4a",
+    "rmsRatio": 0.49931,
+    "sha256": "8937988a075cadc0b32947b344e5bdd40de5c8c3ae85d3eef9ef1130958ea012"
+  },
+  "audio/volume-60/en-strelka.m4a": {
+    "volume": 60,
+    "source": "en-strelka.m4a",
+    "rmsRatio": 0.59884,
+    "sha256": "74ac45105f468ac172352894df92b511e151cda3489be81c8e3ac6a37d000564"
+  },
+  "audio/volume-70/en-strelka.m4a": {
+    "volume": 70,
+    "source": "en-strelka.m4a",
+    "rmsRatio": 0.69985,
+    "sha256": "68b3a736397a2ff58113238d13ded94c6af21d585116448fc372cba6460f7eca"
+  },
+  "audio/volume-80/en-strelka.m4a": {
+    "volume": 80,
+    "source": "en-strelka.m4a",
+    "rmsRatio": 0.79818,
+    "sha256": "8019a1cbcbbd7e559b665e9112bf8a137869ae9bfdcb5324440e76b297bd9697"
+  },
+  "audio/volume-90/en-strelka.m4a": {
+    "volume": 90,
+    "source": "en-strelka.m4a",
+    "rmsRatio": 0.89818,
+    "sha256": "49c7cd7b5a7896f2723c2d8984913c13856ca4fbf259d7fc653b321798dd42b6"
+  },
+  "audio/volume-10/en-strelka-200.m4a": {
+    "volume": 10,
+    "source": "en-strelka-200.m4a",
+    "rmsRatio": 0.09967,
+    "sha256": "5c5241684459d6e01c028940a4a9e3ef6602fe2f4e80c13d0af17db6870f7565"
+  },
+  "audio/volume-20/en-strelka-200.m4a": {
+    "volume": 20,
+    "source": "en-strelka-200.m4a",
+    "rmsRatio": 0.19965,
+    "sha256": "fd508250665b6af1ae2724ffd14435aec28390438a92efae42f66a5956f20c3a"
+  },
+  "audio/volume-30/en-strelka-200.m4a": {
+    "volume": 30,
+    "source": "en-strelka-200.m4a",
+    "rmsRatio": 0.29941,
+    "sha256": "2970508e4e43f062cc61d6c2fad7ad8518f6d03cea75bacf2444a52bd9695f93"
+  },
+  "audio/volume-40/en-strelka-200.m4a": {
+    "volume": 40,
+    "source": "en-strelka-200.m4a",
+    "rmsRatio": 0.39961,
+    "sha256": "e65e82d715977ddad54cdcf8212980734251c8829eacce4c093e0e5b94e6662b"
+  },
+  "audio/volume-50/en-strelka-200.m4a": {
+    "volume": 50,
+    "source": "en-strelka-200.m4a",
+    "rmsRatio": 0.49947,
+    "sha256": "b64ad2b690687ffe7416e61f29ba1ccbf8891829306dfece5990a605b4a60a77"
+  },
+  "audio/volume-60/en-strelka-200.m4a": {
+    "volume": 60,
+    "source": "en-strelka-200.m4a",
+    "rmsRatio": 0.59899,
+    "sha256": "cd479e827ac3d8f00433888d361323903f2331d2bc7a7c94509679d22930bff5"
+  },
+  "audio/volume-70/en-strelka-200.m4a": {
+    "volume": 70,
+    "source": "en-strelka-200.m4a",
+    "rmsRatio": 0.69925,
+    "sha256": "987beefc98e941f24eb1eefb1ac1510404e414c4f14523535f38c5f62d8e0ce4"
+  },
+  "audio/volume-80/en-strelka-200.m4a": {
+    "volume": 80,
+    "source": "en-strelka-200.m4a",
+    "rmsRatio": 0.79899,
+    "sha256": "7b5dd2a73a090567d87d77a31a7571c444b1df2ec7660559ddbfaf988dd758b3"
+  },
+  "audio/volume-90/en-strelka-200.m4a": {
+    "volume": 90,
+    "source": "en-strelka-200.m4a",
+    "rmsRatio": 0.89808,
+    "sha256": "717f92320a75e349523612dad711c20e3b75d653d432e74f372e021682464d77"
+  },
+  "audio/volume-10/en-avtodoria.m4a": {
+    "volume": 10,
+    "source": "en-avtodoria.m4a",
+    "rmsRatio": 0.0996,
+    "sha256": "1bc770e5874b6e9bd2f67a3f4ed3cd34eb94d5f8539d3e7a3c1a21ac9f8c662d"
+  },
+  "audio/volume-20/en-avtodoria.m4a": {
+    "volume": 20,
+    "source": "en-avtodoria.m4a",
+    "rmsRatio": 0.19948,
+    "sha256": "4d4ce0d706fd6bd2bf831038d997d80b4a50feeec13d3c15b8fde4fdd3dd0e01"
+  },
+  "audio/volume-30/en-avtodoria.m4a": {
+    "volume": 30,
+    "source": "en-avtodoria.m4a",
+    "rmsRatio": 0.29789,
+    "sha256": "3e3b8ba068e40c7b4c4f7c4963701bc0f80bd9e18abfb6aa3947cf68a3feabf8"
+  },
+  "audio/volume-40/en-avtodoria.m4a": {
+    "volume": 40,
+    "source": "en-avtodoria.m4a",
+    "rmsRatio": 0.39879,
+    "sha256": "042db1971d83d38e66c44104fdc99a97b805dabebc9268eda1090d2553763bff"
+  },
+  "audio/volume-50/en-avtodoria.m4a": {
+    "volume": 50,
+    "source": "en-avtodoria.m4a",
+    "rmsRatio": 0.49932,
+    "sha256": "069c880f29d006af3c2b316cb48caa89caeefbe9d99dd8bbb740c97ee929b1a0"
+  },
+  "audio/volume-60/en-avtodoria.m4a": {
+    "volume": 60,
+    "source": "en-avtodoria.m4a",
+    "rmsRatio": 0.59798,
+    "sha256": "2b854e43bee1043d4f45075d6bb6da62d28ebdf84971670dd2ae35c574988fbc"
+  },
+  "audio/volume-70/en-avtodoria.m4a": {
+    "volume": 70,
+    "source": "en-avtodoria.m4a",
+    "rmsRatio": 0.69866,
+    "sha256": "9bb0b5c960a3d19e6e19a005c0809523ac71842b4c955d45d15b6eb26ecc2fa0"
+  },
+  "audio/volume-80/en-avtodoria.m4a": {
+    "volume": 80,
+    "source": "en-avtodoria.m4a",
+    "rmsRatio": 0.79748,
+    "sha256": "51b7c53178c6cd74cd3da65d920f68fa7a3ac596b5bf79724f939ec2bd3d9f03"
+  },
+  "audio/volume-90/en-avtodoria.m4a": {
+    "volume": 90,
+    "source": "en-avtodoria.m4a",
+    "rmsRatio": 0.89834,
+    "sha256": "ceeb5b82c3d32149ad3f4bc4d93cac3a7a167fe2ad8691a15dd0beb3edb44412"
+  },
+  "audio/volume-10/en-avtodoria-200.m4a": {
+    "volume": 10,
+    "source": "en-avtodoria-200.m4a",
+    "rmsRatio": 0.09976,
+    "sha256": "8d38d133dbb1d9c90dea39e7229431c4e86ea0d8d36a2dfb45924ed42f87ea12"
+  },
+  "audio/volume-20/en-avtodoria-200.m4a": {
+    "volume": 20,
+    "source": "en-avtodoria-200.m4a",
+    "rmsRatio": 0.1997,
+    "sha256": "00c18f1a5ed42fa783d66f38379f4c370bc605d22c18b18af046021554e72723"
+  },
+  "audio/volume-30/en-avtodoria-200.m4a": {
+    "volume": 30,
+    "source": "en-avtodoria-200.m4a",
+    "rmsRatio": 0.2996,
+    "sha256": "ce916957e0eaa221fd921aaf76551a1479b42083d4bc3c2cd2269763368762a3"
+  },
+  "audio/volume-40/en-avtodoria-200.m4a": {
+    "volume": 40,
+    "source": "en-avtodoria-200.m4a",
+    "rmsRatio": 0.39962,
+    "sha256": "f41b1be1360bce0833a7aa1e61d96357685c7ea1da414ab417d5dacc0a5c5e5a"
+  },
+  "audio/volume-50/en-avtodoria-200.m4a": {
+    "volume": 50,
+    "source": "en-avtodoria-200.m4a",
+    "rmsRatio": 0.49973,
+    "sha256": "0bbbc7b509e41d2c9313ee81ddec8a5c8ac8bcef19a093ea5f041a68b7edaf6c"
+  },
+  "audio/volume-60/en-avtodoria-200.m4a": {
+    "volume": 60,
+    "source": "en-avtodoria-200.m4a",
+    "rmsRatio": 0.59952,
+    "sha256": "fbdd9ce5954ab0e4c76aa8d0c9506f466420d68eac45d180c80cf08964635cd2"
+  },
+  "audio/volume-70/en-avtodoria-200.m4a": {
+    "volume": 70,
+    "source": "en-avtodoria-200.m4a",
+    "rmsRatio": 0.69972,
+    "sha256": "a58e849189c912a80eef2d9e089f7b9caeaf3c675aa1f2b30cabf071a73f89c6"
+  },
+  "audio/volume-80/en-avtodoria-200.m4a": {
+    "volume": 80,
+    "source": "en-avtodoria-200.m4a",
+    "rmsRatio": 0.7993,
+    "sha256": "1fd1f96b31c49566c6282d372c020a3f911049c0cf0c73fcf2d63fab87e85405"
+  },
+  "audio/volume-90/en-avtodoria-200.m4a": {
+    "volume": 90,
+    "source": "en-avtodoria-200.m4a",
+    "rmsRatio": 0.8992,
+    "sha256": "55bdf517fa27f2d70db3fbfd87233a6339dc409f512f33db7fb1af682709d3b8"
+  },
+  "audio/volume-10/en-avtodoria-average.m4a": {
+    "volume": 10,
+    "source": "en-avtodoria-average.m4a",
+    "rmsRatio": 0.09974,
+    "sha256": "b8cd62b02d2b59b6578c14dc880e35f59f7f9ebeaa11701b9beddc5d273c6ae7"
+  },
+  "audio/volume-20/en-avtodoria-average.m4a": {
+    "volume": 20,
+    "source": "en-avtodoria-average.m4a",
+    "rmsRatio": 0.19966,
+    "sha256": "455a280d1179e46045741c60545aa7f1d87209f7ea9cae3541c333309f216764"
+  },
+  "audio/volume-30/en-avtodoria-average.m4a": {
+    "volume": 30,
+    "source": "en-avtodoria-average.m4a",
+    "rmsRatio": 0.29947,
+    "sha256": "b19468714d05bd4decd7d02aa2147790410d13317887d5f0a0754132650e15a9"
+  },
+  "audio/volume-40/en-avtodoria-average.m4a": {
+    "volume": 40,
+    "source": "en-avtodoria-average.m4a",
+    "rmsRatio": 0.39957,
+    "sha256": "bc435b28abd2f7b0dd2143dc86f6760b047e0c0feb0e9202814b5c563fb8f674"
+  },
+  "audio/volume-50/en-avtodoria-average.m4a": {
+    "volume": 50,
+    "source": "en-avtodoria-average.m4a",
+    "rmsRatio": 0.49926,
+    "sha256": "e8ec8a7e8766ab1d8f412781beb4882976b30a484e923f06ef133caccc06c5a4"
+  },
+  "audio/volume-60/en-avtodoria-average.m4a": {
+    "volume": 60,
+    "source": "en-avtodoria-average.m4a",
+    "rmsRatio": 0.59865,
+    "sha256": "26dfa4f997a60c7733fbdb67399d38a645c9b4252cf3ace85cc621efb92bc838"
+  },
+  "audio/volume-70/en-avtodoria-average.m4a": {
+    "volume": 70,
+    "source": "en-avtodoria-average.m4a",
+    "rmsRatio": 0.69916,
+    "sha256": "3075533b12942834633868bda106106c147e31eeb2afb8e584b5999d2baf3d34"
+  },
+  "audio/volume-80/en-avtodoria-average.m4a": {
+    "volume": 80,
+    "source": "en-avtodoria-average.m4a",
+    "rmsRatio": 0.79853,
+    "sha256": "788b098f99d72a0f0cfcb879c9fef69d6dd94c81a08f9fac22127915d1a77d98"
+  },
+  "audio/volume-90/en-avtodoria-average.m4a": {
+    "volume": 90,
+    "source": "en-avtodoria-average.m4a",
+    "rmsRatio": 0.8976,
+    "sha256": "33e592d78be1b9866e5e8acf6d589d97d44db7345aa1865d2471568aaed4f47f"
+  },
+  "audio/volume-10/en-avtodoria-average-200.m4a": {
+    "volume": 10,
+    "source": "en-avtodoria-average-200.m4a",
+    "rmsRatio": 0.09978,
+    "sha256": "fbda034797b9f707d2e6fffaafc0017893fdb1e3a381ae90c3227ff7619f844a"
+  },
+  "audio/volume-20/en-avtodoria-average-200.m4a": {
+    "volume": 20,
+    "source": "en-avtodoria-average-200.m4a",
+    "rmsRatio": 0.19965,
+    "sha256": "9eab1ee1bf7f159581a463b00e749f81c129f4427832e4978cfbbd20d3929363"
+  },
+  "audio/volume-30/en-avtodoria-average-200.m4a": {
+    "volume": 30,
+    "source": "en-avtodoria-average-200.m4a",
+    "rmsRatio": 0.2995,
+    "sha256": "8fddc1988bc8f696799dbd81a0449d520bae5effc291d50105082e1d953560b7"
+  },
+  "audio/volume-40/en-avtodoria-average-200.m4a": {
+    "volume": 40,
+    "source": "en-avtodoria-average-200.m4a",
+    "rmsRatio": 0.39954,
+    "sha256": "8551122437160ac3e23bfd3bb335e8139059dbd265a98175650d254b554e321d"
+  },
+  "audio/volume-50/en-avtodoria-average-200.m4a": {
+    "volume": 50,
+    "source": "en-avtodoria-average-200.m4a",
+    "rmsRatio": 0.49952,
+    "sha256": "3a3f6151aeb52a82a489c89b8552796d63ed962d817efd572a11acd47fd42cc4"
+  },
+  "audio/volume-60/en-avtodoria-average-200.m4a": {
+    "volume": 60,
+    "source": "en-avtodoria-average-200.m4a",
+    "rmsRatio": 0.59926,
+    "sha256": "fbb116a827b0fc2c41ecbf8f66539940f31793e2e270395959e30ffd9cca027f"
+  },
+  "audio/volume-70/en-avtodoria-average-200.m4a": {
+    "volume": 70,
+    "source": "en-avtodoria-average-200.m4a",
+    "rmsRatio": 0.69962,
+    "sha256": "f34ab8cb4f9b8745f26e49c8459357dedb6deeb59f44dff5f7a15d20c95480fb"
+  },
+  "audio/volume-80/en-avtodoria-average-200.m4a": {
+    "volume": 80,
+    "source": "en-avtodoria-average-200.m4a",
+    "rmsRatio": 0.79922,
+    "sha256": "a747ea2ebbb8f786fe28f30c854cec456ac4f1bfd8d0fa07ae069fc6faad09a6"
+  },
+  "audio/volume-90/en-avtodoria-average-200.m4a": {
+    "volume": 90,
+    "source": "en-avtodoria-average-200.m4a",
+    "rmsRatio": 0.89864,
+    "sha256": "742164c078c69fae5fd0ea03548bfba8a9d7711cbf7d697ccf340b1788dc4f9f"
+  },
+  "audio/volume-10/en-dps-post.m4a": {
+    "volume": 10,
+    "source": "en-dps-post.m4a",
+    "rmsRatio": 0.09977,
+    "sha256": "37d0060c8ecb54d056bb317e30b02c8d2fbf16b75180a412202e8d6d5db24a94"
+  },
+  "audio/volume-20/en-dps-post.m4a": {
+    "volume": 20,
+    "source": "en-dps-post.m4a",
+    "rmsRatio": 0.1998,
+    "sha256": "90f180bf1952ba799162b319f23789bdb5cb81647e76d54ad3c9716d67d40030"
+  },
+  "audio/volume-30/en-dps-post.m4a": {
+    "volume": 30,
+    "source": "en-dps-post.m4a",
+    "rmsRatio": 0.29925,
+    "sha256": "b323e62e4be8a11999d900f058d1683449360ed64aab967a7c6ee7261c49f2a5"
+  },
+  "audio/volume-40/en-dps-post.m4a": {
+    "volume": 40,
+    "source": "en-dps-post.m4a",
+    "rmsRatio": 0.40006,
+    "sha256": "b8d82042994c541827b67ab648e1513c1fbad6b7032df7b5d3b57ff2b892d7dc"
+  },
+  "audio/volume-50/en-dps-post.m4a": {
+    "volume": 50,
+    "source": "en-dps-post.m4a",
+    "rmsRatio": 0.49919,
+    "sha256": "85509114256d9c7cd3bcf81a31630aa42a8428e0c9be2b2077f74b59311ac445"
+  },
+  "audio/volume-60/en-dps-post.m4a": {
+    "volume": 60,
+    "source": "en-dps-post.m4a",
+    "rmsRatio": 0.59771,
+    "sha256": "a65b83545a44ebe950b2da08dc7b960bb41cb30883d88857bcdf97b29a32d431"
+  },
+  "audio/volume-70/en-dps-post.m4a": {
+    "volume": 70,
+    "source": "en-dps-post.m4a",
+    "rmsRatio": 0.69861,
+    "sha256": "768a62cf1aae2456b3ce6f7c1be4c708edef95041754c0513f57f1c192aeefd1"
+  },
+  "audio/volume-80/en-dps-post.m4a": {
+    "volume": 80,
+    "source": "en-dps-post.m4a",
+    "rmsRatio": 0.79858,
+    "sha256": "ec2a711bcf924da8dc3b5960b9804df7d277d4ee241e268c43a216efc20c1467"
+  },
+  "audio/volume-90/en-dps-post.m4a": {
+    "volume": 90,
+    "source": "en-dps-post.m4a",
+    "rmsRatio": 0.89782,
+    "sha256": "ff2d0104e46885fac93dfb58c5d140fa1f73f32c03800ec2c5abf3637d4506bf"
+  },
+  "audio/volume-10/en-dps-post-200.m4a": {
+    "volume": 10,
+    "source": "en-dps-post-200.m4a",
+    "rmsRatio": 0.09975,
+    "sha256": "51d702dd859b09059a6bf7813e5a53c0d00ce4c9de8fb66066146753991eb1c9"
+  },
+  "audio/volume-20/en-dps-post-200.m4a": {
+    "volume": 20,
+    "source": "en-dps-post-200.m4a",
+    "rmsRatio": 0.19956,
+    "sha256": "4eb0bf53510a9ac0d10baa7187020246080f424ba729cd9bf131d40f8e92b8f6"
+  },
+  "audio/volume-30/en-dps-post-200.m4a": {
+    "volume": 30,
+    "source": "en-dps-post-200.m4a",
+    "rmsRatio": 0.29941,
+    "sha256": "99f659695bea75ab0dc08362c9d6fc48a4732fd4bdb5a7686d218cdc50cbbd1c"
+  },
+  "audio/volume-40/en-dps-post-200.m4a": {
+    "volume": 40,
+    "source": "en-dps-post-200.m4a",
+    "rmsRatio": 0.39965,
+    "sha256": "f875f364901ea5755b628d5dfd37f0b9b6b45cf3abcfdd83063b90dd7c46d2ee"
+  },
+  "audio/volume-50/en-dps-post-200.m4a": {
+    "volume": 50,
+    "source": "en-dps-post-200.m4a",
+    "rmsRatio": 0.49955,
+    "sha256": "3d3e73fec6faa1452f3fe3da5ab18691637b3e8d5dcaea7c8ba9f1e5b05ead06"
+  },
+  "audio/volume-60/en-dps-post-200.m4a": {
+    "volume": 60,
+    "source": "en-dps-post-200.m4a",
+    "rmsRatio": 0.59856,
+    "sha256": "1936a647f8c6e7937a78b7077a838ab3413dc22245254d8a43888933f8ffbdd3"
+  },
+  "audio/volume-70/en-dps-post-200.m4a": {
+    "volume": 70,
+    "source": "en-dps-post-200.m4a",
+    "rmsRatio": 0.69964,
+    "sha256": "44a01fdef3371661749f35d22b4b8ea750b979a109ab65765e4ed91e56c20cfa"
+  },
+  "audio/volume-80/en-dps-post-200.m4a": {
+    "volume": 80,
+    "source": "en-dps-post-200.m4a",
+    "rmsRatio": 0.79885,
+    "sha256": "7cdef756d76702e292027b96a0c834b97986718106b2219af9d709996244c8d1"
+  },
+  "audio/volume-90/en-dps-post-200.m4a": {
+    "volume": 90,
+    "source": "en-dps-post-200.m4a",
+    "rmsRatio": 0.89836,
+    "sha256": "9e8e2d6621de2a56e8bdb5a757a3ac5e897ccec70133fe0b2bae507fcad12105"
+  },
+  "audio/volume-10/en-dps-stationary.m4a": {
+    "volume": 10,
+    "source": "en-dps-stationary.m4a",
+    "rmsRatio": 0.09977,
+    "sha256": "e9efef36f44d9d88a8304cb35b7279dcfbb43fd04de90deb84c3f1a786c1d6fd"
+  },
+  "audio/volume-20/en-dps-stationary.m4a": {
+    "volume": 20,
+    "source": "en-dps-stationary.m4a",
+    "rmsRatio": 0.19964,
+    "sha256": "85dc3f4d0935753b79655afc7efb97e7d292aefbb0724148747cbaabc8707ff0"
+  },
+  "audio/volume-30/en-dps-stationary.m4a": {
+    "volume": 30,
+    "source": "en-dps-stationary.m4a",
+    "rmsRatio": 0.29961,
+    "sha256": "af6ad6f3d552dbede0a60bb02d7f9739a3f7538c85d685314d6b65276c32cbb6"
+  },
+  "audio/volume-40/en-dps-stationary.m4a": {
+    "volume": 40,
+    "source": "en-dps-stationary.m4a",
+    "rmsRatio": 0.39943,
+    "sha256": "45383f1c59d1c5bebe6a004ab021a15dff706410a29e4ab0c9520f0f64f5573a"
+  },
+  "audio/volume-50/en-dps-stationary.m4a": {
+    "volume": 50,
+    "source": "en-dps-stationary.m4a",
+    "rmsRatio": 0.49932,
+    "sha256": "4be5e09b7a3b9705ad6348cff4c686745ebb6318e3bed85ac5748f775d3c9037"
+  },
+  "audio/volume-60/en-dps-stationary.m4a": {
+    "volume": 60,
+    "source": "en-dps-stationary.m4a",
+    "rmsRatio": 0.59955,
+    "sha256": "d9ac989f80b72091462e5714cda256adf9b00470d7b1020ee5feb178ec532669"
+  },
+  "audio/volume-70/en-dps-stationary.m4a": {
+    "volume": 70,
+    "source": "en-dps-stationary.m4a",
+    "rmsRatio": 0.69876,
+    "sha256": "16f41864a5a6bc26e8586c23218f82e6f3de5eb424477b54e6ab02b85ae78f77"
+  },
+  "audio/volume-80/en-dps-stationary.m4a": {
+    "volume": 80,
+    "source": "en-dps-stationary.m4a",
+    "rmsRatio": 0.7993,
+    "sha256": "ee5535d540f3d1c92e78d00291d88c0bbc42415a065e8b43ebeb7f8789f43c94"
+  },
+  "audio/volume-90/en-dps-stationary.m4a": {
+    "volume": 90,
+    "source": "en-dps-stationary.m4a",
+    "rmsRatio": 0.898,
+    "sha256": "5b2234784f872d6223e5196b90b0f7030b0ccae743cf221ff671aa3e00a144b8"
+  },
+  "audio/volume-10/en-dps-stationary-200.m4a": {
+    "volume": 10,
+    "source": "en-dps-stationary-200.m4a",
+    "rmsRatio": 0.09971,
+    "sha256": "4ccfc734fb7c75a10930083f228f786badfcc33418af7fda44e7c628bfeca2c4"
+  },
+  "audio/volume-20/en-dps-stationary-200.m4a": {
+    "volume": 20,
+    "source": "en-dps-stationary-200.m4a",
+    "rmsRatio": 0.19955,
+    "sha256": "7250823bec059d6b3cf2c8fad8d99b6185f5d8f42893c06bedae954f7a0a90a4"
+  },
+  "audio/volume-30/en-dps-stationary-200.m4a": {
+    "volume": 30,
+    "source": "en-dps-stationary-200.m4a",
+    "rmsRatio": 0.2994,
+    "sha256": "09da5f098d507dfdec6aacf324e4917a23a31bc541d933cc405beef92f614fb5"
+  },
+  "audio/volume-40/en-dps-stationary-200.m4a": {
+    "volume": 40,
+    "source": "en-dps-stationary-200.m4a",
+    "rmsRatio": 0.39936,
+    "sha256": "623db413f9947c4486ffbd25f77fed03113d248ab7cc7d5544b06b179bb47984"
+  },
+  "audio/volume-50/en-dps-stationary-200.m4a": {
+    "volume": 50,
+    "source": "en-dps-stationary-200.m4a",
+    "rmsRatio": 0.49945,
+    "sha256": "b8b2280031bd13ffcaaafbf7c87ea55c7e3a17ffb4db17d2fb1f19f47af757d4"
+  },
+  "audio/volume-60/en-dps-stationary-200.m4a": {
+    "volume": 60,
+    "source": "en-dps-stationary-200.m4a",
+    "rmsRatio": 0.59904,
+    "sha256": "a39026809e3831770fdb28bc41a205b8adb64d2ea07a1e758237e0b2f4e5a885"
+  },
+  "audio/volume-70/en-dps-stationary-200.m4a": {
+    "volume": 70,
+    "source": "en-dps-stationary-200.m4a",
+    "rmsRatio": 0.69936,
+    "sha256": "ba741bb29598e28e517009f494656a82b906c134afaee50a75e7e1f7bdd17a69"
+  },
+  "audio/volume-80/en-dps-stationary-200.m4a": {
+    "volume": 80,
+    "source": "en-dps-stationary-200.m4a",
+    "rmsRatio": 0.79901,
+    "sha256": "0f2764be38b1515619559b89ac3f8df70626e463fac19657bb52a8b494e19eb0"
+  },
+  "audio/volume-90/en-dps-stationary-200.m4a": {
+    "volume": 90,
+    "source": "en-dps-stationary-200.m4a",
+    "rmsRatio": 0.89831,
+    "sha256": "52f427dd21ab6b0c8dba0f237894273c45552c43927bf42a790247eda2cbcc94"
+  },
+  "audio/volume-10/en-average-end.m4a": {
+    "volume": 10,
+    "source": "en-average-end.m4a",
+    "rmsRatio": 0.09979,
+    "sha256": "00d2105efef5b026c0c1e53d295a5e0441d24202425ebe9e6dde6de53db365f4"
+  },
+  "audio/volume-20/en-average-end.m4a": {
+    "volume": 20,
+    "source": "en-average-end.m4a",
+    "rmsRatio": 0.19946,
+    "sha256": "ffa464b018606789ce22b492395218e72223ef68ccc3bc95b866edeef2c90718"
+  },
+  "audio/volume-30/en-average-end.m4a": {
+    "volume": 30,
+    "source": "en-average-end.m4a",
+    "rmsRatio": 0.29946,
+    "sha256": "a7144270b852a5d2f0ef48b4b2f92e20bcca2b1085d56e8ec49ca8e92b374105"
+  },
+  "audio/volume-40/en-average-end.m4a": {
+    "volume": 40,
+    "source": "en-average-end.m4a",
+    "rmsRatio": 0.39941,
+    "sha256": "18f4c95af22f86c222d0cbad0b2d058b1c819679895068631b5d5223774cbdf1"
+  },
+  "audio/volume-50/en-average-end.m4a": {
+    "volume": 50,
+    "source": "en-average-end.m4a",
+    "rmsRatio": 0.49947,
+    "sha256": "954319b3bfdf78bfc5bd9a4ca129530d01e9842e917650a10f2e7c335416828e"
+  },
+  "audio/volume-60/en-average-end.m4a": {
+    "volume": 60,
+    "source": "en-average-end.m4a",
+    "rmsRatio": 0.59895,
+    "sha256": "2c2b3c73598fdebd8154181a41f4f55dc377cd47251a44e3f274b909e77bf4c9"
+  },
+  "audio/volume-70/en-average-end.m4a": {
+    "volume": 70,
+    "source": "en-average-end.m4a",
+    "rmsRatio": 0.69926,
+    "sha256": "5e80b2f77286b7dae518d9517048dc49420d65b48364e2d09f73f6b6115ca841"
+  },
+  "audio/volume-80/en-average-end.m4a": {
+    "volume": 80,
+    "source": "en-average-end.m4a",
+    "rmsRatio": 0.79884,
+    "sha256": "67c2e35d8edbdb7aa8e2873843832cc10bbeecf1ddd8eec0f96dfa70a6af6bd0"
+  },
+  "audio/volume-90/en-average-end.m4a": {
+    "volume": 90,
+    "source": "en-average-end.m4a",
+    "rmsRatio": 0.89708,
+    "sha256": "36489cb44c36025520e147b9039356dbd45c991006401162cc8b4997a3bcbf9f"
+  },
+  "audio/volume-10/en-school.m4a": {
+    "volume": 10,
+    "source": "en-school.m4a",
+    "rmsRatio": 0.09969,
+    "sha256": "32d33bee09c1579f24b1cf06eaf7a3a3eab3190c33a3209e9172ada8fb3d97ba"
+  },
+  "audio/volume-20/en-school.m4a": {
+    "volume": 20,
+    "source": "en-school.m4a",
+    "rmsRatio": 0.19956,
+    "sha256": "0ecadf0795666ec8469610a4c04c399b0f20ebbad0e3b3d32fd714cc4a2322c8"
+  },
+  "audio/volume-30/en-school.m4a": {
+    "volume": 30,
+    "source": "en-school.m4a",
+    "rmsRatio": 0.29945,
+    "sha256": "00c52cc4d4734dab3640bd56be1a45101b947f9fa2159ac4b6ab48935fc20687"
+  },
+  "audio/volume-40/en-school.m4a": {
+    "volume": 40,
+    "source": "en-school.m4a",
+    "rmsRatio": 0.3995,
+    "sha256": "c9e27fcd5ded52ef0ef31ae7f1315a6f088360f92e24d3fc2066388ba8c526e2"
+  },
+  "audio/volume-50/en-school.m4a": {
+    "volume": 50,
+    "source": "en-school.m4a",
+    "rmsRatio": 0.49929,
+    "sha256": "1a01ba38d8893c530517945f2e61640b4be96399dc917edbf1399c792d7700e8"
+  },
+  "audio/volume-60/en-school.m4a": {
+    "volume": 60,
+    "source": "en-school.m4a",
+    "rmsRatio": 0.59873,
+    "sha256": "71e78dfb60ed357ab732ed8146bc61cfcc13a6a90ae7d4b845dc040a3667e244"
+  },
+  "audio/volume-70/en-school.m4a": {
+    "volume": 70,
+    "source": "en-school.m4a",
+    "rmsRatio": 0.69956,
+    "sha256": "ed968d0e812d485c199f7b5759c06e38c11cda00f326af4e6e44116501e4d68f"
+  },
+  "audio/volume-80/en-school.m4a": {
+    "volume": 80,
+    "source": "en-school.m4a",
+    "rmsRatio": 0.79826,
+    "sha256": "b25b7e569dba1a76d68aaa59a4613832eacd4988e355e6b5c1ffbe09f4dbcd6f"
+  },
+  "audio/volume-90/en-school.m4a": {
+    "volume": 90,
+    "source": "en-school.m4a",
+    "rmsRatio": 0.89827,
+    "sha256": "e1303addef58af28e656891fd2a3e4e1abae58b229a07f61558559759fbc8995"
+  },
+  "audio/volume-10/en-school-200.m4a": {
+    "volume": 10,
+    "source": "en-school-200.m4a",
+    "rmsRatio": 0.09972,
+    "sha256": "b3e0865ec11a2130a7a94da9dfb6200a39d441988ccc3c513188801f272f487a"
+  },
+  "audio/volume-20/en-school-200.m4a": {
+    "volume": 20,
+    "source": "en-school-200.m4a",
+    "rmsRatio": 0.19962,
+    "sha256": "84ebf04dd3e4c01a26ff13382e0116a89459ce889c4ffcba42b0020bf45087cd"
+  },
+  "audio/volume-30/en-school-200.m4a": {
+    "volume": 30,
+    "source": "en-school-200.m4a",
+    "rmsRatio": 0.2994,
+    "sha256": "c0f3468001be5e7bb02d52bddf9476b7a8453d818140e8d78a370e74c8a46440"
+  },
+  "audio/volume-40/en-school-200.m4a": {
+    "volume": 40,
+    "source": "en-school-200.m4a",
+    "rmsRatio": 0.39953,
+    "sha256": "d5d51d03f5df5ccaf2ddd15a78d0b8109176e9c344fc566c0736f90226f1335e"
+  },
+  "audio/volume-50/en-school-200.m4a": {
+    "volume": 50,
+    "source": "en-school-200.m4a",
+    "rmsRatio": 0.49935,
+    "sha256": "13aa2779d6da0cf695a91bfba0bcaa31ab46cb48343d1d20ac5ebeb9a0fdcff7"
+  },
+  "audio/volume-60/en-school-200.m4a": {
+    "volume": 60,
+    "source": "en-school-200.m4a",
+    "rmsRatio": 0.59894,
+    "sha256": "c62996e770865846514737b190d0e01c123c0d96fe3182553953c0c6cebeb4cb"
+  },
+  "audio/volume-70/en-school-200.m4a": {
+    "volume": 70,
+    "source": "en-school-200.m4a",
+    "rmsRatio": 0.69909,
+    "sha256": "805fdea78b8c3f9cfa4e9f4cddb99f4dc4b7291974244758d54e4e1e1ea314bd"
+  },
+  "audio/volume-80/en-school-200.m4a": {
+    "volume": 80,
+    "source": "en-school-200.m4a",
+    "rmsRatio": 0.79826,
+    "sha256": "818f20a511ba4778c99c5a70db9d0581f036f03cf9e7423105df3a24ad1bc476"
+  },
+  "audio/volume-90/en-school-200.m4a": {
+    "volume": 90,
+    "source": "en-school-200.m4a",
+    "rmsRatio": 0.898,
+    "sha256": "8bb3c822a1996f231af0f4218245b901cc3a12d4ea4bc5662f50028437d64a66"
+  },
+  "audio/volume-10/en-speed-bump.m4a": {
+    "volume": 10,
+    "source": "en-speed-bump.m4a",
+    "rmsRatio": 0.09969,
+    "sha256": "71c47d7618ace71973a772cfd155253baebde6177fd0b0d4ff91441578955a1d"
+  },
+  "audio/volume-20/en-speed-bump.m4a": {
+    "volume": 20,
+    "source": "en-speed-bump.m4a",
+    "rmsRatio": 0.19977,
+    "sha256": "4192a10aba6220ab308af5c12afddfd2e4fb09a32a8ed0c51d2683bf782d9839"
+  },
+  "audio/volume-30/en-speed-bump.m4a": {
+    "volume": 30,
+    "source": "en-speed-bump.m4a",
+    "rmsRatio": 0.29961,
+    "sha256": "dfb481d15de09a18f81acf7d771b475b5abb074879a7ff99055d3d977ba6e87f"
+  },
+  "audio/volume-40/en-speed-bump.m4a": {
+    "volume": 40,
+    "source": "en-speed-bump.m4a",
+    "rmsRatio": 0.39936,
+    "sha256": "720e2eba5d8df8e486e4e495d76c0d17871bb51b0b4900dda5fc2b0de628b1f1"
+  },
+  "audio/volume-50/en-speed-bump.m4a": {
+    "volume": 50,
+    "source": "en-speed-bump.m4a",
+    "rmsRatio": 0.49944,
+    "sha256": "097f51a7eff5392c8c01e66393d116b5fc2b70329dce3458af5a4b40e001959f"
+  },
+  "audio/volume-60/en-speed-bump.m4a": {
+    "volume": 60,
+    "source": "en-speed-bump.m4a",
+    "rmsRatio": 0.59839,
+    "sha256": "1ca771067fe125bbc01ee233f9278a24db5b6715badc625a86c4b4ecddf5c8a9"
+  },
+  "audio/volume-70/en-speed-bump.m4a": {
+    "volume": 70,
+    "source": "en-speed-bump.m4a",
+    "rmsRatio": 0.69827,
+    "sha256": "6b9e81f715d8561941ee112d15904a2a26424558a59e789b6ddfc59dda131fdc"
+  },
+  "audio/volume-80/en-speed-bump.m4a": {
+    "volume": 80,
+    "source": "en-speed-bump.m4a",
+    "rmsRatio": 0.79858,
+    "sha256": "ea4cd78bd9cf8842afacc828b90927dea331916f6707e66c34df1c25c9793f82"
+  },
+  "audio/volume-90/en-speed-bump.m4a": {
+    "volume": 90,
+    "source": "en-speed-bump.m4a",
+    "rmsRatio": 0.89758,
+    "sha256": "8943ef6c4c2bcedc6bf64d9154c16772cdb0ac9d25c3f80f02154f81eaf26345"
+  },
+  "audio/volume-10/en-speed-bump-200.m4a": {
+    "volume": 10,
+    "source": "en-speed-bump-200.m4a",
+    "rmsRatio": 0.09981,
+    "sha256": "cfaf317710f899f1141ed1c8e34cf92ba9a3fdcee4bb4798e6c17266135d2832"
+  },
+  "audio/volume-20/en-speed-bump-200.m4a": {
+    "volume": 20,
+    "source": "en-speed-bump-200.m4a",
+    "rmsRatio": 0.19972,
+    "sha256": "3f9d06019c5ea1385459e7ce3d18075b40c2b7c3595183381c22f07823f44fb2"
+  },
+  "audio/volume-30/en-speed-bump-200.m4a": {
+    "volume": 30,
+    "source": "en-speed-bump-200.m4a",
+    "rmsRatio": 0.29952,
+    "sha256": "c72c92d7b7a642b0a183522ad4978b59b887e7231f57061ec398c1fff607246f"
+  },
+  "audio/volume-40/en-speed-bump-200.m4a": {
+    "volume": 40,
+    "source": "en-speed-bump-200.m4a",
+    "rmsRatio": 0.39978,
+    "sha256": "4690d7c035610b94ac3ed9cf660f826d6c08b61ea7dea5381afc8b3bedfc0bfe"
+  },
+  "audio/volume-50/en-speed-bump-200.m4a": {
+    "volume": 50,
+    "source": "en-speed-bump-200.m4a",
+    "rmsRatio": 0.49956,
+    "sha256": "cebc424172b59a79c0493d84121bb11e7979beed159376effc01249863409be6"
+  },
+  "audio/volume-60/en-speed-bump-200.m4a": {
+    "volume": 60,
+    "source": "en-speed-bump-200.m4a",
+    "rmsRatio": 0.59888,
+    "sha256": "8ede27211b6d308bf13726c3b752ead1ddb272abee212a21bb0ff7b88d213a42"
+  },
+  "audio/volume-70/en-speed-bump-200.m4a": {
+    "volume": 70,
+    "source": "en-speed-bump-200.m4a",
+    "rmsRatio": 0.69946,
+    "sha256": "dfcfd7f51031520b2bd99da11c442feda046ed7fd6178c9f8112495184f35baa"
+  },
+  "audio/volume-80/en-speed-bump-200.m4a": {
+    "volume": 80,
+    "source": "en-speed-bump-200.m4a",
+    "rmsRatio": 0.79983,
+    "sha256": "662a7512e0234318526f14d3bb17f47aad21738f0ff8dda13b65d71adb126bdf"
+  },
+  "audio/volume-90/en-speed-bump-200.m4a": {
+    "volume": 90,
+    "source": "en-speed-bump-200.m4a",
+    "rmsRatio": 0.89871,
+    "sha256": "da61d2c487941f8c88b9115ab933df138df6f2d966e505e1b890b0557040a669"
+  }
+}
