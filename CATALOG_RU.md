@@ -3,7 +3,7 @@
 Каталог исходников с 20 приложениями и дополнением для Яндекс Карт для iDrive 7. Подключение в MGU Store: `angel-detailing/idrive7-ru`, ветка `main`.
 
 - Основные приложения: [idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps/tree/3910df70711834c2ee03a06f5d9c92f1f176cad1), с русскими подписями, графитовыми панелями и единым набором иконок. Приложения IterioDev и Doom исключены.
-- Карты на приборной панели: [idrive-apps](https://github.com/robertnisipeanu/idrive-apps), версия 0.7.0 с русской локализацией, которую приложение выбирает по языку iDrive. Для установки в Store также подключите `robertnisipeanu/idrive-apps` с каналом «Релизы». Оттуда загружаются `waze-on-cluster` 0.15.0 или новее и его зависимость `cluster-render`.
+- Карты на приборной панели: [idrive-apps](https://github.com/robertnisipeanu/idrive-apps), версия 0.7.0 с русской локализацией, которую приложение выбирает по языку iDrive. В этом же источнике доступны служба `waze-on-cluster` 0.15.2 и рендерер `cluster-render` 0.9.4. Соответствующие исходники и лицензии опубликованы автором: [служба карт](https://github.com/robertnisipeanu/idrive-apps/tree/waze-on-cluster%400.15.2), [рендерер](https://github.com/robertnisipeanu/idrive-apps/tree/cluster-render%400.9.4).
 - Системный монитор: [hexlay/idrive7-system-monitor](https://github.com/hexlay/idrive7-system-monitor), локальная версия 1.0.10 на базе 1.0.9 с обновлённым оформлением. Лицензии в `licenses/sys_monitor/`.
 
 MGU Store собирает приложения на головном устройстве. Локальный предпросмотр Python-приложений: `python3 kit/tools/build.py --language ru --preview-only`. Предпросмотр не создаёт установочные пакеты.
