@@ -71,6 +71,11 @@ function draw(cv, G, t, v, act) {
             { align: 'center', font: 'label', literal: true });
     }
 
+    if (v.wheel) {
+        cv.text(translate('Steering wheel buttons') + ': ' + translate(v.wheel.text),
+            side + 16, G.TOP + 24, 15, v.wheel.mode === 'learn' ? (t.warn || '#d29922') : t.dim,
+            { font: 'label', literal: true });
+    }
     return cv;
 }
 

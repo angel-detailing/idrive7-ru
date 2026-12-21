@@ -1,14 +1,14 @@
 {
   "id": "waze-on-cluster",
   "kind": "tool",
-  "version": "0.15.2",
+  "version": "0.18.6",
   "title": "Maps on cluster",
   "description": "Runs the cluster map in the background. It is installed with the Maps on cluster app, which you use to control it.",
   "files": [
     {
       "path": "waze-on-cluster",
       "mode": "0755",
-      "sha256": "d790bd194a6b99ee0c4ee6615d1c0ed82f8ba04b35f45008e54c97fa3db3bac2",
+      "sha256": "e28b8cdd73acd75acb93493bbf21f741157911588ef78db72492ef098f836f0f",
       "from": "files/waze-on-cluster"
     },
     {
@@ -20,13 +20,13 @@
     {
       "path": "woc-recovery",
       "mode": "0755",
-      "sha256": "0f5ba483299236a2a83c432bd3d56d3f2dd277dc0d4cfe3112390044b9061195",
+      "sha256": "0d556af166fbb10a9cb6bdde301f315d646202a20d96fba2398e00426dd933a3",
       "from": "files/woc-recovery"
     },
     {
       "path": "woc-journal",
       "mode": "0755",
-      "sha256": "2c4dc9332e22ae0d7e41b95922f1398f27caae357e04920559df323a78d9fab8",
+      "sha256": "6e9a96733bae610ace34d71130f187e5feabac2c6801876ea53048179365cec2",
       "from": "files/woc-journal"
     },
     {
@@ -38,20 +38,44 @@
     {
       "path": "waze-on-cluster.conf",
       "mode": "0644",
-      "sha256": "e39d8384d792bd4778f1956414cc53e53ae53f81d2a83450af5853280e887985",
+      "sha256": "94da1eb86c633aeeddedd2818509cbd4cb6611e82ebd2f280db4c2895fbb0e00",
       "from": "files/waze-on-cluster.conf"
     },
     {
       "path": "carplay_patch.js",
       "mode": "0644",
-      "sha256": "0821c02109927a12ef59eeb90676d2d8e9b7b30abbfca2dd66eb77ed58528002",
+      "sha256": "480d22074d604e085729e14bc907208dee82eb8cd70e66a73ba4f02aefb3fb4c",
       "from": "files/carplay_patch.js"
+    },
+    {
+      "path": "elf.js",
+      "mode": "0644",
+      "sha256": "108769376e8cee0823a2127ceb05ae765ef97ed149493c16aa55bd1cdd012ad8",
+      "from": "files/elf.js"
     },
     {
       "path": "carplay_locate.js",
       "mode": "0644",
-      "sha256": "10c18bbca085f707e160041ae08740248835d5b7fe5315d515d223bf68560d85",
+      "sha256": "780aa3207adf1de776cda7f5b21c2c6800e366415facdb52ab2e1b770f8e6121",
       "from": "files/carplay_locate.js"
+    },
+    {
+      "path": "cinemo_view_locate.js",
+      "mode": "0644",
+      "sha256": "20b3b39f88661d2757964685257736b177b2168afeb11a9c6168b9f617705143",
+      "from": "files/cinemo_view_locate.js"
+    },
+    {
+      "path": "cinemo_layouts_locate.js",
+      "mode": "0644",
+      "sha256": "9b90b3b06f67082cf2b94df189ac07eb9b1fb53dccd82d8d0f985c234c0eeb90",
+      "from": "files/cinemo_layouts_locate.js"
+    },
+    {
+      "path": "cinemo_aa_layouts_locate.js",
+      "mode": "0644",
+      "sha256": "692f333e23ed6b477e1250f0904ac447c6acee17ee8e4a3fcb33a8d4eb530358",
+      "from": "files/cinemo_aa_layouts_locate.js"
     },
     {
       "path": "safe_area.js",
@@ -62,55 +86,55 @@
     {
       "path": "aapd_patch.js",
       "mode": "0644",
-      "sha256": "7b799aa36d8ac6849ff8bcd0b69b0da8098cb82cfd7d8fb462c40c867c1e6a4a",
+      "sha256": "a01982c7f0060cdceb8e2ccc35d9d8054e9cc2139f07ddd8b08f7a5216030aed",
       "from": "files/aapd_patch.js"
     },
     {
       "path": "aapd_locate.js",
       "mode": "0644",
-      "sha256": "be8eab53c57f1cb0ece5e4d1a1ec561c672a5072959502982b2dbd8f2649f5a9",
+      "sha256": "5b8cd7a9839d46250e0bc8a45a7d18a79c315590c7fb5864c05522c4a3c97dfc",
       "from": "files/aapd_locate.js"
     },
     {
       "path": "x86_flow.js",
       "mode": "0644",
-      "sha256": "31ef0d1d7963f2f7de5d0417f6d79abe0be62db2802e7e5fbf6c6fe6f70132d1",
+      "sha256": "4207e99ccfb0f29c223d7479afeb4a0a224e245211c7a1978154f6766d8d036b",
       "from": "files/x86_flow.js"
     },
     {
       "path": "aapd_conf.js",
       "mode": "0644",
-      "sha256": "2812b092b3aa13c165536fc24755e6ee17f98364fa40de173e560b728d8dcfd4",
+      "sha256": "ab2f14172bd5d44a9d6f54895c2cc0a63046406ed1ede1d5e9df3dbca5ca9a18",
       "from": "files/aapd_conf.js"
     },
     {
       "path": "coding.js",
       "mode": "0644",
-      "sha256": "ccf03ce82e5cfe55a1f203c7ca13455c967198d80825a7da6ce0bb49877f796f",
+      "sha256": "2f4b4b45325a3669ccdae4becf0e2f04c4cf5c3a353a2d995269c8fd02152145",
       "from": "files/coding.js"
     },
     {
       "path": "patchd.js",
       "mode": "0644",
-      "sha256": "73a01c257a77b51a4901add94daef751ea059bdf0dcc20da0d4bbc597d2c3d9c",
+      "sha256": "26329fe2ff9ed7e27df1e32a7a9f9952ad9436c5c18712a03238dc0e9fdd0569",
       "from": "files/patchd.js"
     },
     {
       "path": "recovery.js",
       "mode": "0644",
-      "sha256": "563dac95a85454382147fef678581bc319e8359304158c5d5c7b455f020e6350",
+      "sha256": "b793c7af64815db13f6280d1d33b36fe15cbc35eb9e5da8b754753cfd2284a7f",
       "from": "files/recovery.js"
     },
     {
       "path": "inmem.js",
       "mode": "0644",
-      "sha256": "5c339afc9d3f9a4d6d0b44f97b2c60c25e7b15fd960454894bffcc393a9ac0b1",
+      "sha256": "0a5b547e520aa099493cd77d78429819e924aac7c4c937b82f6ff740f347dc04",
       "from": "files/inmem.js"
     },
     {
       "path": "libwocpatch.so",
       "mode": "0644",
-      "sha256": "18d2e98b2cbcd5cf8f953c4a83f5e982867921736cf42683771a8a83f64ac1f6",
+      "sha256": "ce9659118396864de29b4fbeab034e50e9504bc4542f33cde1df293ca601c740",
       "from": "files/libwocpatch.so"
     },
     {
@@ -118,6 +142,12 @@
       "mode": "0644",
       "sha256": "6dea15b4c388b56ab3c540380e7ad459113847042f4b11848cd17ce7b9443cb4",
       "from": "files/patch_record.js"
+    },
+    {
+      "path": "patch_report.js",
+      "mode": "0644",
+      "sha256": "24fc4a4e23c5102f0dfb27ea470178b7022b32f2e92758d7b9ce1dbc6cbd3c00",
+      "from": "files/patch_report.js"
     },
     {
       "path": "file_mode.js",
@@ -140,7 +170,7 @@
     {
       "path": "head_unit.js",
       "mode": "0644",
-      "sha256": "591ef7248908db7dc85a2e492c4dfd848d0bc7af11230ac93bb131c5ed190c54",
+      "sha256": "ddf3f49613dc2ebbb27a732030f8483078d122b4ed7e92feb5d7e84c1ca1567d",
       "from": "files/head_unit.js"
     },
     {
@@ -152,7 +182,7 @@
     {
       "path": "shutdown_mark.sh",
       "mode": "0755",
-      "sha256": "56a4ea7934c8e2864a6440274ddb18ba429838e99413672eda54fb9d60457f7f",
+      "sha256": "065abb9d9444992a629e9013de80d1831e0e03c597de54d2ac9a19ccd4e6c10e",
       "from": "files/shutdown_mark.sh"
     },
     {
@@ -162,9 +192,15 @@
       "from": "files/woc-patch.sh"
     },
     {
+      "path": "dlt_policy.js",
+      "mode": "0644",
+      "sha256": "ccf5f7970cd3d134b37306a0f6e0086b212cf88687f5b1df15c815b45597a461",
+      "from": "files/dlt_policy.js"
+    },
+    {
       "path": "dlt_capture.js",
       "mode": "0644",
-      "sha256": "7fe01f77e30a46b62248fa77a468983f813aaef6c53512a8651f6954674cd0b8",
+      "sha256": "3cd7ceab190eb0c62c698d18c8b05e89f0cc7af5341b8bff1d6dcc9638eaa3e6",
       "from": "files/dlt_capture.js"
     },
     {
@@ -188,14 +224,20 @@
     {
       "path": "logs_extra.js",
       "mode": "0644",
-      "sha256": "5ae736cd4017b3b7fb2345eca1de3431e69332bac2a8becf27a8697b8824af80",
+      "sha256": "6efdeaf37905c00c1a60698a9f0477f2945e5a4a1a762a1c83004e468c6031d3",
       "from": "files/logs_extra.js"
     },
     {
       "path": "wifi_band.js",
       "mode": "0644",
-      "sha256": "4badb3edaacb0618c987c0d253428d38656e042ded2e349c9d1486364c59025c",
+      "sha256": "df78169cb640add2e0eb98f768881a5dafe6eb05220d44a38e201d11c75a27e8",
       "from": "files/wifi_band.js"
+    },
+    {
+      "path": "projection.js",
+      "mode": "0644",
+      "sha256": "0a131bda99447c98a62dca33f3181acc56fa13012a3c9245646267e706a710cb",
+      "from": "files/projection.js"
     },
     {
       "path": "group_dir.js",
@@ -204,9 +246,27 @@
       "from": "files/group_dir.js"
     },
     {
+      "path": "layouts.js",
+      "mode": "0644",
+      "sha256": "b9032ab9108d150efdef3c25694c7984bfbe47b3a403201543577c32ccebeae0",
+      "from": "files/layouts.js"
+    },
+    {
+      "path": "layout_claims.js",
+      "mode": "0644",
+      "sha256": "9d88a60d698d1f1aef6e0e1bada8aa7e2501f0ea6f173d76949ce7f57a4489a0",
+      "from": "files/layout_claims.js"
+    },
+    {
+      "path": "cluster_map_layouts.js",
+      "mode": "0644",
+      "sha256": "587642597be186cb2b4e3dd2b9ba3d9068160cefe4156370cd29788c9cba63fe",
+      "from": "files/cluster_map_layouts.js"
+    },
+    {
       "path": "collect-logs.sh",
       "mode": "0755",
-      "sha256": "c81bbc2dbb0c29c59403eeffeb0e564f7fed74ef1ea93da3fab4215e51738055",
+      "sha256": "a9f0532250bb318985e57346ae68f247137a8f28108a2ee8f9f5991b32460979",
       "from": "files/collect-logs.sh"
     },
     {
@@ -226,6 +286,12 @@
       "mode": "0644",
       "sha256": "6fa4f9efd751cfb7878bd574cc2a6f6950fc021b018ce1ec704a15954d4c19f6",
       "from": "files/LICENSE-OFL-1.1.txt"
+    },
+    {
+      "path": "LICENSE-MPL-2.0.txt",
+      "mode": "0644",
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+      "from": "files/LICENSE-MPL-2.0.txt"
     },
     {
       "path": "fonts/card-ko.font",
@@ -402,7 +468,8 @@
     }
   ],
   "mguHmi": [
-    "ID7"
+    "ID7",
+    "ID8"
   ],
   "crashNames": [
     "aapd"

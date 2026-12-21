@@ -6,3 +6,6 @@
 *.mgu binary
 kit/renderd/prebuilt/mgu-renderd binary
 *.pack binary
+
+# Keep documentation videos and screenshots on GitHub, outside the Store download (64 MiB).
+/docs/media export-ignore
