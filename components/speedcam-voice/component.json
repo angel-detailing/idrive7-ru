@@ -1,7 +1,7 @@
 {
   "id": "bmwcaminfo-voice",
   "kind": "tool",
-  "version": "0.1.63",
+  "version": "0.1.64",
   "title": "BMW Camera Voice Service",
   "description": "SpeedCAM voice alerts and dynamic beeper with M4A, PulseAudio, Pulse Clean and Pulse Pro support",
   "enable": [
@@ -94,7 +94,7 @@
     {
       "path": "voice.js",
       "mode": "0644",
-      "sha256": "cd0398a7da5df9a2342a46a85d393c311ee9af6d4dd3f0a73cb8d8ec30a4b00f",
+      "sha256": "123e311f67dfd434509147d4d7fe65685336f370d87e7008688ab10a92dab8c7",
       "from": "files/voice.js"
     },
     {
@@ -1606,7 +1606,7 @@
     {
       "path": "mixer-settings.js",
       "mode": "0644",
-      "sha256": "8bbf3c895e55db058f56cd8d802a2266efe84a732023a779491f1134f394dba7",
+      "sha256": "5ed7646e8e6c0e11508fa0216502866ee743a4333783e454e442a6e5335d8f21",
       "from": "files/mixer-settings.js"
     },
     {
