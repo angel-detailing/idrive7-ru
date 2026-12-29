@@ -67,12 +67,22 @@ class LineServer extends EventEmitter {
     }
 
     listen() {
-        try {
-            fs.unlinkSync(this.path);
-        } catch (e) {
-            /* no stale socket */
-        }
-        return new Promise((resolve) => this._server.listen(this.path, resolve));
+        return new Promise((resolve, reject) => {
+            const onError = (err) => {
+                this._server.removeListener('listening', onListening);
+                reject(err);
+            };
+            const onListening = () => {
+                this._server.removeListener('error', onError);
+                // A failed test can exit with its socket still in the directory.
+                const close = () => this._server.close();
+                process.prependOnceListener('exit', close);
+                this._server.once('close', () => process.removeListener('exit', close));
+                resolve();
+            };
+            this._server.once('error', onError);
+            this._server.listen(this.path, onListening);
+        });
     }
 
     close() {
@@ -121,14 +131,9 @@ class LineServer extends EventEmitter {
             }
         });
         socket.on('error', () => {});
-        socket.on('close', () => this._onClose(socket));
+        socket.on('close', () => this._clients.delete(socket));
         this._onConnect(socket);
     }
-
-    /* subclasses override */
-    _onConnect() {}
-    _onClose() {}
-    _onCommand() {}
 }
 
 class FakeRender extends LineServer {
@@ -220,10 +225,6 @@ class FakeRender extends LineServer {
     _onConnect(socket) {
         this._send(socket, this._status());
         this.backlog.forEach((line) => this._send(socket, { ev: 'log', line }));
-    }
-
-    _onClose(socket) {
-        this._clients.delete(socket);
     }
 
     _onCommand(msg) {
@@ -397,6 +398,7 @@ class FakePatch extends LineServer {
             this._send(socket, { ev: 'profile-own-reply', ok: false, reason: 'not the driver profile in effect' });
             return;
         }
+        const ownBefore = this._ownSettings();
         if (msg.cmd === 'profile') this.current = id;
         if (this.active) this.own[this.active] = this.map; else this.shared = this.map;
         if (msg.cmd === 'profile-own') {
@@ -405,14 +407,13 @@ class FakePatch extends LineServer {
         }
         const target = id && this.own[id] ? id : null;
         const want = target ? this.own[target] : this.shared;
-        const ownBefore = msg.cmd === 'profile-own' ? !msg.on || this._ownSettings() : null;
         const changed = JSON.stringify(want) !== JSON.stringify(this.map);
         this.active = target;
         this.map = want;
         const r = { ev: `${msg.cmd}-reply`, ok: true, id, own: !!target, changed, settings: want, own_settings: this._ownSettings() };
         if (this.profileDelayMs) setTimeout(() => this._send(socket, r), this.profileDelayMs);
         else this._send(socket, r);
-        if (ownBefore !== null && ownBefore !== this._ownSettings()) setTimeout(() => this._broadcast(this._status()), this.statusDelayMs || 0);
+        if (ownBefore !== this._ownSettings()) setTimeout(() => this._broadcast(this._status()), this.statusDelayMs || 0);
     }
 
     /* A map layout waiting for the next phone connection, as patchd sends it: a status. */
@@ -430,10 +431,6 @@ class FakePatch extends LineServer {
     _onConnect(socket) {
         this.backlog.forEach((line) => this._send(socket, { ev: 'log', line }));
         this._send(socket, this._status());
-    }
-
-    _onClose(socket) {
-        this._clients.delete(socket);
     }
 
     _onCommand(msg, socket) {
@@ -577,10 +574,6 @@ class FakeLogs extends LineServer {
         this._send(socket, this.state());
     }
 
-    _onClose(socket) {
-        this._clients.delete(socket);
-    }
-
     _onCommand(msg) {
         this.received.push(msg);
         this.emit('command', msg);
@@ -602,7 +595,27 @@ class FakeLogs extends LineServer {
     }
 }
 
-module.exports = { FakeRender, FakePatch, FakeLogs, RENDER_PAGE, RENDER_FPS };
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+function until(what, check, ms) {
+    const deadline = Date.now() + (ms || 2000);
+    return new Promise((resolve, reject) => {
+        const poll = () => {
+            if (check()) resolve();
+            else if (Date.now() > deadline) reject(new Error(`timed out waiting for ${what}`));
+            else setTimeout(poll, 10);
+        };
+        poll();
+    });
+}
+
+/* Keep socket names below the macOS limit of 104 bytes. */
+function testDir() {
+    const dir = fs.mkdtempSync('/tmp/woc-');
+    process.on('exit', () => fs.rmdirSync(dir));
+    return dir;
+}
+
+module.exports = { testDir, sleep, until, FakeRender, FakePatch, FakeLogs, RENDER_PAGE, RENDER_FPS };
 
 if (require.main === module) {
     const render = new FakeRender(process.argv[2] || '/tmp/woc-render.sock');
@@ -611,8 +624,20 @@ if (require.main === module) {
     patch.on('command', (m) => console.log(`patch  <- ${JSON.stringify(m)}`));
     render.log('fake render tool started');
     patch.log('fake patch daemon started');
-    process.stdin.on('data', () => render.stream(render.state === 'idle'));
-    Promise.all([render.listen(), patch.listen()])
-        .then(() => console.log(`fake render on ${render.path}\nfake patch on ${patch.path}\n` +
-            'Enter starts or stops the CarPlay stream'));
+    const stop = () => {
+        process.stdin.pause();
+        render.close();
+        patch.close();
+    };
+    process.once('SIGINT', stop);
+    process.once('SIGTERM', stop);
+    Promise.all([render.listen(), patch.listen()]).then(() => {
+        process.stdin.on('data', () => render.stream(render.state === 'idle'));
+        console.log(`fake render on ${render.path}\nfake patch on ${patch.path}\n` +
+            'Enter starts or stops the CarPlay stream');
+    }).catch((err) => {
+        console.error(err.message);
+        process.exitCode = 1;
+        stop();
+    });
 }

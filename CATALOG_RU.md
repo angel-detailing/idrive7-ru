@@ -2,8 +2,8 @@
 
 В каталоге для iDrive 7 доступны 20 приложений и 7 утилит, включая дополнение для Яндекс Карт. Подключение в MGU Store: `angel-detailing/idrive7-ru`, ветка `main`.
 
-- Основные приложения: [idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps/tree/d44cbdc95b8ecc5a90b8367e3384ae2f75c5a799), с русскими подписями, графитовыми панелями и единым набором иконок. Приложения IterioDev и Doom исключены.
-- Карты на приборной панели: [idrive-apps](https://github.com/robertnisipeanu/idrive-apps), версия 0.11.3 с русской локализацией, которую приложение выбирает по языку iDrive. В этом же источнике доступны служба `waze-on-cluster` 0.21.1 и рендерер `cluster-render` 0.11.0. Соответствующие исходники и лицензии опубликованы автором: [служба карт](https://github.com/robertnisipeanu/idrive-apps/tree/waze-on-cluster%400.21.1), [рендерер](https://github.com/robertnisipeanu/idrive-apps/tree/cluster-render%400.11.0).
+- Основные приложения: [idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps/tree/dfe403a5d7ce9fc38969cc93c82dfeb310f6ed37), с русскими подписями, графитовыми панелями и единым набором иконок. Приложения IterioDev и Doom исключены.
+- Карты на приборной панели: [idrive-apps](https://github.com/robertnisipeanu/idrive-apps), версия 0.11.7 с русской локализацией, которую приложение выбирает по языку iDrive. В этом же источнике доступны служба `waze-on-cluster` 0.21.6 и рендерер `cluster-render` 0.11.6. Соответствующие исходники и лицензии опубликованы автором: [служба карт](https://github.com/robertnisipeanu/idrive-apps/tree/waze-on-cluster%400.21.6), [рендерер](https://github.com/robertnisipeanu/idrive-apps/tree/cluster-render%400.11.6).
 - Системный монитор: [hexlay/idrive7-system-monitor](https://github.com/hexlay/idrive7-system-monitor), локальная версия 1.0.10 на базе 1.0.9 с обновлённым оформлением. Лицензии в `licenses/sys_monitor/`.
 
 MGU Store собирает приложения на головном устройстве. Локальный предпросмотр Python-приложений: `python3 kit/tools/build.py --language ru --preview-only`. Предпросмотр не создаёт установочные пакеты.
@@ -15,6 +15,16 @@ MGU Store собирает приложения на головном устро
 
 - [SpeedCAM](https://github.com/skalitov-bit/bmwcaminfo), версия **0.9.146**. Каталог скачивает оригинальный пакет автора и проверяет его SHA-256. Голосовой компонент `bmwcaminfo-voice` 0.1.64 и служба приборной панели `speedcam-cluster` 0.1.2 доступны в этом же каталоге. Для загрузки нужен доступ к GitHub Releases. Русский язык и голос выбираются в приложении.
 - [Яндекс Навигатор на приборной панели (CEBEP)](https://github.com/CEBEP-SPB/MGUAPPS), версия **0.6.0**. Для обычной установки с `waze-on-cluster` 0.15.0 или новее утилита не нужна: служба центрирует положение стрелки сама.
+
+## Карты на приборной панели в iDrive 7
+
+Для версии 0.11.7 в каталоге Angel Detailing установлены минимальные версии служб `waze-on-cluster` 0.21.6 и `cluster-render` 0.11.6. Это позволяет обновить их вместе. В [журнале изменений рендерера](https://github.com/robertnisipeanu/idrive-apps/blob/8afcf2122ebf3f38fdda6ef2edf478f88d05b6d8/native/cluster-render/CHANGELOG.md) описано исправление для случая, когда приборка задерживает ответ на запрос отображения.
+
+1. На стоянке обновите источники Store. В «Установленные» выберите приложение «Карты на приборной панели» из `angel-detailing/idrive7-ru`. Проверьте версии обеих служб. Если Store предлагает их отдельно, обновите сначала «Рендерер приборной панели», затем утилиту «Карты на приборах» и приложение. Выполните перезапуск iDrive по запросу Store после завершения установки.
+2. В настройках BMW для центральной области приборной панели выберите «Вид карты». В приложении откройте «Показывать на» и выберите «Приборная панель» в текущем профиле водителя. Завершите активный маршрут штатной навигации BMW.
+3. Подключите iPhone через CarPlay. Запустите маршрут в Яндекс Картах. Если карта отсутствует, сравните с Apple Картами. Сфотографируйте строки «Состояние» и «Карта на приборах» при активном маршруте. Откройте «Журналы» и выберите «Сохранить журналы». [Руководство автора](https://github.com/robertnisipeanu/idrive-apps/blob/8afcf2122ebf3f38fdda6ef2edf478f88d05b6d8/apps/robertn_waze_cluster/README.md#logs-and-reporting-a-problem) описывает выгрузку журнала.
+
+Для этой проверки не требуется удалять приложения, менять патч CarPlay или устанавливать FULLMAP. Если автомобиль уже переведён на FULLMAP 3.x, следуйте [инструкции его автора](https://github.com/atlanteg/FULLMAP). Одновременно ставить два движка карт нельзя.
 
 ## Проверка обновлений
 
